@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_landing_nozzle",
+  "info": {
+    "displayName": "Nozzle",
+    "description": "Nozzle row used by the spray section"
+  },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "value": { "type": "string" },
+    "desc": { "type": "text" }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_landing_blocks_spray",
+  "info": {
+    "displayName": "Spray",
+    "description": "Spray/nozzle section with a lead and nozzle rows (spray)"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "lead": { "type": "text" },
+    "nozzles": {
+      "type": "component",
+      "repeatable": true,
+      "component": "landing.nozzle"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Partdro ingest pipeline dependencies
+# Install once:  pip install -r scripts/ingest/requirements.txt
+PyMuPDF>=1.24
+Pillow>=10.0
+requests>=2.31
+beautifulsoup4>=4.12

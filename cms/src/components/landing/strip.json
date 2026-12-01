@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_landing_blocks_strip",
+  "info": {
+    "displayName": "Strip",
+    "description": "Horizontal KPI strip: label/value pairs"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.stat"
+    }
+  }
+}

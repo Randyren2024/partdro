@@ -1,0 +1,10 @@
+node_modules
+dist
+.strapi
+.tmp
+.git
+.env
+*.log
+Dockerfile
+docker-compose.yml
+.dockerignore

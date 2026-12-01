@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_landing_blocks_compare",
+  "info": {
+    "displayName": "Compare",
+    "description": "Comparison table: label plus two named columns (compare)"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "colLeft": { "type": "string" },
+    "colRight": { "type": "string" },
+    "rows": {
+      "type": "component",
+      "repeatable": true,
+      "component": "landing.compare-row"
+    }
+  }
+}

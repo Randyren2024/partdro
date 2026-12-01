@@ -1,0 +1,36 @@
+# Contabo VPS (Ubuntu) — Strapi CMS + Caddy auto-HTTPS reverse proxy.
+# Usage:
+#   cp .env.example .env   # then fill secrets + DATABASE_URL + Supabase keys
+#   docker compose up -d --build
+#   docker compose logs -f strapi
+# Point DNS: cms.droneworld.tech -> this server's IP (A/AAAA record).
+
+services:
+  strapi:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - NODE_ENV=production
+    expose:
+      - "1337"
+    # Strapi 5 admin build is memory-heavy; give it room.
+    shm_size: "1gb"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - strapi
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_landing_blocks_cta",
+  "info": {
+    "displayName": "Cta",
+    "description": "Closing call to action (cta)"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "text": { "type": "text" },
+    "visit": { "type": "string" }
+  }
+}

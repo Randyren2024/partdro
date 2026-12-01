@@ -1,0 +1,15 @@
+# Strapi build cache
+.strapi/
+# Local uploads (media goes to Supabase Storage, but ignore just in case)
+public/uploads/
+.tmp/
+# Local PostgreSQL cluster used for fast local dev/admin
+.pgdata/
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+# Build output
+dist/
+build/
+node_modules/

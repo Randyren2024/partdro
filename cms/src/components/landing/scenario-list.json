@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_landing_blocks_scenario_list",
+  "info": {
+    "displayName": "ScenarioList",
+    "description": "Titled section with scenario cards (scenarios)"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "lead": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "landing.scenario"
+    }
+  }
+}

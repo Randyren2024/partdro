@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_landing_card",
+  "info": {
+    "displayName": "Card",
+    "description": "Titled card with description and optional image"
+  },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "desc": { "type": "text" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

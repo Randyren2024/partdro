@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_landing_compare_row",
+  "info": {
+    "displayName": "CompareRow",
+    "description": "One comparison row: label plus left/right values"
+  },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "left": { "type": "string" },
+    "right": { "type": "string" }
+  }
+}

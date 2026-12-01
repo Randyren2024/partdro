@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_landing_blocks_spec_list",
+  "info": {
+    "displayName": "SpecList",
+    "description": "Titled section with a lead and label/value rows (specs)"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "lead": { "type": "text" },
+    "rows": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.spec-row"
+    }
+  }
+}

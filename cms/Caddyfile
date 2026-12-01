@@ -1,0 +1,6 @@
+# Caddy automatically provisions and renews TLS certificates for this hostname.
+# DNS: cms.droneworld.tech must resolve to this server before first start.
+cms.droneworld.tech {
+	encode zstd gzip
+	reverse_proxy strapi:1337
+}

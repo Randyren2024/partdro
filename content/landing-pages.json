@@ -1,0 +1,6033 @@
+[
+  {
+    "id": 2,
+    "documentId": "qewu9b4xg7h6sner9mhkkd00",
+    "slug": "y160-delivery-drone",
+    "name": "y160-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:31:21.005Z",
+    "updatedAt": "2026-11-27T13:31:21.955Z",
+    "publishedAt": "2026-11-27T13:31:21.064Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 2,
+        "kicker": "Partdro Delivery Drone",
+        "title1": "Cargo in Control",
+        "title2": "Y160 Delivery Drone",
+        "lead": "Industrial delivery drone with a 15 m lifting cable and 165 kg professional lifting capacity - a coaxial dual-rotor airframe for stable, precise cargo operations.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 9,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 10,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 11,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 2,
+        "items": [
+          {
+            "id": 12,
+            "label": "Max payload",
+            "value": "165 kg"
+          },
+          {
+            "id": 13,
+            "label": "Lifting cable",
+            "value": "15 m"
+          },
+          {
+            "id": 14,
+            "label": "LiDAR sensing",
+            "value": "360°"
+          },
+          {
+            "id": 15,
+            "label": "Dual-controller range",
+            "value": "30 km"
+          },
+          {
+            "id": 16,
+            "label": "Fleet communication",
+            "value": "4G"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 7,
+        "eyebrow": "Why choose it",
+        "title": "Heavy lifting, under control.",
+        "lead": "Six reasons operators pick the Y160 for demanding cargo missions.",
+        "cards": [
+          {
+            "id": 10,
+            "title": "Intelligent anti-sway",
+            "desc": "Rapid stabilization and precise hovering for instant stop-and-release.",
+            "image": null
+          },
+          {
+            "id": 11,
+            "title": "Automatic hook release",
+            "desc": "Ground-release support simplifies unloading and streamlines operations.",
+            "image": null
+          },
+          {
+            "id": 12,
+            "title": "Real-time weighing",
+            "desc": "Live load measurement prevents overloading for safer operations.",
+            "image": null
+          },
+          {
+            "id": 13,
+            "title": "Multi-drone coordination",
+            "desc": "A one-stop mission platform orchestrates entire drone fleets.",
+            "image": null
+          },
+          {
+            "id": 14,
+            "title": "4G network communication",
+            "desc": "Backend data synchronization and remote emergency control.",
+            "image": null
+          },
+          {
+            "id": 15,
+            "title": "Dual-controller operation",
+            "desc": "One-click control handover with a 30 km effective range.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Safety",
+        "title": "Omnidirectional sensing, intelligent decisions.",
+        "lead": "LiDAR and mmWave phased-array radar combine into a perception system where one plus one is greater than two.",
+        "cards": [
+          {
+            "id": 16,
+            "title": "360° LiDAR",
+            "desc": "Ultra-wide hemispherical FOV with 850,000 points per second of high-precision point clouds.",
+            "image": null
+          },
+          {
+            "id": 17,
+            "title": "mmWave phased-array radar",
+            "desc": "Accurately detects terrain variations; reliable in fog and mud.",
+            "image": null
+          },
+          {
+            "id": 18,
+            "title": "Smart anti-sway",
+            "desc": "Rapid stabilization with precise hovering for instant stop-and-release.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 5,
+        "eyebrow": "Engineering",
+        "title": "Built to lift.",
+        "lead": "A coaxial dual-rotor airframe engineered for stability and safety under heavy loads.",
+        "cards": [],
+        "image": {
+          "id": 199,
+          "documentId": "ktmph6ox3xzlb1nmpneeju5e",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/applications_dacf77e9fb.jpg",
+          "alternativeText": null,
+          "width": 943,
+          "height": 426,
+          "mime": "image/jpeg",
+          "name": "applications.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Autonomy",
+        "title": "One-stop mission platform.",
+        "lead": "Plan, monitor and control every delivery from a single platform.",
+        "cards": [],
+        "image": {
+          "id": 200,
+          "documentId": "k50x36456fon39ry9luyb5po",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/mission_platform_856d9186a7.jpg",
+          "alternativeText": null,
+          "width": 1920,
+          "height": 1080,
+          "mime": "image/jpeg",
+          "name": "mission-platform.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 2,
+        "eyebrow": "Get started",
+        "title": "Ready to move heavy cargo by air?",
+        "text": "Talk to our team about demos, pricing and deployment for your transport routes.",
+        "visit": "Back to home",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 14,
+    "documentId": "tzqjb0hk8wdd03wfl2qgf11m",
+    "slug": "c500-delivery-drone",
+    "name": "c500-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:31:59.325Z",
+    "updatedAt": "2026-11-27T13:32:00.809Z",
+    "publishedAt": "2026-11-27T13:31:59.365Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 10,
+        "kicker": "Heavy-Lift Cargo Drone",
+        "title1": "Heavy Payload,",
+        "title2": "Intelligent Flight",
+        "lead": "The Partdro C500 heavy-lift flight robot carries up to 240 kg on a single aircraft. Quad-axis eight-propeller design delivers 720 kg total thrust, while end-to-end autonomous decision-making and multi-drone cluster lifting redefine aerial transport.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 73,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 74,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 75,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 10,
+        "items": [
+          {
+            "id": 76,
+            "label": "Max payload (single)",
+            "value": "240 kg"
+          },
+          {
+            "id": 77,
+            "label": "Max flight speed",
+            "value": "90 km/h"
+          },
+          {
+            "id": 78,
+            "label": "Max flight distance",
+            "value": "35 km"
+          },
+          {
+            "id": 79,
+            "label": "Fastest full charge",
+            "value": "7 min"
+          },
+          {
+            "id": 80,
+            "label": "Ingress protection",
+            "value": "IP55"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 41,
+        "eyebrow": "",
+        "title": "Built for heavy transport jobs.",
+        "lead": "Six reasons operators pick the C500 for cargo missions that ground vehicles and cranes cannot cover.",
+        "cards": [
+          {
+            "id": 82,
+            "title": "240 kg single-aircraft payload",
+            "desc": "The heaviest in its class — 240 kg at sea level, still 160 kg at 6,000 m elevation.",
+            "image": null
+          },
+          {
+            "id": 83,
+            "title": "Cluster lifting up to 720 kg",
+            "desc": "Two drones lift 400 kg, four drones lift 720 kg in coordinated flight.",
+            "image": null
+          },
+          {
+            "id": 84,
+            "title": "Dual / quad battery flexibility",
+            "desc": "50 Ah CTB ultra-fast batteries switch between two- and four-pack modes; 5.5C charging fills in 7 minutes.",
+            "image": null
+          },
+          {
+            "id": 85,
+            "title": "Nine-eye vision + multi-source radar",
+            "desc": "360° surround view fused with 920,000-point LiDAR and dual millimeter-wave radar, 150 m detection range.",
+            "image": null
+          },
+          {
+            "id": 86,
+            "title": "30 km 4G+ image transmission",
+            "desc": "Fly far with confidence; single-aircraft dual control and 8-hour relay-station endurance.",
+            "image": null
+          },
+          {
+            "id": 87,
+            "title": "All-weather readiness",
+            "desc": "IP55 protection, level-6 wind resistance and -20°C to 50°C operating temperature.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 42,
+        "eyebrow": "",
+        "title": "",
+        "lead": "Layered safeguards keep people, cargo and aircraft protected through every phase of the mission.",
+        "cards": [
+          {
+            "id": 88,
+            "title": "Cyclic smart-carry solution",
+            "desc": "Human-machine separation keeps the operator away from the lift zone for safer operations.",
+            "image": null
+          },
+          {
+            "id": 89,
+            "title": "Equipped parachute",
+            "desc": "Reduces landing impact to lower risk and loss in emergencies.",
+            "image": null
+          },
+          {
+            "id": 90,
+            "title": "Full-domain awareness",
+            "desc": "Airframe status, power system and cargo are monitored in real time to cut risks early.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 38,
+        "eyebrow": "",
+        "title": "Stable structure, powerful propulsion.",
+        "lead": "Every part of the C500 is engineered around one mission: moving heavy cargo safely through demanding terrain and altitude.",
+        "cards": [],
+        "image": {
+          "id": 201,
+          "documentId": "p4h8m3nvhsy7qihoetyix440",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/energy_altitude_56ffbd1fbf.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "energy-altitude.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 39,
+        "eyebrow": "",
+        "title": "It sees, decides and flies.",
+        "lead": "An end-to-end neural network rebuilds aerial transport around autonomy — trillion-level on-device operations per second.",
+        "cards": [],
+        "image": {
+          "id": 202,
+          "documentId": "m0g86216pj9d8hgr3fjhdwin",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/tech_alt_ada74f1f54.jpg",
+          "alternativeText": null,
+          "width": 1600,
+          "height": 901,
+          "mime": "image/jpeg",
+          "name": "tech-alt.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 40,
+        "eyebrow": "",
+        "title": "",
+        "lead": "From single-aircraft precision lifts to four-drone cluster transport, the C500 adapts to the mission.",
+        "cards": [],
+        "image": {
+          "id": 203,
+          "documentId": "lgq10z85tc5bkf4bpyl7inq8",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/cluster_quad_7731509495.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "cluster-quad.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 2,
+        "eyebrow": "",
+        "title": "",
+        "lead": "Key figures for the C500 heavy-lift flight robot.",
+        "rows": [
+          {
+            "id": 1527,
+            "label": "Max payload",
+            "value": "240 kg"
+          },
+          {
+            "id": 1528,
+            "label": "Empty weight (excl. batteries)",
+            "value": "120 kg"
+          },
+          {
+            "id": 1529,
+            "label": "Power configuration",
+            "value": "Quad-axis eight-propeller, dual redundancy"
+          },
+          {
+            "id": 1530,
+            "label": "Propellers",
+            "value": "73-inch carbon-fiber folding"
+          },
+          {
+            "id": 1531,
+            "label": "Total thrust (quad-axis)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1532,
+            "label": "Max flight speed",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1533,
+            "label": "Wind resistance",
+            "value": "Level 6"
+          },
+          {
+            "id": 1534,
+            "label": "Ingress protection",
+            "value": "IP55"
+          },
+          {
+            "id": 1535,
+            "label": "Operating temperature",
+            "value": "-20°C to 50°C"
+          },
+          {
+            "id": 1536,
+            "label": "Battery configuration",
+            "value": "50 Ah CTB ultra-fast, dual/quad modes"
+          },
+          {
+            "id": 1537,
+            "label": "Charging performance",
+            "value": "5.5C ultra-fast, 7 min full"
+          },
+          {
+            "id": 1538,
+            "label": "Max flight distance",
+            "value": "35 km"
+          },
+          {
+            "id": 1539,
+            "label": "Perception system",
+            "value": "Nine-eye vision + 920k-point LiDAR + dual mmWave radar"
+          },
+          {
+            "id": 1540,
+            "label": "Detection range",
+            "value": "150 m"
+          },
+          {
+            "id": 1541,
+            "label": "Image transmission",
+            "value": "Up to 30 km 4G+"
+          },
+          {
+            "id": 1542,
+            "label": "Cluster lifting",
+            "value": "400 kg (dual) / 720 kg (quad)"
+          },
+          {
+            "id": 1543,
+            "label": "Service ceiling",
+            "value": "6,000 m"
+          },
+          {
+            "id": 1544,
+            "label": "FPV camera",
+            "value": "4K"
+          },
+          {
+            "id": 1545,
+            "label": "Flight autonomy",
+            "value": "End-to-end neural network"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 2,
+        "eyebrow": "",
+        "title": "",
+        "bigNumber": "240 kg",
+        "unitTitle": "Max single-aircraft payload",
+        "note": "Measured figures for the C500 heavy-lift cargo platform.",
+        "rows": [
+          {
+            "id": 1546,
+            "label": "Max payload (single aircraft)",
+            "value": "240 kg"
+          },
+          {
+            "id": 1547,
+            "label": "Total thrust (quad-axis)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1548,
+            "label": "Max flight distance",
+            "value": "35 km"
+          },
+          {
+            "id": 1549,
+            "label": "Max flight speed",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1550,
+            "label": "Perception detection range",
+            "value": "150 m"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 2,
+        "eyebrow": "",
+        "title": "Drone vs. ground transport.",
+        "colLeft": "Partdro C500",
+        "colRight": "Ground method",
+        "rows": [
+          {
+            "id": 7,
+            "label": "Load per trip",
+            "left": "Up to 240 kg",
+            "right": "Porter or small vehicle limits"
+          },
+          {
+            "id": 8,
+            "label": "Terrain access",
+            "left": "Mountains, plateaus, islands — direct line",
+            "right": "Requires roads or tracks"
+          },
+          {
+            "id": 9,
+            "label": "Build time on site",
+            "left": "No roads, towers or cranes needed",
+            "right": "Road works or crane setup"
+          },
+          {
+            "id": 10,
+            "label": "Safety risk",
+            "left": "No crew on the ground path",
+            "right": "Workers in hazardous terrain"
+          },
+          {
+            "id": 11,
+            "label": "Weather window",
+            "left": "Level-6 wind, -20°C to 50°C",
+            "right": "Often delayed by terrain and weather"
+          },
+          {
+            "id": 12,
+            "label": "Fleet scalability",
+            "left": "Cluster lifting to 720 kg",
+            "right": "Adds vehicles and crews linearly"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 10,
+        "eyebrow": "",
+        "title": "Ready to see it lift?",
+        "text": "Talk to our team about demos, pricing and deployment for your transport routes and sites.",
+        "visit": "",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 2,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 5,
+            "title": "Solar Farm Transport",
+            "desc": "Fly panels and equipment straight onto mountain slopes where vehicles cannot go.",
+            "image": {
+              "id": 204,
+              "documentId": "lnl4mcxtao8jm3j0oyaxw2in",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_solar_46a689b71f.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-solar.png"
+            }
+          },
+          {
+            "id": 6,
+            "title": "Timber Transport",
+            "desc": "Lift logs out of steep forest terrain without cutting new roads.",
+            "image": {
+              "id": 205,
+              "documentId": "uhjn8o4ovwf9yrfephbf7nbd",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_timber_03c21aa27b.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-timber.png"
+            }
+          },
+          {
+            "id": 7,
+            "title": "Steel & Construction",
+            "desc": "Move steel beams and materials across sites with precision hoisting.",
+            "image": {
+              "id": 206,
+              "documentId": "zcvvy6758drb2faz1pg9r3tj",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_steel_94a0f75b10.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-steel.png"
+            }
+          },
+          {
+            "id": 8,
+            "title": "Emergency Supplies",
+            "desc": "Deliver relief cargo to cut-off areas within minutes of takeoff.",
+            "image": {
+              "id": 207,
+              "documentId": "zg4nusfesxxw5w44isrmg28n",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_emergency_61695b70b2.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-emergency.png"
+            }
+          }
+        ],
+        "__component": "landing.scenario-list"
+      },
+      {
+        "id": 2,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://youtu.be/SXnInhaaUQ4",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 22,
+    "documentId": "t7fmdl0uan64quz4a3wmtpxh",
+    "slug": "sl80-delivery-drone",
+    "name": "sl80-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "spray",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:05.479Z",
+    "updatedAt": "2026-11-27T13:32:06.262Z",
+    "publishedAt": "2026-11-27T13:32:05.519Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 18,
+        "kicker": "Partdro Delivery Drone",
+        "title1": "Heavy Cargo, Long Endurance",
+        "title2": "SL80 Delivery Drone",
+        "lead": "Four high-energy-density semi-solid-state batteries as standard, 80 kg payload capacity and up to 30 minutes of flight endurance for mountainous transportation and emergency supply delivery.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 137,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 138,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 139,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 18,
+        "items": [
+          {
+            "id": 140,
+            "label": "Max payload",
+            "value": "80 kg"
+          },
+          {
+            "id": 141,
+            "label": "Flight endurance",
+            "value": "30 min"
+          },
+          {
+            "id": 142,
+            "label": "Semi-solid-state batteries",
+            "value": "4 x 56Ah"
+          },
+          {
+            "id": 143,
+            "label": "LiDAR sensing",
+            "value": "360°"
+          },
+          {
+            "id": 144,
+            "label": "Smart charger",
+            "value": "12 kW"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 79,
+        "eyebrow": "Why choose it",
+        "title": "Strong advantages where it matters.",
+        "lead": "Why operators choose the SL80 for demanding transport missions.",
+        "cards": [
+          {
+            "id": 154,
+            "title": "Dual-operator control",
+            "desc": "Enhanced operational safety with coordinated operation capability.",
+            "image": null
+          },
+          {
+            "id": 155,
+            "title": "Strong endurance",
+            "desc": "Four 56Ah 18S semi-solid-state batteries as standard.",
+            "image": null
+          },
+          {
+            "id": 156,
+            "title": "Long-range capability",
+            "desc": "Reach remote sites far beyond visual line of sight.",
+            "image": null
+          },
+          {
+            "id": 157,
+            "title": "360° LiDAR",
+            "desc": "Ultra-wide hemispherical FOV with 850,000 points per second.",
+            "image": null
+          },
+          {
+            "id": 158,
+            "title": "Parachute protection",
+            "desc": "Automatic deployment for safer landing in abnormal situations.",
+            "image": null
+          },
+          {
+            "id": 159,
+            "title": "All-terrain ready",
+            "desc": "Accurate operation in complex terrain and harsh weather.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 80,
+        "eyebrow": "Safety",
+        "title": "Omnidirectional sensing, intelligent decision-making.",
+        "lead": "LiDAR and mmWave phased-array radar combine into a perception system where one plus one is greater than two.",
+        "cards": [
+          {
+            "id": 160,
+            "title": "mmWave phased-array radar",
+            "desc": "Detects terrain variations for stable flight; reliable in fog and mud.",
+            "image": null
+          },
+          {
+            "id": 161,
+            "title": "360° LiDAR",
+            "desc": "360° horizontal and 90° vertical FOV with 850,000 points per second.",
+            "image": null
+          },
+          {
+            "id": 162,
+            "title": "Parachute system",
+            "desc": "Automatic deployment as propellers stop ensures safer landing.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 77,
+        "eyebrow": "Engineering",
+        "title": "Advanced power, efficient operations.",
+        "lead": "A 4-battery bay design built for long endurance.",
+        "cards": [],
+        "image": {
+          "id": 208,
+          "documentId": "d5jg2my21mwlt1iikzuvke3t",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/battery_e4bb655994.jpg",
+          "alternativeText": null,
+          "width": 750,
+          "height": 422,
+          "mime": "image/jpeg",
+          "name": "battery.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 78,
+        "eyebrow": "Autonomy",
+        "title": "Intelligent flight control.",
+        "lead": "Mature flight control technology for precise operation in complex conditions.",
+        "cards": [],
+        "image": {
+          "id": 209,
+          "documentId": "we4av9wmr6tgban5vi1apgjt",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/lidar_0f5f6c4f2b.jpg",
+          "alternativeText": null,
+          "width": 1200,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "name": "lidar.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 2,
+        "eyebrow": "Core capability",
+        "title": "Mission-ready modules.",
+        "lead": "The hardware and systems that make every transport mission efficient and safe.",
+        "nozzles": [
+          {
+            "id": 5,
+            "label": "",
+            "value": "",
+            "desc": "Two operators share one mission for enhanced safety and reliability."
+          },
+          {
+            "id": 6,
+            "label": "",
+            "value": "",
+            "desc": "Four semi-solid-state batteries power long transport cycles."
+          },
+          {
+            "id": 7,
+            "label": "",
+            "value": "",
+            "desc": "Long-distance links keep remote sites connected."
+          },
+          {
+            "id": 8,
+            "label": "",
+            "value": "",
+            "desc": "Propellers stop, the parachute deploys, cargo lands safely."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 18,
+        "eyebrow": "Get started",
+        "title": "Ready to deliver to hard-to-reach places?",
+        "text": "Talk to our team about demos, pricing and deployment for your transport routes.",
+        "visit": "Back to home",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 30,
+    "documentId": "wl3vzka9eht9c7dsgzkwz5oq",
+    "slug": "c15",
+    "name": "c15",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:06.308Z",
+    "updatedAt": "2026-11-27T13:32:07.450Z",
+    "publishedAt": "2026-11-27T13:32:06.320Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 10,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://txgcloud.obs.cn-east-3.myhuaweicloud.com/Overseas/%E6%B5%B7%E5%A4%96%E7%8B%AC%E7%AB%8B%E7%AB%99%E5%BB%BA%E7%AB%99%E7%B4%A0%E6%9D%90/C15/C15%E6%B8%85%E6%B4%97%E7%89%87%E6%AE%B5.mp4",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 38,
+    "documentId": "klpcld2t05ihyoutr6e3hsw9",
+    "slug": "yp800-delivery-drone",
+    "name": "yp800-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "spray",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:11.176Z",
+    "updatedAt": "2026-11-27T13:32:11.827Z",
+    "publishedAt": "2026-11-27T13:32:11.202Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 32,
+        "kicker": "Partdro Delivery Drone",
+        "title1": "Low-Altitude Transport",
+        "title2": "YP800 Delivery Drone",
+        "lead": "Next-generation low-altitude transportation with multiple power options, diverse transport configurations, long endurance and intelligent operation.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 249,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 250,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 251,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 32,
+        "items": [
+          {
+            "id": 252,
+            "label": "Max payload",
+            "value": "62 kg"
+          },
+          {
+            "id": 253,
+            "label": "Max flight range",
+            "value": "6000 m"
+          },
+          {
+            "id": 254,
+            "label": "Hoisting cable",
+            "value": "30 m"
+          },
+          {
+            "id": 255,
+            "label": "Cargo box",
+            "value": "52 L"
+          },
+          {
+            "id": 256,
+            "label": "Dual-control range",
+            "value": "30 km"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 135,
+        "eyebrow": "Why choose it",
+        "title": "Versatile transport, one platform.",
+        "lead": "Why the YP800 fits complex transport environments.",
+        "cards": [
+          {
+            "id": 280,
+            "title": "Folding structure",
+            "desc": "Wrap-around folding airframe for convenient transport.",
+            "image": null
+          },
+          {
+            "id": 281,
+            "title": "Aviation-grade aluminum",
+            "desc": "Airframe constructed from aviation-grade aluminum alloy.",
+            "image": null
+          },
+          {
+            "id": 282,
+            "title": "Multiple configurations",
+            "desc": "Release hook, smart hoisting or cargo box to fit the mission.",
+            "image": null
+          },
+          {
+            "id": 283,
+            "title": "Redundant power",
+            "desc": "Side-mounted dual 34Ah batteries with mutual redundancy.",
+            "image": null
+          },
+          {
+            "id": 284,
+            "title": "Fast charging",
+            "desc": "A 12 kW dual-channel air-cooled charger supports continuous cycling.",
+            "image": null
+          },
+          {
+            "id": 285,
+            "title": "Intelligent operation",
+            "desc": "Real-time flight status awareness and backend data synchronization.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 136,
+        "eyebrow": "Safety",
+        "title": "Safety and security, built in.",
+        "lead": "Automotive-grade sensing and passive protection on every flight.",
+        "cards": [
+          {
+            "id": 286,
+            "title": "Automotive-grade 4D radar",
+            "desc": "Durable and reliable with a maximum detection range of 150 m; proactively scans terrain changes.",
+            "image": null
+          },
+          {
+            "id": 287,
+            "title": "Parachute system",
+            "desc": "Opens immediately when the propellers stop in emergencies, ensuring safe landing.",
+            "image": null
+          },
+          {
+            "id": 288,
+            "title": "Weight detection",
+            "desc": "Continuous payload monitoring prevents overloading.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 133,
+        "eyebrow": "Engineering",
+        "title": "Designed for complex environments.",
+        "lead": "A quadrotor platform purpose-built for transport missions in mountains, waterways and urban spaces.",
+        "cards": [],
+        "image": {
+          "id": 210,
+          "documentId": "w9b8dv60f4jpb4jxnynvis39",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/design_b4195f1326.jpg",
+          "alternativeText": null,
+          "width": 1200,
+          "height": 675,
+          "mime": "image/jpeg",
+          "name": "design.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 134,
+        "eyebrow": "Efficient collaboration",
+        "title": "Every mission under control.",
+        "lead": "Efficient management of transport missions with real-time flight status awareness.",
+        "cards": [],
+        "image": {
+          "id": 211,
+          "documentId": "wh1flxxtd25hpbh8seavw4j4",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/collaboration_d675f86123.jpg",
+          "alternativeText": null,
+          "width": 1422,
+          "height": 499,
+          "mime": "image/jpeg",
+          "name": "collaboration.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 10,
+        "eyebrow": "Transport configurations",
+        "title": "Three ways to carry.",
+        "lead": "Swap between configurations to match the payload and the mission.",
+        "nozzles": [
+          {
+            "id": 37,
+            "label": "",
+            "value": "",
+            "desc": "Standard 15 m high-strength cable with 62 kg maximum payload; simple structure for convenient maintenance."
+          },
+          {
+            "id": 38,
+            "label": "",
+            "value": "",
+            "desc": "One-click emergency release, weight detection and up to 30 m cable length."
+          },
+          {
+            "id": 39,
+            "label": "",
+            "value": "",
+            "desc": "52 L capacity with convenient opening and closing and weight detection for safe operations."
+          },
+          {
+            "id": 40,
+            "label": "",
+            "value": "",
+            "desc": "Side-mounted dual 34Ah batteries with mutual redundancy."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 32,
+        "eyebrow": "Get started",
+        "title": "Ready to streamline your low-altitude logistics?",
+        "text": "Talk to our team about demos, pricing and deployment for your transport routes.",
+        "visit": "Back to home",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 46,
+    "documentId": "z89omabam1inq4ezw1bxbi01",
+    "slug": "d15r",
+    "name": "d15r",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "spray",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "applications",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "kit",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:11.873Z",
+    "updatedAt": "2026-11-27T13:32:11.954Z",
+    "publishedAt": "2026-11-27T13:32:11.886Z",
+    "locale": "en",
+    "seo": null,
+    "sections": [
+      {
+        "id": 40,
+        "kicker": "PARTDRO Cleaning Drone Series D15R",
+        "title1": "",
+        "title2": "",
+        "lead": "",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 12,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://youtu.be/2QOWvibN60c",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "en"
+  },
+  {
+    "id": 4,
+    "documentId": "qewu9b4xg7h6sner9mhkkd00",
+    "slug": "y160-delivery-drone",
+    "name": "y160-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:31:21.323Z",
+    "updatedAt": "2026-11-27T13:31:21.949Z",
+    "publishedAt": "2026-11-27T13:31:21.417Z",
+    "locale": "de",
+    "seo": null,
+    "sections": [
+      {
+        "id": 4,
+        "kicker": "Partdro Lieferdrohne",
+        "title1": "Fracht unter Kontrolle",
+        "title2": "Y160 Lieferdrohne",
+        "lead": "Industrielle Lieferdrohne mit 15 m Hebekabel und 165 kg professioneller Hubkraft - ein Luftfahrzeug mit koaxialen Doppelrotoren für stabile, präzise Lasteneinsätze.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 25,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 26,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 27,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 4,
+        "items": [
+          {
+            "id": 28,
+            "label": "Max. Nutzlast",
+            "value": "165 kg"
+          },
+          {
+            "id": 29,
+            "label": "Hebekabel",
+            "value": "15 m"
+          },
+          {
+            "id": 30,
+            "label": "LiDAR-Wahrnehmung",
+            "value": "360°"
+          },
+          {
+            "id": 31,
+            "label": "Reichweite der Doppel-Fernsteuerung",
+            "value": "30 km"
+          },
+          {
+            "id": 32,
+            "label": "Flottenkommunikation",
+            "value": "4G"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 15,
+        "eyebrow": "Ihre Vorteile",
+        "title": "Schwere Lasten, voll unter Kontrolle.",
+        "lead": "Sechs Gründe, warum Betreiber die Y160 für anspruchsvolle Lastenmissionen wählen.",
+        "cards": [
+          {
+            "id": 28,
+            "title": "Intelligente Schwingungsdämpfung",
+            "desc": "Schnelle Stabilisierung und präzises Schweben für sofortiges Stoppen und Absetzen.",
+            "image": null
+          },
+          {
+            "id": 29,
+            "title": "Automatische Hakenauslösung",
+            "desc": "Die Unterstützung der Bodenabgabe vereinfacht das Entladen und optimiert die Abläufe.",
+            "image": null
+          },
+          {
+            "id": 30,
+            "title": "Wiegung in Echtzeit",
+            "desc": "Die Live-Messung der Last verhindert Überladung für sicherere Einsätze.",
+            "image": null
+          },
+          {
+            "id": 31,
+            "title": "Multi-Drohnen-Koordination",
+            "desc": "Eine umfassende Missionsplattform orchestriert ganze Drohnenflotten.",
+            "image": null
+          },
+          {
+            "id": 32,
+            "title": "4G-Netzwerkkommunikation",
+            "desc": "Datensynchronisation mit dem Backend und Fernnotfallsteuerung.",
+            "image": null
+          },
+          {
+            "id": 33,
+            "title": "Betrieb mit Doppel-Fernsteuerung",
+            "desc": "Übernahme der Steuerung per Klick bei 30 km effektiver Reichweite.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 16,
+        "eyebrow": "Sicherheit",
+        "title": "Omnidirektionale Wahrnehmung, intelligente Entscheidungen.",
+        "lead": "LiDAR und mmWave-Phased-Array-Radar vereinen sich zu einem Wahrnehmungssystem, bei dem eins und eins mehr als zwei ergibt.",
+        "cards": [
+          {
+            "id": 34,
+            "title": "360°-LiDAR",
+            "desc": "Ultraweites hemisphärisches Sichtfeld mit 850.000 Punkten pro Sekunde an hochpräzisen Punktwolken.",
+            "image": null
+          },
+          {
+            "id": 35,
+            "title": "mmWave-Phased-Array-Radar",
+            "desc": "Erkennt Geländeveränderungen präzise; zuverlässig bei Nebel und Schlamm.",
+            "image": null
+          },
+          {
+            "id": 36,
+            "title": "Intelligente Schwingungsdämpfung",
+            "desc": "Schnelle Stabilisierung mit präzisem Schweben für sofortiges Stoppen und Absetzen.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 13,
+        "eyebrow": "Technik",
+        "title": "Gebaut zum Heben.",
+        "lead": "Ein Luftfahrzeug mit koaxialen Doppelrotoren, ausgelegt für Stabilität und Sicherheit unter schweren Lasten.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Autonomie",
+        "title": "Missionsplattform aus einem Guss.",
+        "lead": "Planen, überwachen und steuern Sie jede Lieferung über eine einzige Plattform.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 4,
+        "eyebrow": "Jetzt starten",
+        "title": "Bereit, schwere Lasten durch die Luft zu transportieren?",
+        "text": "Sprechen Sie mit unserem Team über Demonstrationen, Preise und den Einsatz für Ihre Transportrouten.",
+        "visit": "Zurück zur Startseite",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "de"
+  },
+  {
+    "id": 16,
+    "documentId": "tzqjb0hk8wdd03wfl2qgf11m",
+    "slug": "c500-delivery-drone",
+    "name": "c500-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:31:59.720Z",
+    "updatedAt": "2026-11-27T13:32:00.802Z",
+    "publishedAt": "2026-11-27T13:31:59.774Z",
+    "locale": "de",
+    "seo": null,
+    "sections": [
+      {
+        "id": 12,
+        "kicker": "Schwerlast-Cargo-Drohne",
+        "title1": "Hohe Nutzlast,",
+        "title2": "Intelligenter Flug",
+        "lead": "Der Partdro C500 Schwerlast-Flugroboter transportiert bis zu 240 kg pro Fluggerät. Der Vierachsen-Antrieb mit acht Propellern liefert 720 kg Gesamtschub, während autonome End-to-End-Entscheidungen und Schwarm-Heben den Lufttransport neu definieren.",
+        "badgeTitle": "Direkt ab Werk",
+        "badgeText": "Weltweite Lieferung und Support",
+        "ctaPrimary": "Angebot anfordern",
+        "ctaSecondary": "Vertrieb kontaktieren",
+        "image": null,
+        "stats": [
+          {
+            "id": 89,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 90,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 91,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 12,
+        "items": [
+          {
+            "id": 92,
+            "label": "Max. Nutzlast (einzel)",
+            "value": "240 kg"
+          },
+          {
+            "id": 93,
+            "label": "Max. Fluggeschwindigkeit",
+            "value": "90 km/h"
+          },
+          {
+            "id": 94,
+            "label": "Max. Flugdistanz",
+            "value": "35 km"
+          },
+          {
+            "id": 95,
+            "label": "Schnellste Vollladung",
+            "value": "7 Min."
+          },
+          {
+            "id": 96,
+            "label": "Schutzart",
+            "value": "IP55"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 51,
+        "eyebrow": "Warum es sich lohnt",
+        "title": "Gebaut für schwere Transportaufgaben.",
+        "lead": "Sechs Gründe, warum Betreiber das C500 für Transportmissionen wählen, die Bodenfahrzeuge und Krane nicht abdecken.",
+        "cards": [
+          {
+            "id": 100,
+            "title": "240 kg Nutzlast pro Fluggerät",
+            "desc": "Die höchste seiner Klasse: 240 kg auf Meereshöhe, immer noch 160 kg auf 6.000 m Höhe.",
+            "image": null
+          },
+          {
+            "id": 101,
+            "title": "Schwarm-Heben bis 720 kg",
+            "desc": "Zwei Drohnen heben 400 kg, vier Drohnen heben 720 kg im koordinierten Flug.",
+            "image": null
+          },
+          {
+            "id": 102,
+            "title": "Doppel-/Vierfach-Akku-Flexibilität",
+            "desc": "50-Ah-CTB-Ultraschnellakkus wechseln zwischen Zwei- und Vier-Modi; 5.5C-Laden ist in 7 Minuten voll.",
+            "image": null
+          },
+          {
+            "id": 103,
+            "title": "Neun-Augen-Vision + Multisensor-Radar",
+            "desc": "360°-Rundumsicht fusioniert mit 920.000-Punkte-LiDAR und dualem Millimeterwellen-Radar, 150 m Erkennungsbereich.",
+            "image": null
+          },
+          {
+            "id": 104,
+            "title": "30 km 4G+-Bildübertragung",
+            "desc": "Fliegen Sie weit mit Vertrauen; Ein-Flugzeug-Doppelsteuerung und 8 Stunden Relaisstation-Ausdauer.",
+            "image": null
+          },
+          {
+            "id": 105,
+            "title": "Bei jedem Wetter einsatzbereit",
+            "desc": "IP55-Schutzart, Windwiderstand Klasse 6 und Betriebstemperatur von -20 °C bis 50 °C.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 52,
+        "eyebrow": "Sicherheit",
+        "title": "Schutz des Bedieners zuerst.",
+        "lead": "Mehrschichtige Schutzmaßnahmen halten Menschen, Fracht und Fluggerät in jeder Missionsphase geschützt.",
+        "cards": [
+          {
+            "id": 106,
+            "title": "Zyklische Smart-Carry-Lösung",
+            "desc": "Mensch-Maschine-Trennung hält den Bediener vom Hubbereich fern für sicherere Einsätze.",
+            "image": null
+          },
+          {
+            "id": 107,
+            "title": "Fallschirm an Bord",
+            "desc": "Reduziert die Landestoßwirkung, um Risiko und Verlust im Notfall zu verringern.",
+            "image": null
+          },
+          {
+            "id": 108,
+            "title": "Ganzbereichs-Bewusstsein",
+            "desc": "Rumpfstatus, Energiesystem und Fracht werden in Echtzeit überwacht, um Risiken früh zu erkennen.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 48,
+        "eyebrow": "Technik",
+        "title": "Stabile Struktur, starke Propulsion.",
+        "lead": "Jedes Teil des C500 ist auf eine Mission ausgelegt: schwere Fracht sicher durch anspruchsvolles Gelände und große Höhen zu bewegen.",
+        "cards": [],
+        "image": {
+          "id": 201,
+          "documentId": "p4h8m3nvhsy7qihoetyix440",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/energy_altitude_56ffbd1fbf.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "energy-altitude.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 49,
+        "eyebrow": "Autonomie",
+        "title": "Es sieht, entscheidet und fliegt.",
+        "lead": "Ein End-to-End-Neuronalnetz baut Lufttransport auf Autonomie um — Billionen von On-Device-Operationen pro Sekunde.",
+        "cards": [],
+        "image": {
+          "id": 202,
+          "documentId": "m0g86216pj9d8hgr3fjhdwin",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/tech_alt_ada74f1f54.jpg",
+          "alternativeText": null,
+          "width": 1600,
+          "height": 901,
+          "mime": "image/jpeg",
+          "name": "tech-alt.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 50,
+        "eyebrow": "Im Einsatz",
+        "title": "Jeder Winkel abgedeckt.",
+        "lead": "Vom Präzisionsheben mit einem Fluggerät bis zum Schwarmtransport mit vier Drohnen: das C500 passt sich der Mission an.",
+        "cards": [],
+        "image": {
+          "id": 203,
+          "documentId": "lgq10z85tc5bkf4bpyl7inq8",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/cluster_quad_7731509495.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "cluster-quad.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 4,
+        "eyebrow": "Spezifikationen",
+        "title": "Technische Daten.",
+        "lead": "Kennzahlen des C500 Schwerlast-Flugroboters.",
+        "rows": [
+          {
+            "id": 1575,
+            "label": "Max. Nutzlast",
+            "value": "240 kg"
+          },
+          {
+            "id": 1576,
+            "label": "Leergewicht (ohne Akkus)",
+            "value": "120 kg"
+          },
+          {
+            "id": 1577,
+            "label": "Antriebskonfiguration",
+            "value": "Vierachsen-Achtpropeller, doppelte Redundanz"
+          },
+          {
+            "id": 1578,
+            "label": "Propeller",
+            "value": "73-Zoll-Kohlenfaser-Faltpropeller"
+          },
+          {
+            "id": 1579,
+            "label": "Gesamtschub (Vierachsen)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1580,
+            "label": "Max. Fluggeschwindigkeit",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1581,
+            "label": "Windwiderstand",
+            "value": "Klasse 6"
+          },
+          {
+            "id": 1582,
+            "label": "Schutzart",
+            "value": "IP55"
+          },
+          {
+            "id": 1583,
+            "label": "Betriebstemperatur",
+            "value": "-20 °C bis 50 °C"
+          },
+          {
+            "id": 1584,
+            "label": "Akkukonfiguration",
+            "value": "50-Ah-CTB-Ultraschnell, Doppel-/Vierfach-Modi"
+          },
+          {
+            "id": 1585,
+            "label": "Ladeleistung",
+            "value": "5.5C ultraschnell, 7 Min. voll"
+          },
+          {
+            "id": 1586,
+            "label": "Max. Flugdistanz",
+            "value": "35 km"
+          },
+          {
+            "id": 1587,
+            "label": "Wahrnehmungssystem",
+            "value": "Neun-Augen-Vision + 920k-Punkte-LiDAR + Dual-mmWave-Radar"
+          },
+          {
+            "id": 1588,
+            "label": "Erkennungsbereich",
+            "value": "150 m"
+          },
+          {
+            "id": 1589,
+            "label": "Bildübertragung",
+            "value": "Bis zu 30 km 4G+"
+          },
+          {
+            "id": 1590,
+            "label": "Schwarm-Heben",
+            "value": "400 kg (dual) / 720 kg (quad)"
+          },
+          {
+            "id": 1591,
+            "label": "Dienstgipfel",
+            "value": "6.000 m"
+          },
+          {
+            "id": 1592,
+            "label": "FPV-Kamera",
+            "value": "4K"
+          },
+          {
+            "id": 1593,
+            "label": "Flugautonomie",
+            "value": "End-to-End-Neuronalnetz"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 4,
+        "eyebrow": "Leistung",
+        "title": "Leistung, die skaliert.",
+        "bigNumber": "240 kg",
+        "unitTitle": "Max. Nutzlast pro Fluggerät",
+        "note": "Gemessene Werte der C500 Schwerlast-Plattform.",
+        "rows": [
+          {
+            "id": 1594,
+            "label": "Max. Nutzlast (einzelnes Fluggerät)",
+            "value": "240 kg"
+          },
+          {
+            "id": 1595,
+            "label": "Gesamtschub (Vierachsen)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1596,
+            "label": "Max. Flugdistanz",
+            "value": "35 km"
+          },
+          {
+            "id": 1597,
+            "label": "Max. Fluggeschwindigkeit",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1598,
+            "label": "Erkennungsbereich",
+            "value": "150 m"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 4,
+        "eyebrow": "Vergleich",
+        "title": "Drohne vs. Bodentransport.",
+        "colLeft": "Partdro C500",
+        "colRight": "Bodenmethode",
+        "rows": [
+          {
+            "id": 19,
+            "label": "Last pro Fahrt",
+            "left": "Bis zu 240 kg",
+            "right": "Grenzen von Träger oder Kleinfahrzeug"
+          },
+          {
+            "id": 20,
+            "label": "Geländezugang",
+            "left": "Berge, Hochebenen, Inseln — direkte Linie",
+            "right": "Erfordert Straßen oder Wege"
+          },
+          {
+            "id": 21,
+            "label": "Aufbau vor Ort",
+            "left": "Keine Straßen, Türme oder Krane nötig",
+            "right": "Straßenarbeiten oder Kraninstallation"
+          },
+          {
+            "id": 22,
+            "label": "Sicherheitsrisiko",
+            "left": "Kein Personal auf dem Bodenweg",
+            "right": "Arbeiter in gefährlichem Gelände"
+          },
+          {
+            "id": 23,
+            "label": "Wetterfenster",
+            "left": "Wind Klasse 6, -20 °C bis 50 °C",
+            "right": "Oft durch Gelände und Wetter verzögert"
+          },
+          {
+            "id": 24,
+            "label": "Flottenskalierung",
+            "left": "Schwarm-Heben bis 720 kg",
+            "right": "Fügt Fahrzeuge und Crews linear hinzu"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 12,
+        "eyebrow": "Loslegen",
+        "title": "Bereit, ihn heben zu sehen?",
+        "text": "Sprechen Sie mit unserem Team über Demos, Preise und Einsatz für Ihre Transportrouten und Standorte.",
+        "visit": "Zurück zur Startseite",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 4,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 13,
+            "title": "Solarpark-Transport",
+            "desc": "Fliegen Sie Paneele und Ausrüstung direkt auf Berghänge, wo Fahrzeuge nicht hinkommen.",
+            "image": {
+              "id": 204,
+              "documentId": "lnl4mcxtao8jm3j0oyaxw2in",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_solar_46a689b71f.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-solar.png"
+            }
+          },
+          {
+            "id": 14,
+            "title": "Holztransport",
+            "desc": "Heben Sie Stämme aus steilem Waldgelände, ohne neue Wege zu schneiden.",
+            "image": {
+              "id": 205,
+              "documentId": "uhjn8o4ovwf9yrfephbf7nbd",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_timber_03c21aa27b.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-timber.png"
+            }
+          },
+          {
+            "id": 15,
+            "title": "Stahl & Bau",
+            "desc": "Bewegen Sie Stahlträger und Materialien mit präzisem Heben über die Baustelle.",
+            "image": {
+              "id": 206,
+              "documentId": "zcvvy6758drb2faz1pg9r3tj",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_steel_94a0f75b10.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-steel.png"
+            }
+          },
+          {
+            "id": 16,
+            "title": "Notfalllieferungen",
+            "desc": "Liefern Sie Hilfsgüter in abgeschnittene Gebiete, Minuten nach dem Start.",
+            "image": {
+              "id": 207,
+              "documentId": "zg4nusfesxxw5w44isrmg28n",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_emergency_61695b70b2.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-emergency.png"
+            }
+          }
+        ],
+        "__component": "landing.scenario-list"
+      },
+      {
+        "id": 4,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://youtu.be/SXnInhaaUQ4",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "de"
+  },
+  {
+    "id": 24,
+    "documentId": "t7fmdl0uan64quz4a3wmtpxh",
+    "slug": "sl80-delivery-drone",
+    "name": "sl80-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:05.709Z",
+    "updatedAt": "2026-11-27T13:32:06.256Z",
+    "publishedAt": "2026-11-27T13:32:05.772Z",
+    "locale": "de",
+    "seo": null,
+    "sections": [
+      {
+        "id": 20,
+        "kicker": "Partdro Lieferdrohne",
+        "title1": "Schwere Fracht, lange Reichweite",
+        "title2": "SL80 Lieferdrohne",
+        "lead": "Vier halbfeste Batterien mit hoher Energiedichte serienmäßig, 80 kg Nutzlastkapazität und bis zu 30 Minuten Flugdauer für Transport in Gebirgsregionen und Notfalllieferungen.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 153,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 154,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 155,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 20,
+        "items": [
+          {
+            "id": 156,
+            "label": "Max. Nutzlast",
+            "value": "80 kg"
+          },
+          {
+            "id": 157,
+            "label": "Flugdauer",
+            "value": "30 min"
+          },
+          {
+            "id": 158,
+            "label": "Halbfeste Batterien",
+            "value": "4 x 56Ah"
+          },
+          {
+            "id": 159,
+            "label": "LiDAR-Wahrnehmung",
+            "value": "360°"
+          },
+          {
+            "id": 160,
+            "label": "Intelligentes Ladegerät",
+            "value": "12 kW"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 87,
+        "eyebrow": "Warum es sich lohnt",
+        "title": "Starke Vorteile, wo es darauf ankommt.",
+        "lead": "Warum Betreiber das SL80 für anspruchsvolle Transportmissionen wählen.",
+        "cards": [
+          {
+            "id": 172,
+            "title": "Steuerung mit zwei Operatoren",
+            "desc": "Mehr Sicherheit im Betrieb durch koordinierte Steuerung.",
+            "image": null
+          },
+          {
+            "id": 173,
+            "title": "Starke Ausdauer",
+            "desc": "Vier halbfeste 56Ah-18S-Batterien serienmäßig.",
+            "image": null
+          },
+          {
+            "id": 174,
+            "title": "Große Reichweite",
+            "desc": "Erreichen Sie abgelegene Standorte weit außerhalb der Sichtlinie.",
+            "image": null
+          },
+          {
+            "id": 175,
+            "title": "360°-LiDAR",
+            "desc": "Ultrabreites hemisphärisches Sichtfeld mit 850.000 Punkten pro Sekunde.",
+            "image": null
+          },
+          {
+            "id": 176,
+            "title": "Fallschirmschutz",
+            "desc": "Automatische Auslösung für eine sicherere Landung in Ausnahmesituationen.",
+            "image": null
+          },
+          {
+            "id": 177,
+            "title": "Für jedes Gelände bereit",
+            "desc": "Präziser Betrieb in komplexem Gelände und bei rauem Wetter.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 88,
+        "eyebrow": "Sicherheit",
+        "title": "Omnidirektionale Wahrnehmung, intelligente Entscheidungen.",
+        "lead": "LiDAR und Millimeterwellen-Phased-Array-Radar vereinen sich zu einem Wahrnehmungssystem, in dem eins plus eins mehr als zwei ergibt.",
+        "cards": [
+          {
+            "id": 178,
+            "title": "Millimeterwellen-Phased-Array-Radar",
+            "desc": "Erkennt Geländevariationen für stabilen Flug; zuverlässig bei Nebel und Schlamm.",
+            "image": null
+          },
+          {
+            "id": 179,
+            "title": "360°-LiDAR",
+            "desc": "360° horizontales und 90° vertikales Sichtfeld mit 850.000 Punkten pro Sekunde.",
+            "image": null
+          },
+          {
+            "id": 180,
+            "title": "Fallschirmsystem",
+            "desc": "Automatische Auslösung beim Propellerstopp sorgt für eine sicherere Landung.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 85,
+        "eyebrow": "Technik",
+        "title": "Fortschrittliche Energie, effizienter Betrieb.",
+        "lead": "Ein 4-Batterie-Schacht-Design für lange Einsatzdauer.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 86,
+        "eyebrow": "Autonomie",
+        "title": "Intelligente Flugsteuerung.",
+        "lead": "Ausgereifte Flugsteuerungstechnologie für präzise Einsätze unter komplexen Bedingungen.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 4,
+        "eyebrow": "Kernfähigkeit",
+        "title": "Missionsbereite Module.",
+        "lead": "Die Hardware und Systeme, die jede Transportmission effizient und sicher machen.",
+        "nozzles": [
+          {
+            "id": 13,
+            "label": "",
+            "value": "",
+            "desc": "Zwei Operatoren teilen sich eine Mission für mehr Sicherheit und Zuverlässigkeit."
+          },
+          {
+            "id": 14,
+            "label": "",
+            "value": "",
+            "desc": "Vier halbfeste Batterien versorgen lange Transportzyklen mit Energie."
+          },
+          {
+            "id": 15,
+            "label": "",
+            "value": "",
+            "desc": "Weitreichende Verbindungen halten abgelegene Standorte erreichbar."
+          },
+          {
+            "id": 16,
+            "label": "",
+            "value": "",
+            "desc": "Die Propeller stoppen, der Fallschirm öffnet sich, die Fracht landet sicher."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 20,
+        "eyebrow": "Jetzt starten",
+        "title": "Bereit, an schwer zugängliche Orte zu liefern?",
+        "text": "Sprechen Sie mit unserem Team über Demos, Preise und den Einsatz auf Ihren Transportrouten.",
+        "visit": "Zurück zur Startseite",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "de"
+  },
+  {
+    "id": 32,
+    "documentId": "wl3vzka9eht9c7dsgzkwz5oq",
+    "slug": "c15",
+    "name": "c15",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:06.529Z",
+    "updatedAt": "2026-11-27T13:32:07.444Z",
+    "publishedAt": "2026-11-27T13:32:06.580Z",
+    "locale": "de",
+    "seo": null,
+    "sections": [
+      {
+        "id": 26,
+        "kicker": "Reinigung aus der Luft",
+        "title1": "Allround-Reinigung aus der Luft,",
+        "title2": "Sicherer & intelligenter",
+        "lead": "Die Partdro C15 Reinigungsdrohne liefert 16-MPa-Hochdruckreinigung für Fassaden, Glasvorhangfassaden und Rotorblätter von Windkraftanlagen — mit einem 120-m-Hochdruckschlauch und bis zu 100 m Arbeitshöhe, gesteuert von nur einer Person.",
+        "badgeTitle": "Direkt ab Werk",
+        "badgeText": "Weltweiter Versand und Support",
+        "ctaPrimary": "Angebot einholen",
+        "ctaSecondary": "Vertrieb kontaktieren",
+        "image": null,
+        "stats": [
+          {
+            "id": 201,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 202,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 203,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 26,
+        "items": [
+          {
+            "id": 204,
+            "label": "Drohnengewicht (inkl. Akku)",
+            "value": "21 kg"
+          },
+          {
+            "id": 205,
+            "label": "Nenndruck",
+            "value": "16 MPa"
+          },
+          {
+            "id": 206,
+            "label": "Nenndurchfluss",
+            "value": "20 L/min"
+          },
+          {
+            "id": 207,
+            "label": "Hochdruckschlauch",
+            "value": "120 m"
+          },
+          {
+            "id": 208,
+            "label": "Max. Arbeitshöhe",
+            "value": "100 m"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 111,
+        "eyebrow": "Ihre Vorteile",
+        "title": "Gebaut für anspruchsvolle Reinigungsaufgaben.",
+        "lead": "Sechs Gründe, warum Fachbetriebe die C15 statt Gerüst- und Seilzugteams wählen.",
+        "cards": [
+          {
+            "id": 226,
+            "title": "Schlauchgebundene Wasserversorgung",
+            "desc": "Externer Wasseranschluss ermöglicht Dauerbetrieb ohne häufiges Nachfüllen.",
+            "image": null
+          },
+          {
+            "id": 227,
+            "title": "Hochdruckreinigung",
+            "desc": "16 MPa Maximaldruck entfernt hartnäckigen Schmutz mühelos bei 20 L/min.",
+            "image": null
+          },
+          {
+            "id": 228,
+            "title": "Extra grosser Aktionsradius",
+            "desc": "120 m Schlauch und bis zu 100 m Arbeitshöhe decken grossflächige Fassaden ab.",
+            "image": null
+          },
+          {
+            "id": 229,
+            "title": "Leichter Ein-Personen-Betrieb",
+            "desc": "Die 21-kg-Zelle lässt sich von einer Person leicht transportieren und fliegen.",
+            "image": null
+          },
+          {
+            "id": 230,
+            "title": "Korrosionsbeständiges Waschsystem",
+            "desc": "Kompatibel mit mehreren Reinigungsmitteln und bleibt wie neu.",
+            "image": null
+          },
+          {
+            "id": 231,
+            "title": "IP67-Schutzklasse",
+            "desc": "Widerstandsfähig gegen Wind, Regen und Staub für zuverlässige Aussenarbeit.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 112,
+        "eyebrow": "Sicherheit",
+        "title": "Volle Übersicht für sicherere Einsätze.",
+        "lead": "Mehrschichtige Sensorik hält die Drohne auf sicherem Abstand und gibt dem Bediener eine klare Sicht auf jeden Fleck.",
+        "cards": [
+          {
+            "id": 232,
+            "title": "Millimeterwellen-Radar",
+            "desc": "Erkennt den Gebäudeabstand präzise für einen stabilen Sicherheitsabstand.",
+            "image": null
+          },
+          {
+            "id": 233,
+            "title": "Echtzeit-FPV-Feed",
+            "desc": "Macht auch schwer erreichbare Flecken für den Bediener klar sichtbar.",
+            "image": null
+          },
+          {
+            "id": 234,
+            "title": "RTK-Hochpräzisionspositionierung",
+            "desc": "Zentimetergenaue Präzision für volle Flugkontrolle.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 109,
+        "eyebrow": "Engineering",
+        "title": "Leicht und flexibel, einfach zu bedienen.",
+        "lead": "Eine kompakte Zelle, konzipiert für die Realität der Fassadenarbeit: schnell aufgebaut, einfach zu warten, leicht in engen Bereichen zu positionieren.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 110,
+        "eyebrow": "Im Einsatz",
+        "title": "Jeder Winkel abgedeckt.",
+        "lead": "Vom Sprüharm bis zum Sensorbehälter ist jedes Teil der C15 für die Fassadenarbeit gebaut.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 10,
+        "eyebrow": "Spezifikationen",
+        "title": "Technische Spezifikationen.",
+        "lead": "Wichtige Kenndaten der C15 Reinigungsplattform für die Luft.",
+        "rows": [
+          {
+            "id": 1719,
+            "label": "Drohnengewicht (inkl. Akku)",
+            "value": "21 kg"
+          },
+          {
+            "id": 1720,
+            "label": "Sprüharmlänge",
+            "value": "1,6 m"
+          },
+          {
+            "id": 1721,
+            "label": "Max. Fluggeschwindigkeit",
+            "value": "10 m/s"
+          },
+          {
+            "id": 1722,
+            "label": "Hochdruckschlauchlänge",
+            "value": "120 m"
+          },
+          {
+            "id": 1723,
+            "label": "Max. Arbeitshöhe",
+            "value": "100 m"
+          },
+          {
+            "id": 1724,
+            "label": "Akkukapazität",
+            "value": "20 Ah"
+          },
+          {
+            "id": 1725,
+            "label": "Nenndruck",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1726,
+            "label": "Nenndurchfluss",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1727,
+            "label": "Schutzklasse",
+            "value": "IP67"
+          },
+          {
+            "id": 1728,
+            "label": "Positionierung",
+            "value": "RTK-Hochpräzision"
+          },
+          {
+            "id": 1729,
+            "label": "Hinderniswahrnehmung",
+            "value": "Millimeterwellen-Radar"
+          },
+          {
+            "id": 1730,
+            "label": "Lagebewusstsein",
+            "value": "Echtzeit-FPV-Kamera"
+          },
+          {
+            "id": 1731,
+            "label": "Zelle",
+            "value": "Hochfestes Aluminium"
+          },
+          {
+            "id": 1732,
+            "label": "Montage",
+            "value": "Modular, Schnellverschluss"
+          },
+          {
+            "id": 1733,
+            "label": "Wasserversorgung",
+            "value": "Schlauchgebundener Anschluss"
+          },
+          {
+            "id": 1734,
+            "label": "Reinigungsmittel",
+            "value": "Mehrere Typen kompatibel"
+          },
+          {
+            "id": 1735,
+            "label": "Bedienung",
+            "value": "Ein-Personen"
+          },
+          {
+            "id": 1736,
+            "label": "Waschsystem",
+            "value": "Korrosionsbeständig"
+          },
+          {
+            "id": 1737,
+            "label": "Anwendungen",
+            "value": "Fassaden & Windkraftanlagen"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 10,
+        "eyebrow": "Leistung",
+        "title": "Reinigungsleistung, die skaliert.",
+        "bigNumber": "100 m",
+        "unitTitle": "Max. Arbeitshöhe",
+        "note": "Gemessene Werte des C15-Hochdruckwaschsystems.",
+        "rows": [
+          {
+            "id": 1738,
+            "label": "Nenndruck",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1739,
+            "label": "Nenndurchfluss",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1740,
+            "label": "Sprüharmlänge",
+            "value": "1,6 m"
+          },
+          {
+            "id": 1741,
+            "label": "Hochdruckschlauch",
+            "value": "120 m"
+          },
+          {
+            "id": 1742,
+            "label": "Max. Fluggeschwindigkeit",
+            "value": "10 m/s"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 10,
+        "eyebrow": "Vergleich",
+        "title": "Drohne vs. manuelle Fassadenreinigung.",
+        "colLeft": "Partdro C15",
+        "colRight": "Manuelle Methode",
+        "rows": [
+          {
+            "id": 55,
+            "label": "Effizienz",
+            "left": "Grosse Fassaden in Minuten",
+            "right": "Langsam, Abschnitt für Abschnitt"
+          },
+          {
+            "id": 56,
+            "label": "Kosten pro m²",
+            "left": "Kein Gerüst erforderlich",
+            "right": "Gerüst- und Gondelmiete"
+          },
+          {
+            "id": 57,
+            "label": "Sicherheitsrisiko",
+            "left": "Bediener bleibt am Boden",
+            "right": "Arbeiter in der Höhe"
+          },
+          {
+            "id": 58,
+            "label": "Konstante Qualität",
+            "left": "Stabiler 16-MPa-Strahl",
+            "right": "Je nach Team unterschiedlich"
+          },
+          {
+            "id": 59,
+            "label": "Erreichbare Höhen",
+            "left": "Bis zu 100 m Arbeitshöhe",
+            "right": "Durch Ausrüstung begrenzt"
+          },
+          {
+            "id": 60,
+            "label": "Aufbauzeit",
+            "left": "Minuten",
+            "right": "Stunden des Aufbaus"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 26,
+        "eyebrow": "Jetzt starten",
+        "title": "Bereit, es in Aktion zu sehen?",
+        "text": "Sprechen Sie mit unserem Team über Demos, Preise und den Einsatz für Ihre Gebäude oder Windparks.",
+        "visit": "Zurück zur Startseite",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 10,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 37,
+            "title": "Hochhausreinigung",
+            "desc": "Fassaden und Vorhangfassaden waschen ohne Gondeln oder Seilzug.",
+            "image": null
+          },
+          {
+            "id": 38,
+            "title": "Windkraftanlagen-Wartung",
+            "desc": "Rotorblätter und Gondeln im gesamten Windpark reinigen.",
+            "image": null
+          },
+          {
+            "id": 39,
+            "title": "Glasvorhangfassaden-Reinigung",
+            "desc": "Schlauchgebundene Wasserversorgung hält den Strahl in voller Höhe stabil.",
+            "image": null
+          },
+          {
+            "id": 40,
+            "title": "FPV-Präzisionszielung",
+            "desc": "Der Echtzeit-Kamerafeed macht schwer erreichbare Flecken klar sichtbar.",
+            "image": null
+          }
+        ],
+        "__component": "landing.scenario-list"
+      }
+    ],
+    "__locale": "de"
+  },
+  {
+    "id": 40,
+    "documentId": "klpcld2t05ihyoutr6e3hsw9",
+    "slug": "yp800-delivery-drone",
+    "name": "yp800-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:11.360Z",
+    "updatedAt": "2026-11-27T13:32:11.822Z",
+    "publishedAt": "2026-11-27T13:32:11.387Z",
+    "locale": "de",
+    "seo": null,
+    "sections": [
+      {
+        "id": 34,
+        "kicker": "Partdro Lieferdrohne",
+        "title1": "Transport in niedriger Flughöhe",
+        "title2": "YP800 Lieferdrohne",
+        "lead": "Transportlösung der nächsten Generation in niedriger Flughöhe mit mehreren Energieoptionen, vielfältigen Transportkonfigurationen, langer Flugdauer und intelligentem Betrieb.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 265,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 266,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 267,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 34,
+        "items": [
+          {
+            "id": 268,
+            "label": "Maximale Nutzlast",
+            "value": "62 kg"
+          },
+          {
+            "id": 269,
+            "label": "Maximale Flugreichweite",
+            "value": "6000 m"
+          },
+          {
+            "id": 270,
+            "label": "Hebeseil",
+            "value": "30 m"
+          },
+          {
+            "id": 271,
+            "label": "Transportbox",
+            "value": "52 L"
+          },
+          {
+            "id": 272,
+            "label": "Reichweite Doppelsteuerung",
+            "value": "30 km"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 143,
+        "eyebrow": "Warum sie überzeugt",
+        "title": "Vielseitiger Transport, eine Plattform.",
+        "lead": "Warum der YP800 für komplexe Transportumgebungen geeignet ist.",
+        "cards": [
+          {
+            "id": 298,
+            "title": "Faltbare Struktur",
+            "desc": "Der Rahmen lässt sich um den Rumpf falten – ideal für den Transport.",
+            "image": null
+          },
+          {
+            "id": 299,
+            "title": "Luftfahrttaugliches Aluminium",
+            "desc": "Rahmen gefertigt aus einer Aluminiumlegierung der Luftfahrtklasse.",
+            "image": null
+          },
+          {
+            "id": 300,
+            "title": "Mehrere Konfigurationen",
+            "desc": "Auslösehaken, intelligentes Heben oder Transportbox passend zum Einsatz.",
+            "image": null
+          },
+          {
+            "id": 301,
+            "title": "Redundante Stromversorgung",
+            "desc": "Seitlich montierte doppelte 34Ah-Akkus mit gegenseitiger Redundanz.",
+            "image": null
+          },
+          {
+            "id": 302,
+            "title": "Schnelles Laden",
+            "desc": "Ein 12-kW-Ladegerät mit zwei Kanälen und Luftkühlung ermöglicht kontinuierliche Ladezyklen.",
+            "image": null
+          },
+          {
+            "id": 303,
+            "title": "Intelligenter Betrieb",
+            "desc": "Flugstatus in Echtzeit und Synchronisation der Daten mit der Plattform.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 144,
+        "eyebrow": "Sicherheit",
+        "title": "Sicherheit ab Werk integriert.",
+        "lead": "Sensorik in Automobilqualität und passiver Schutz bei jedem Flug.",
+        "cards": [
+          {
+            "id": 304,
+            "title": "4D-Radar in Automobilqualität",
+            "desc": "Langlebig und zuverlässig, mit maximal 150 m Erkennungsreichweite; scannt proaktiv Geländeveränderungen.",
+            "image": null
+          },
+          {
+            "id": 305,
+            "title": "Fallschirmsystem",
+            "desc": "Öffnet sich im Notfall sofort, wenn die Propeller stoppen, und gewährleistet eine sichere Landung.",
+            "image": null
+          },
+          {
+            "id": 306,
+            "title": "Gewichtserkennung",
+            "desc": "Kontinuierliche Nutzlastüberwachung verhindert Überladung.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 141,
+        "eyebrow": "Engineering",
+        "title": "Entwickelt für komplexe Umgebungen.",
+        "lead": "Eine Quadrocopter-Plattform, speziell entwickelt für Transporteinsätze in Bergen, an Wasserwegen und im städtischen Raum.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 142,
+        "eyebrow": "Effiziente Zusammenarbeit",
+        "title": "Jeder Einsatz unter Kontrolle.",
+        "lead": "Effizientes Einsatzmanagement mit Flugstatus in Echtzeit.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 12,
+        "eyebrow": "Transportkonfigurationen",
+        "title": "Drei Arten zu transportieren.",
+        "lead": "Wechseln Sie zwischen Konfigurationen, passend zu Nutzlast und Einsatz.",
+        "nozzles": [
+          {
+            "id": 45,
+            "label": "",
+            "value": "",
+            "desc": "Standard-Hochlastseil mit 15 m Länge und maximal 62 kg Nutzlast; einfacher Aufbau für unkomplizierte Wartung."
+          },
+          {
+            "id": 46,
+            "label": "",
+            "value": "",
+            "desc": "Notauslösung per Knopfdruck, Gewichtserkennung und Seillänge von bis zu 30 m."
+          },
+          {
+            "id": 47,
+            "label": "",
+            "value": "",
+            "desc": "52 L Volumen mit komfortabler Öffnung und Schließung sowie Gewichtserkennung für sichere Einsätze."
+          },
+          {
+            "id": 48,
+            "label": "",
+            "value": "",
+            "desc": "Seitlich montierte doppelte 34Ah-Akkus mit gegenseitiger Redundanz."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 34,
+        "eyebrow": "Jetzt starten",
+        "title": "Bereit, Ihre Logistik in niedriger Flughöhe zu optimieren?",
+        "text": "Sprechen Sie mit unserem Team über Demo-Vorführungen, Preise und den Einsatz auf Ihren Transportrouten.",
+        "visit": "Zurück zur Startseite",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "de"
+  },
+  {
+    "id": 6,
+    "documentId": "qewu9b4xg7h6sner9mhkkd00",
+    "slug": "y160-delivery-drone",
+    "name": "y160-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:31:21.581Z",
+    "updatedAt": "2026-11-27T13:31:21.961Z",
+    "publishedAt": "2026-11-27T13:31:21.609Z",
+    "locale": "es",
+    "seo": null,
+    "sections": [
+      {
+        "id": 6,
+        "kicker": "Dron de reparto Partdro",
+        "title1": "Carga bajo control",
+        "title2": "Dron de reparto Y160",
+        "lead": "Dron de reparto industrial con cable de elevación de 15 m y capacidad profesional de elevación de 165 kg: fuselaje de doble rotor coaxial para operaciones de carga estables y precisas.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 41,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 42,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 43,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 6,
+        "items": [
+          {
+            "id": 44,
+            "label": "Carga útil máxima",
+            "value": "165 kg"
+          },
+          {
+            "id": 45,
+            "label": "Cable de elevación",
+            "value": "15 m"
+          },
+          {
+            "id": 46,
+            "label": "Percepción LiDAR",
+            "value": "360°"
+          },
+          {
+            "id": 47,
+            "label": "Alcance del doble mando",
+            "value": "30 km"
+          },
+          {
+            "id": 48,
+            "label": "Comunicación de flota",
+            "value": "4G"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 23,
+        "eyebrow": "Por qué elegirlo",
+        "title": "Carga pesada, bajo control.",
+        "lead": "Seis razones por las que los operadores eligen el Y160 para misiones de carga exigentes.",
+        "cards": [
+          {
+            "id": 46,
+            "title": "Antibalanceo inteligente",
+            "desc": "Estabilización rápida y vuelo estacionario preciso para detenerse y soltar la carga al instante.",
+            "image": null
+          },
+          {
+            "id": 47,
+            "title": "Liberación automática del gancho",
+            "desc": "La suelta de carga en tierra simplifica la descarga y agiliza las operaciones.",
+            "image": null
+          },
+          {
+            "id": 48,
+            "title": "Pesaje en tiempo real",
+            "desc": "La medición de la carga en vivo evita sobrecargas y hace las operaciones más seguras.",
+            "image": null
+          },
+          {
+            "id": 49,
+            "title": "Coordinación de múltiples drones",
+            "desc": "Una plataforma de misión integral orquesta flotas enteras de drones.",
+            "image": null
+          },
+          {
+            "id": 50,
+            "title": "Comunicación por red 4G",
+            "desc": "Sincronización de datos con el backend y control de emergencia remoto.",
+            "image": null
+          },
+          {
+            "id": 51,
+            "title": "Operación con doble mando",
+            "desc": "Traspaso del control con un clic y un alcance efectivo de 30 km.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 24,
+        "eyebrow": "Seguridad",
+        "title": "Percepción omnidireccional, decisiones inteligentes.",
+        "lead": "El LiDAR y el radar mmWave de antenas en fase se combinan en un sistema de percepción donde uno más uno es mayor que dos.",
+        "cards": [
+          {
+            "id": 52,
+            "title": "LiDAR de 360°",
+            "desc": "Campo de visión hemisférico ultraamplio con 850.000 puntos por segundo de nubes de puntos de alta precisión.",
+            "image": null
+          },
+          {
+            "id": 53,
+            "title": "Radar mmWave de antenas en fase",
+            "desc": "Detecta con precisión las variaciones del terreno; fiable en niebla y barro.",
+            "image": null
+          },
+          {
+            "id": 54,
+            "title": "Antibalanceo inteligente",
+            "desc": "Estabilización rápida y vuelo estacionario preciso para detenerse y soltar la carga al instante.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 21,
+        "eyebrow": "Ingeniería",
+        "title": "Diseñado para elevar.",
+        "lead": "Un fuselaje de doble rotor coaxial diseñado para la estabilidad y la seguridad con cargas pesadas.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 22,
+        "eyebrow": "Autonomía",
+        "title": "Plataforma de misión integral.",
+        "lead": "Planifique, monitoree y controle cada entrega desde una sola plataforma.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Comience ahora",
+        "title": "¿Listo para transportar carga pesada por vía aérea?",
+        "text": "Hable con nuestro equipo sobre demostraciones, precios y despliegue para sus rutas de transporte.",
+        "visit": "Volver al inicio",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "es"
+  },
+  {
+    "id": 18,
+    "documentId": "tzqjb0hk8wdd03wfl2qgf11m",
+    "slug": "c500-delivery-drone",
+    "name": "c500-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:00.162Z",
+    "updatedAt": "2026-11-27T13:32:00.814Z",
+    "publishedAt": "2026-11-27T13:32:00.192Z",
+    "locale": "es",
+    "seo": null,
+    "sections": [
+      {
+        "id": 14,
+        "kicker": "Dron de carga pesada",
+        "title1": "Carga pesada,",
+        "title2": "Vuelo inteligente",
+        "lead": "El robot volador de carga pesada Partdro C500 transporta hasta 240 kg en una sola aeronave. La configuración de cuatro ejes y ocho hélices ofrece 720 kg de empuje total, mientras que la toma de decisiones autónoma de extremo a extremo y el traslado en enjambre redefinen el transporte aéreo.",
+        "badgeTitle": "Venta directa de fábrica",
+        "badgeText": "Envíos y soporte mundial",
+        "ctaPrimary": "Solicitar presupuesto",
+        "ctaSecondary": "Contactar ventas",
+        "image": null,
+        "stats": [
+          {
+            "id": 105,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 106,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 107,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 14,
+        "items": [
+          {
+            "id": 108,
+            "label": "Carga máxima (individual)",
+            "value": "240 kg"
+          },
+          {
+            "id": 109,
+            "label": "Velocidad máxima",
+            "value": "90 km/h"
+          },
+          {
+            "id": 110,
+            "label": "Distancia máxima",
+            "value": "35 km"
+          },
+          {
+            "id": 111,
+            "label": "Carga completa más rápida",
+            "value": "7 min"
+          },
+          {
+            "id": 112,
+            "label": "Protección de ingreso",
+            "value": "IP55"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 61,
+        "eyebrow": "Por qué elegirlo",
+        "title": "Diseñado para trabajos de transporte pesado.",
+        "lead": "Seis razones por las que los operadores eligen el C500 para misiones de carga que los vehículos terrestres y las grúas no pueden cubrir.",
+        "cards": [
+          {
+            "id": 118,
+            "title": "240 kg de carga por aeronave",
+            "desc": "La más alta de su clase: 240 kg a nivel del mar, y aún 160 kg a 6.000 m de altitud.",
+            "image": null
+          },
+          {
+            "id": 119,
+            "title": "Traslado en enjambre de hasta 720 kg",
+            "desc": "Dos drones levantan 400 kg; cuatro drones levantan 720 kg en vuelo coordinado.",
+            "image": null
+          },
+          {
+            "id": 120,
+            "title": "Flexibilidad de baterías dobles/cuádruples",
+            "desc": "Las baterías ultrarrápidas CTB de 50 Ah alternan entre modos de dos y cuatro unidades; la carga 5.5C se completa en 7 minutos.",
+            "image": null
+          },
+          {
+            "id": 121,
+            "title": "Visión de nueve ojos + radar de múltiples fuentes",
+            "desc": "Visión envolvente 360° fusionada con LiDAR de 920.000 puntos y radar milimétrico dual, con 150 m de alcance de detección.",
+            "image": null
+          },
+          {
+            "id": 122,
+            "title": "Transmisión de imágenes 4G+ de 30 km",
+            "desc": "Vuele lejos con confianza; control dual de una sola aeronave y 8 horas de autonomía de la estación repetidora.",
+            "image": null
+          },
+          {
+            "id": 123,
+            "title": "Listo para todo tipo de clima",
+            "desc": "Protección IP55, resistencia al viento de nivel 6 y temperatura de operación de -20 °C a 50 °C.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 62,
+        "eyebrow": "Seguridad",
+        "title": "Primero, la protección del operador.",
+        "lead": "Salvaguardas por capas mantienen a las personas, la carga y la aeronave protegidas en cada fase de la misión.",
+        "cards": [
+          {
+            "id": 124,
+            "title": "Solución de transporte inteligente cíclica",
+            "desc": "La separación persona-máquina mantiene al operador alejado de la zona de izado para operaciones más seguras.",
+            "image": null
+          },
+          {
+            "id": 125,
+            "title": "Paracaídas incorporado",
+            "desc": "Reduce el impacto de aterrizaje para disminuir riesgos y pérdidas en emergencias.",
+            "image": null
+          },
+          {
+            "id": 126,
+            "title": "Conciencia de dominio completo",
+            "desc": "El estado del fuselaje, el sistema de energía y la carga se monitorean en tiempo real para reducir riesgos a tiempo.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 58,
+        "eyebrow": "Ingeniería",
+        "title": "Estructura estable, propulsión potente.",
+        "lead": "Cada componente del C500 está diseñado para una sola misión: transportar carga pesada de forma segura por terrenos exigentes y en grandes altitudes.",
+        "cards": [],
+        "image": {
+          "id": 201,
+          "documentId": "p4h8m3nvhsy7qihoetyix440",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/energy_altitude_56ffbd1fbf.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "energy-altitude.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 59,
+        "eyebrow": "Autonomía",
+        "title": "Ve, decide y vuela.",
+        "lead": "Una red neuronal de extremo a extremo transforma el transporte aéreo en autonomía pura: billones de operaciones por segundo directamente en el dispositivo.",
+        "cards": [],
+        "image": {
+          "id": 202,
+          "documentId": "m0g86216pj9d8hgr3fjhdwin",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/tech_alt_ada74f1f54.jpg",
+          "alternativeText": null,
+          "width": 1600,
+          "height": 901,
+          "mime": "image/jpeg",
+          "name": "tech-alt.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 60,
+        "eyebrow": "En el campo",
+        "title": "Cubierto desde todos los ángulos.",
+        "lead": "Desde izados de precisión con una sola aeronave hasta el transporte en enjambre de cuatro drones, el C500 se adapta a la misión.",
+        "cards": [],
+        "image": {
+          "id": 203,
+          "documentId": "lgq10z85tc5bkf4bpyl7inq8",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/cluster_quad_7731509495.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "cluster-quad.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Especificaciones",
+        "title": "Especificaciones técnicas.",
+        "lead": "Cifras clave del robot volador de carga pesada C500.",
+        "rows": [
+          {
+            "id": 1623,
+            "label": "Carga máxima",
+            "value": "240 kg"
+          },
+          {
+            "id": 1624,
+            "label": "Peso en vacío (sin baterías)",
+            "value": "120 kg"
+          },
+          {
+            "id": 1625,
+            "label": "Configuración de potencia",
+            "value": "Cuatro ejes, ocho hélices, doble redundancia"
+          },
+          {
+            "id": 1626,
+            "label": "Hélices",
+            "value": "Plegables de fibra de carbono de 73 pulgadas"
+          },
+          {
+            "id": 1627,
+            "label": "Empuje total (cuatro ejes)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1628,
+            "label": "Velocidad máxima",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1629,
+            "label": "Resistencia al viento",
+            "value": "Nivel 6"
+          },
+          {
+            "id": 1630,
+            "label": "Protección de ingreso",
+            "value": "IP55"
+          },
+          {
+            "id": 1631,
+            "label": "Temperatura de operación",
+            "value": "-20 °C a 50 °C"
+          },
+          {
+            "id": 1632,
+            "label": "Configuración de baterías",
+            "value": "CTB ultrarrápida de 50 Ah, modos dual/cuádruple"
+          },
+          {
+            "id": 1633,
+            "label": "Rendimiento de carga",
+            "value": "5.5C ultrarrápida, completa en 7 min"
+          },
+          {
+            "id": 1634,
+            "label": "Distancia máxima de vuelo",
+            "value": "35 km"
+          },
+          {
+            "id": 1635,
+            "label": "Sistema de percepción",
+            "value": "Visión de nueve ojos + LiDAR de 920k puntos + radar milimétrico dual"
+          },
+          {
+            "id": 1636,
+            "label": "Alcance de detección",
+            "value": "150 m"
+          },
+          {
+            "id": 1637,
+            "label": "Transmisión de imágenes",
+            "value": "Hasta 30 km 4G+"
+          },
+          {
+            "id": 1638,
+            "label": "Izado en enjambre",
+            "value": "400 kg (doble) / 720 kg (cuádruple)"
+          },
+          {
+            "id": 1639,
+            "label": "Techo de servicio",
+            "value": "6.000 m"
+          },
+          {
+            "id": 1640,
+            "label": "Cámara FPV",
+            "value": "4K"
+          },
+          {
+            "id": 1641,
+            "label": "Autonomía de vuelo",
+            "value": "Red neuronal de extremo a extremo"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Rendimiento",
+        "title": "Un rendimiento que escala.",
+        "bigNumber": "240 kg",
+        "unitTitle": "Carga máxima por aeronave",
+        "note": "Cifras medidas de la plataforma de carga pesada C500.",
+        "rows": [
+          {
+            "id": 1642,
+            "label": "Carga máxima (aeronave individual)",
+            "value": "240 kg"
+          },
+          {
+            "id": 1643,
+            "label": "Empuje total (cuatro ejes)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1644,
+            "label": "Distancia máxima de vuelo",
+            "value": "35 km"
+          },
+          {
+            "id": 1645,
+            "label": "Velocidad máxima de vuelo",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1646,
+            "label": "Alcance de detección",
+            "value": "150 m"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Comparación",
+        "title": "Dron vs. transporte terrestre.",
+        "colLeft": "Partdro C500",
+        "colRight": "Método terrestre",
+        "rows": [
+          {
+            "id": 31,
+            "label": "Carga por viaje",
+            "left": "Hasta 240 kg",
+            "right": "Límites de carguero o vehículo pequeño"
+          },
+          {
+            "id": 32,
+            "label": "Acceso al terreno",
+            "left": "Montañas, mesetas, islas: línea directa",
+            "right": "Requiere caminos o pistas"
+          },
+          {
+            "id": 33,
+            "label": "Preparación en sitio",
+            "left": "Sin carreteras, torres ni grúas",
+            "right": "Obras viales o montaje de grúa"
+          },
+          {
+            "id": 34,
+            "label": "Riesgo de seguridad",
+            "left": "Sin personal en la ruta terrestre",
+            "right": "Trabajadores en terreno peligroso"
+          },
+          {
+            "id": 35,
+            "label": "Ventana meteorológica",
+            "left": "Viento nivel 6, -20 °C a 50 °C",
+            "right": "A menudo retrasado por terreno y clima"
+          },
+          {
+            "id": 36,
+            "label": "Escalabilidad de flota",
+            "left": "Izado en enjambre hasta 720 kg",
+            "right": "Agrega vehículos y equipos linealmente"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Comience ahora",
+        "title": "¿Listo para verlo levantar?",
+        "text": "Hable con nuestro equipo sobre demostraciones, precios y despliegue para sus rutas y sitios de transporte.",
+        "visit": "Volver al inicio",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 6,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 21,
+            "title": "Transporte solar",
+            "desc": "Lleve paneles y equipos directamente a laderas de montaña donde no llegan los vehículos.",
+            "image": {
+              "id": 204,
+              "documentId": "lnl4mcxtao8jm3j0oyaxw2in",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_solar_46a689b71f.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-solar.png"
+            }
+          },
+          {
+            "id": 22,
+            "title": "Transporte de madera",
+            "desc": "Extraiga troncos de terrenos forestales empinados sin abrir nuevos caminos.",
+            "image": {
+              "id": 205,
+              "documentId": "uhjn8o4ovwf9yrfephbf7nbd",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_timber_03c21aa27b.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-timber.png"
+            }
+          },
+          {
+            "id": 23,
+            "title": "Acero y construcción",
+            "desc": "Mueva vigas de acero y materiales por los sitios con izado de precisión.",
+            "image": {
+              "id": 206,
+              "documentId": "zcvvy6758drb2faz1pg9r3tj",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_steel_94a0f75b10.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-steel.png"
+            }
+          },
+          {
+            "id": 24,
+            "title": "Suministros de emergencia",
+            "desc": "Entregue ayuda a zonas aisladas minutos después del despegue.",
+            "image": {
+              "id": 207,
+              "documentId": "zg4nusfesxxw5w44isrmg28n",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_emergency_61695b70b2.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-emergency.png"
+            }
+          }
+        ],
+        "__component": "landing.scenario-list"
+      },
+      {
+        "id": 6,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://youtu.be/SXnInhaaUQ4",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "es"
+  },
+  {
+    "id": 26,
+    "documentId": "t7fmdl0uan64quz4a3wmtpxh",
+    "slug": "sl80-delivery-drone",
+    "name": "sl80-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:05.951Z",
+    "updatedAt": "2026-11-27T13:32:06.268Z",
+    "publishedAt": "2026-11-27T13:32:05.977Z",
+    "locale": "es",
+    "seo": null,
+    "sections": [
+      {
+        "id": 22,
+        "kicker": "Dron de reparto Partdro",
+        "title1": "Carga pesada, larga autonomía",
+        "title2": "Dron de reparto SL80",
+        "lead": "Cuatro baterías semisólidas de alta densidad energética de serie, una capacidad de carga de 80 kg y hasta 30 minutos de autonomía de vuelo para el transporte en zonas montañosas y la entrega de suministros de emergencia.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 169,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 170,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 171,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 22,
+        "items": [
+          {
+            "id": 172,
+            "label": "Carga máxima",
+            "value": "80 kg"
+          },
+          {
+            "id": 173,
+            "label": "Autonomía de vuelo",
+            "value": "30 min"
+          },
+          {
+            "id": 174,
+            "label": "Baterías semisólidas",
+            "value": "4 x 56Ah"
+          },
+          {
+            "id": 175,
+            "label": "Percepción LiDAR",
+            "value": "360°"
+          },
+          {
+            "id": 176,
+            "label": "Cargador inteligente",
+            "value": "12 kW"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 95,
+        "eyebrow": "Por qué elegirlo",
+        "title": "Ventajas sólidas donde más importan.",
+        "lead": "Por qué los operadores eligen el SL80 para misiones de transporte exigentes.",
+        "cards": [
+          {
+            "id": 190,
+            "title": "Control de doble operador",
+            "desc": "Mayor seguridad operativa gracias a la capacidad de operación coordinada.",
+            "image": null
+          },
+          {
+            "id": 191,
+            "title": "Gran autonomía",
+            "desc": "Cuatro baterías semisólidas de 56Ah 18S de serie.",
+            "image": null
+          },
+          {
+            "id": 192,
+            "title": "Largo alcance",
+            "desc": "Alcance sitios remotos mucho más allá de la línea de vista visual.",
+            "image": null
+          },
+          {
+            "id": 193,
+            "title": "LiDAR 360°",
+            "desc": "Campo de visión hemisférico ultraamplio con 850.000 puntos por segundo.",
+            "image": null
+          },
+          {
+            "id": 194,
+            "title": "Protección con paracaídas",
+            "desc": "Despliegue automático para un aterrizaje más seguro en situaciones anómalas.",
+            "image": null
+          },
+          {
+            "id": 195,
+            "title": "Listo para todo terreno",
+            "desc": "Operación precisa en terrenos complejos y clima adverso.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 96,
+        "eyebrow": "Seguridad",
+        "title": "Percepción omnidireccional, decisiones inteligentes.",
+        "lead": "El LiDAR y el radar milimétrico de antena en fase se combinan en un sistema de percepción donde uno más uno es mayor que dos.",
+        "cards": [
+          {
+            "id": 196,
+            "title": "Radar milimétrico de antena en fase",
+            "desc": "Detecta variaciones del terreno para un vuelo estable; fiable en niebla y barro.",
+            "image": null
+          },
+          {
+            "id": 197,
+            "title": "LiDAR 360°",
+            "desc": "Campo de visión de 360° horizontal y 90° vertical con 850.000 puntos por segundo.",
+            "image": null
+          },
+          {
+            "id": 198,
+            "title": "Sistema de paracaídas",
+            "desc": "El despliegue automático al detenerse las hélices garantiza un aterrizaje más seguro.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 93,
+        "eyebrow": "Ingeniería",
+        "title": "Energía avanzada, operación eficiente.",
+        "lead": "Un diseño de bahía de 4 baterías concebido para una larga autonomía.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 94,
+        "eyebrow": "Autonomía",
+        "title": "Control de vuelo inteligente.",
+        "lead": "Tecnología madura de control de vuelo para una operación precisa en condiciones complejas.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 6,
+        "eyebrow": "Capacidad principal",
+        "title": "Módulos listos para la misión.",
+        "lead": "El hardware y los sistemas que hacen cada misión de transporte eficiente y segura.",
+        "nozzles": [
+          {
+            "id": 21,
+            "label": "",
+            "value": "",
+            "desc": "Dos operadores comparten una misma misión para mayor seguridad y fiabilidad."
+          },
+          {
+            "id": 22,
+            "label": "",
+            "value": "",
+            "desc": "Cuatro baterías semisólidas impulsan largos ciclos de transporte."
+          },
+          {
+            "id": 23,
+            "label": "",
+            "value": "",
+            "desc": "Enlaces de larga distancia mantienen conectados los sitios remotos."
+          },
+          {
+            "id": 24,
+            "label": "",
+            "value": "",
+            "desc": "Las hélices se detienen, el paracaídas se despliega y la carga aterriza de forma segura."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 22,
+        "eyebrow": "Comience ahora",
+        "title": "¿Listo para entregar en lugares de difícil acceso?",
+        "text": "Hable con nuestro equipo sobre demostraciones, precios y despliegue para sus rutas de transporte.",
+        "visit": "Volver al inicio",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "es"
+  },
+  {
+    "id": 34,
+    "documentId": "wl3vzka9eht9c7dsgzkwz5oq",
+    "slug": "c15",
+    "name": "c15",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:06.848Z",
+    "updatedAt": "2026-11-27T13:32:07.456Z",
+    "publishedAt": "2026-11-27T13:32:06.885Z",
+    "locale": "es",
+    "seo": null,
+    "sections": [
+      {
+        "id": 28,
+        "kicker": "Limpieza aérea",
+        "title1": "Limpieza aérea integral,",
+        "title2": "Más segura e inteligente",
+        "lead": "El dron de limpieza Partdro C15 ofrece lavado a alta presión de 16 MPa en fachadas, muros cortina y palas de aerogeneradores — con una manguera de alta presión de 120 m y hasta 100 m de altura de trabajo, todo controlado por un solo operador.",
+        "badgeTitle": "Venta directa de fábrica",
+        "badgeText": "Envío y soporte a todo el mundo",
+        "ctaPrimary": "Solicitar presupuesto",
+        "ctaSecondary": "Contactar ventas",
+        "image": null,
+        "stats": [
+          {
+            "id": 217,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 218,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 219,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 28,
+        "items": [
+          {
+            "id": 220,
+            "label": "Peso del dron (con batería)",
+            "value": "21 kg"
+          },
+          {
+            "id": 221,
+            "label": "Presión nominal",
+            "value": "16 MPa"
+          },
+          {
+            "id": 222,
+            "label": "Caudal nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 223,
+            "label": "Manguera de alta presión",
+            "value": "120 m"
+          },
+          {
+            "id": 224,
+            "label": "Altura máxima de trabajo",
+            "value": "100 m"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 119,
+        "eyebrow": "Por qué elegirlo",
+        "title": "Diseñado para trabajos de limpieza exigentes.",
+        "lead": "Seis razones por las que las empresas eligen la C15 frente a andamios y equipos de acceso por cuerda.",
+        "cards": [
+          {
+            "id": 244,
+            "title": "Suministro de agua conectado",
+            "desc": "La toma externa de agua permite una operación continua sin recargas frecuentes.",
+            "image": null
+          },
+          {
+            "id": 245,
+            "title": "Limpieza de alta presión",
+            "desc": "La presión máxima de 16 MPa elimina fácilmente la suciedad más resistente a 20 L/min.",
+            "image": null
+          },
+          {
+            "id": 246,
+            "title": "Radio de acción extralargo",
+            "desc": "120 m de manguera y hasta 100 m de altura de trabajo cubren fachadas de gran superficie.",
+            "image": null
+          },
+          {
+            "id": 247,
+            "title": "Operación ligera de una sola persona",
+            "desc": "La estructura de 21 kg es fácil de transportar y pilotar por un solo operador.",
+            "image": null
+          },
+          {
+            "id": 248,
+            "title": "Sistema de lavado resistente a la corrosión",
+            "desc": "Compatible con múltiples agentes de limpieza y se mantiene como nuevo.",
+            "image": null
+          },
+          {
+            "id": 249,
+            "title": "Protección con certificación IP67",
+            "desc": "Resistente al viento, la lluvia y el polvo para un trabajo fiable en exteriores.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 120,
+        "eyebrow": "Seguridad",
+        "title": "Visión total para operaciones más seguras.",
+        "lead": "La sensorización por capas mantiene el dron a una distancia segura mientras ofrece al operador una visión clara de cada mancha.",
+        "cards": [
+          {
+            "id": 250,
+            "title": "Radar de ondas milimétricas",
+            "desc": "Detecta con precisión la distancia al edificio para mantener un posicionamiento estable.",
+            "image": null
+          },
+          {
+            "id": 251,
+            "title": "Emisión FPV en tiempo real",
+            "desc": "Hace visibles para el operador incluso las manchas de difícil acceso.",
+            "image": null
+          },
+          {
+            "id": 252,
+            "title": "Posicionamiento RTK de alta precisión",
+            "desc": "Precisión centimétrica para un control total del vuelo.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 117,
+        "eyebrow": "Ingeniería",
+        "title": "Ligero y flexible, fácil de operar.",
+        "lead": "Una estructura compacta diseñada en torno a la realidad del trabajo en fachadas: montaje rápido, mantenimiento sencillo y fácil posicionamiento en espacios reducidos.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 118,
+        "eyebrow": "Sobre el terreno",
+        "title": "Todos los ángulos cubiertos.",
+        "lead": "Desde el brazo pulverizador hasta el módulo de sensores, cada parte de la C15 está hecha para el trabajo en fachadas.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 12,
+        "eyebrow": "Especificaciones",
+        "title": "Especificaciones técnicas.",
+        "lead": "Cifras clave de la plataforma de limpieza aérea C15.",
+        "rows": [
+          {
+            "id": 1767,
+            "label": "Peso del dron (con batería)",
+            "value": "21 kg"
+          },
+          {
+            "id": 1768,
+            "label": "Longitud del brazo pulverizador",
+            "value": "1.6 m"
+          },
+          {
+            "id": 1769,
+            "label": "Velocidad máxima de vuelo",
+            "value": "10 m/s"
+          },
+          {
+            "id": 1770,
+            "label": "Longitud de la manguera de alta presión",
+            "value": "120 m"
+          },
+          {
+            "id": 1771,
+            "label": "Altura máxima de trabajo",
+            "value": "100 m"
+          },
+          {
+            "id": 1772,
+            "label": "Capacidad de la batería",
+            "value": "20 Ah"
+          },
+          {
+            "id": 1773,
+            "label": "Presión nominal",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1774,
+            "label": "Caudal nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1775,
+            "label": "Grado de protección",
+            "value": "IP67"
+          },
+          {
+            "id": 1776,
+            "label": "Posicionamiento",
+            "value": "RTK de alta precisión"
+          },
+          {
+            "id": 1777,
+            "label": "Detección de obstáculos",
+            "value": "Radar de ondas milimétricas"
+          },
+          {
+            "id": 1778,
+            "label": "Conciencia situacional",
+            "value": "Cámara FPV en tiempo real"
+          },
+          {
+            "id": 1779,
+            "label": "Estructura",
+            "value": "Aluminio de alta resistencia"
+          },
+          {
+            "id": 1780,
+            "label": "Montaje",
+            "value": "Modular, de liberación rápida"
+          },
+          {
+            "id": 1781,
+            "label": "Suministro de agua",
+            "value": "Toma externa mediante manguera"
+          },
+          {
+            "id": 1782,
+            "label": "Agentes de limpieza",
+            "value": "Compatible con varios agentes"
+          },
+          {
+            "id": 1783,
+            "label": "Operación",
+            "value": "Una sola persona"
+          },
+          {
+            "id": 1784,
+            "label": "Sistema de lavado",
+            "value": "Resistente a la corrosión"
+          },
+          {
+            "id": 1785,
+            "label": "Aplicaciones",
+            "value": "Fachadas y aerogeneradores"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 12,
+        "eyebrow": "Rendimiento",
+        "title": "Un rendimiento que escala.",
+        "bigNumber": "100 m",
+        "unitTitle": "Altura máxima de trabajo",
+        "note": "Cifras medidas del sistema de lavado a alta presión de la C15.",
+        "rows": [
+          {
+            "id": 1786,
+            "label": "Presión nominal",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1787,
+            "label": "Caudal nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1788,
+            "label": "Longitud del brazo pulverizador",
+            "value": "1.6 m"
+          },
+          {
+            "id": 1789,
+            "label": "Manguera de alta presión",
+            "value": "120 m"
+          },
+          {
+            "id": 1790,
+            "label": "Velocidad máxima de vuelo",
+            "value": "10 m/s"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 12,
+        "eyebrow": "Comparativa",
+        "title": "Dron frente a limpieza manual de fachadas.",
+        "colLeft": "Partdro C15",
+        "colRight": "Método manual",
+        "rows": [
+          {
+            "id": 67,
+            "label": "Eficiencia",
+            "left": "Fachadas grandes en minutos",
+            "right": "Lento, sección por sección"
+          },
+          {
+            "id": 68,
+            "label": "Coste por m²",
+            "left": "Sin necesidad de andamios",
+            "right": "Alquiler de andamios y góndolas"
+          },
+          {
+            "id": 69,
+            "label": "Riesgo de seguridad",
+            "left": "El operador permanece en el suelo",
+            "right": "Trabajadores en altura"
+          },
+          {
+            "id": 70,
+            "label": "Constancia de la calidad",
+            "left": "Chorro estable de 16 MPa",
+            "right": "Varía según el equipo"
+          },
+          {
+            "id": 71,
+            "label": "Acceso a alturas",
+            "left": "Hasta 100 m de altura de trabajo",
+            "right": "Limitado por el equipo"
+          },
+          {
+            "id": 72,
+            "label": "Tiempo de montaje",
+            "left": "Minutos",
+            "right": "Horas de preparación"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 28,
+        "eyebrow": "Empieza ahora",
+        "title": "¿Listo para verla limpiar?",
+        "text": "Hable con nuestro equipo sobre demos, precios y despliegue para sus edificios o parques eólicos.",
+        "visit": "Volver al inicio",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 12,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 45,
+            "title": "Limpieza de edificios de gran altura",
+            "desc": "Lava fachadas y muros cortina sin góndolas ni acceso por cuerda.",
+            "image": null
+          },
+          {
+            "id": 46,
+            "title": "Mantenimiento de aerogeneradores",
+            "desc": "Limpia palas y góndolas en todo el parque eólico.",
+            "image": null
+          },
+          {
+            "id": 47,
+            "title": "Limpieza de muros cortina de vidrio",
+            "desc": "El suministro de agua conectado mantiene el chorro estable a toda altura.",
+            "image": null
+          },
+          {
+            "id": 48,
+            "title": "Puntería precisa con FPV",
+            "desc": "La cámara en tiempo real hace claramente visibles las manchas de difícil acceso.",
+            "image": null
+          }
+        ],
+        "__component": "landing.scenario-list"
+      }
+    ],
+    "__locale": "es"
+  },
+  {
+    "id": 42,
+    "documentId": "klpcld2t05ihyoutr6e3hsw9",
+    "slug": "yp800-delivery-drone",
+    "name": "yp800-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:11.552Z",
+    "updatedAt": "2026-11-27T13:32:11.832Z",
+    "publishedAt": "2026-11-27T13:32:11.577Z",
+    "locale": "es",
+    "seo": null,
+    "sections": [
+      {
+        "id": 36,
+        "kicker": "Partdro Dron de Reparto",
+        "title1": "Transporte a baja altura",
+        "title2": "YP800 Dron de Reparto",
+        "lead": "Transporte de nueva generación a baja altura con múltiples opciones de energía, diversas configuraciones de carga, gran autonomía y operación inteligente.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 281,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 282,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 283,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 36,
+        "items": [
+          {
+            "id": 284,
+            "label": "Carga útil máxima",
+            "value": "62 kg"
+          },
+          {
+            "id": 285,
+            "label": "Alcance máximo de vuelo",
+            "value": "6000 m"
+          },
+          {
+            "id": 286,
+            "label": "Cable de izado",
+            "value": "30 m"
+          },
+          {
+            "id": 287,
+            "label": "Caja de carga",
+            "value": "52 L"
+          },
+          {
+            "id": 288,
+            "label": "Alcance de doble control",
+            "value": "30 km"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 151,
+        "eyebrow": "Por qué elegirlo",
+        "title": "Transporte versátil, una sola plataforma.",
+        "lead": "Por qué el YP800 se adapta a entornos de transporte complejos.",
+        "cards": [
+          {
+            "id": 316,
+            "title": "Estructura plegable",
+            "desc": "Estructura envolvente plegable para un transporte cómodo.",
+            "image": null
+          },
+          {
+            "id": 317,
+            "title": "Aluminio de grado aeronáutico",
+            "desc": "Estructura construida en aleación de aluminio de grado aeronáutico.",
+            "image": null
+          },
+          {
+            "id": 318,
+            "title": "Configuraciones múltiples",
+            "desc": "Gancho de liberación, izado inteligente o caja de carga según la misión.",
+            "image": null
+          },
+          {
+            "id": 319,
+            "title": "Energía redundante",
+            "desc": "Baterías dobles de 34Ah montadas lateralmente con redundancia mutua.",
+            "image": null
+          },
+          {
+            "id": 320,
+            "title": "Carga rápida",
+            "desc": "Un cargador de 12 kW de doble canal refrigerado por aire admite ciclos continuos.",
+            "image": null
+          },
+          {
+            "id": 321,
+            "title": "Operación inteligente",
+            "desc": "Situación de vuelo en tiempo real y sincronización de datos con la plataforma.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 152,
+        "eyebrow": "Seguridad",
+        "title": "La seguridad, integrada de serie.",
+        "lead": "Sensores de grado automotriz y protección pasiva en cada vuelo.",
+        "cards": [
+          {
+            "id": 322,
+            "title": "Radar 4D de grado automotriz",
+            "desc": "Duradero y fiable, con alcance máximo de detección de 150 m; escanea proactivamente los cambios del terreno.",
+            "image": null
+          },
+          {
+            "id": 323,
+            "title": "Sistema de paracaídas",
+            "desc": "Se abre de inmediato cuando las hélices se detienen en emergencias, garantizando un aterrizaje seguro.",
+            "image": null
+          },
+          {
+            "id": 324,
+            "title": "Detección de peso",
+            "desc": "La monitorización continua de la carga evita sobrecargas.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 149,
+        "eyebrow": "Ingeniería",
+        "title": "Diseñado para entornos complejos.",
+        "lead": "Plataforma cuadricóptera diseñada para misiones de transporte en montañas, vías fluviales y entornos urbanos.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 150,
+        "eyebrow": "Colaboración eficiente",
+        "title": "Cada misión bajo control.",
+        "lead": "Gestión eficiente de las misiones de transporte con estado de vuelo en tiempo real.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Configuraciones de transporte",
+        "title": "Tres formas de transportar.",
+        "lead": "Cambie entre configuraciones según la carga y la misión.",
+        "nozzles": [
+          {
+            "id": 53,
+            "label": "",
+            "value": "",
+            "desc": "Cable estándar de alta resistencia de 15 m con carga útil máxima de 62 kg; estructura sencilla para un mantenimiento cómodo."
+          },
+          {
+            "id": 54,
+            "label": "",
+            "value": "",
+            "desc": "Liberación de emergencia con un clic, detección de peso y cable de hasta 30 m."
+          },
+          {
+            "id": 55,
+            "label": "",
+            "value": "",
+            "desc": "Capacidad de 52 L con apertura y cierre cómodos y detección de peso para operaciones seguras."
+          },
+          {
+            "id": 56,
+            "label": "",
+            "value": "",
+            "desc": "Baterías dobles de 34Ah montadas lateralmente con redundancia mutua."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 36,
+        "eyebrow": "Comience ahora",
+        "title": "¿Listo para optimizar su logística de baja altura?",
+        "text": "Hable con nuestro equipo sobre demostraciones, precios y despliegue para sus rutas de transporte.",
+        "visit": "Volver al inicio",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "es"
+  },
+  {
+    "id": 8,
+    "documentId": "qewu9b4xg7h6sner9mhkkd00",
+    "slug": "y160-delivery-drone",
+    "name": "y160-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:31:21.851Z",
+    "updatedAt": "2026-11-27T13:31:21.851Z",
+    "publishedAt": "2026-11-27T13:31:21.877Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 8,
+        "kicker": "Drone de livraison Partdro",
+        "title1": "Le fret sous contrôle",
+        "title2": "Drone de livraison Y160",
+        "lead": "Drone de livraison industriel avec un câble de levage de 15 m et une capacité de levage professionnelle de 165 kg - une cellule à double rotor coaxial pour des opérations de fret stables et précises.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 57,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 58,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 59,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 8,
+        "items": [
+          {
+            "id": 60,
+            "label": "Charge utile maximale",
+            "value": "165 kg"
+          },
+          {
+            "id": 61,
+            "label": "Câble de levage",
+            "value": "15 m"
+          },
+          {
+            "id": 62,
+            "label": "Perception LiDAR",
+            "value": "360°"
+          },
+          {
+            "id": 63,
+            "label": "Portée de la double télécommande",
+            "value": "30 km"
+          },
+          {
+            "id": 64,
+            "label": "Communication de flotte",
+            "value": "4G"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 31,
+        "eyebrow": "Pourquoi le choisir",
+        "title": "Le levage lourd, sous contrôle.",
+        "lead": "Six raisons pour lesquelles les opérateurs choisissent le Y160 pour des missions de fret exigeantes.",
+        "cards": [
+          {
+            "id": 64,
+            "title": "Antibalancement intelligent",
+            "desc": "Stabilisation rapide et vol stationnaire précis pour un arrêt et une libération instantanés.",
+            "image": null
+          },
+          {
+            "id": 65,
+            "title": "Libération automatique du crochet",
+            "desc": "Le largage au sol simplifie le déchargement et fluidifie les opérations.",
+            "image": null
+          },
+          {
+            "id": 66,
+            "title": "Pesée en temps réel",
+            "desc": "La mesure de la charge en direct évite les surcharges pour des opérations plus sûres.",
+            "image": null
+          },
+          {
+            "id": 67,
+            "title": "Coordination multi-drones",
+            "desc": "Une plateforme de mission tout-en-un orchestre des flottes entières de drones.",
+            "image": null
+          },
+          {
+            "id": 68,
+            "title": "Communication par réseau 4G",
+            "desc": "Synchronisation des données avec le backend et contrôle d'urgence à distance.",
+            "image": null
+          },
+          {
+            "id": 69,
+            "title": "Pilotage à double télécommande",
+            "desc": "Passation de contrôle en un clic avec une portée effective de 30 km.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 32,
+        "eyebrow": "Sécurité",
+        "title": "Perception omnidirectionnelle, décisions intelligentes.",
+        "lead": "Le LiDAR et le radar mmWave à réseau phasé se combinent en un système de perception où un plus un valent plus que deux.",
+        "cards": [
+          {
+            "id": 70,
+            "title": "LiDAR 360°",
+            "desc": "Champ de vision hémisphérique ultra-large avec 850 000 points par seconde de nuages de points haute précision.",
+            "image": null
+          },
+          {
+            "id": 71,
+            "title": "Radar mmWave à réseau phasé",
+            "desc": "Détecte avec précision les variations du terrain ; fiable dans le brouillard et la boue.",
+            "image": null
+          },
+          {
+            "id": 72,
+            "title": "Antibalancement intelligent",
+            "desc": "Stabilisation rapide et vol stationnaire précis pour un arrêt et une libération instantanés.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 29,
+        "eyebrow": "Ingénierie",
+        "title": "Conçu pour lever.",
+        "lead": "Une cellule à double rotor coaxial conçue pour la stabilité et la sécurité sous de lourdes charges.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 30,
+        "eyebrow": "Autonomie",
+        "title": "Plateforme de mission tout-en-un.",
+        "lead": "Planifiez, surveillez et contrôlez chaque livraison depuis une plateforme unique.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Commencer",
+        "title": "Prêt à déplacer des charges lourdes par les airs ?",
+        "text": "Parlez à notre équipe de démonstrations, de tarifs et du déploiement de vos routes de transport.",
+        "visit": "Retour à l'accueil",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "fr"
+  },
+  {
+    "id": 20,
+    "documentId": "tzqjb0hk8wdd03wfl2qgf11m",
+    "slug": "c500-delivery-drone",
+    "name": "c500-delivery-drone",
+    "layoutOrder": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "video",
+        "visible": true
+      },
+      {
+        "id": "strip",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "designed",
+        "visible": true
+      },
+      {
+        "id": "output",
+        "visible": true
+      },
+      {
+        "id": "intelligence",
+        "visible": true
+      },
+      {
+        "id": "safety",
+        "visible": true
+      },
+      {
+        "id": "multiangle",
+        "visible": true
+      },
+      {
+        "id": "compare",
+        "visible": true
+      },
+      {
+        "id": "scenarios",
+        "visible": true
+      },
+      {
+        "id": "specs",
+        "visible": true
+      },
+      {
+        "id": "cta",
+        "visible": true
+      }
+    ],
+    "createdAt": "2026-11-27T13:32:00.586Z",
+    "updatedAt": "2026-11-27T13:32:00.586Z",
+    "publishedAt": "2026-11-27T13:32:00.675Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 16,
+        "kicker": "Drone de fret lourd",
+        "title1": "Charge lourde,",
+        "title2": "Vol intelligent",
+        "lead": "Le robot volant de fret lourd Partdro C500 transporte jusqu'à 240 kg sur un seul appareil. La conception quadri-axes à huit hélices délivre 720 kg de poussée totale, tandis que la prise de décision autonome de bout en bout et le levage en essaim redéfinissent le transport aérien.",
+        "badgeTitle": "Vente directe usine",
+        "badgeText": "Expédition et support mondiaux",
+        "ctaPrimary": "Demander un devis",
+        "ctaSecondary": "Contacter les ventes",
+        "image": null,
+        "stats": [
+          {
+            "id": 121,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 122,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 123,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 16,
+        "items": [
+          {
+            "id": 124,
+            "label": "Charge max (unitaire)",
+            "value": "240 kg"
+          },
+          {
+            "id": 125,
+            "label": "Vitesse max",
+            "value": "90 km/h"
+          },
+          {
+            "id": 126,
+            "label": "Distance max",
+            "value": "35 km"
+          },
+          {
+            "id": 127,
+            "label": "Recharge complète la plus rapide",
+            "value": "7 min"
+          },
+          {
+            "id": 128,
+            "label": "Indice de protection",
+            "value": "IP55"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 71,
+        "eyebrow": "Pourquoi le choisir",
+        "title": "Conçu pour le transport lourd.",
+        "lead": "Six raisons pour lesquelles les opérateurs choisissent le C500 pour des missions de fret que les véhicules terrestres et les grues ne peuvent pas couvrir.",
+        "cards": [
+          {
+            "id": 136,
+            "title": "240 kg de charge par appareil",
+            "desc": "Le plus élevé de sa catégorie : 240 kg au niveau de la mer, encore 160 kg à 6 000 m d'altitude.",
+            "image": null
+          },
+          {
+            "id": 137,
+            "title": "Levage en essaim jusqu'à 720 kg",
+            "desc": "Deux drones soulèvent 400 kg, quatre drones soulèvent 720 kg en vol coordonné.",
+            "image": null
+          },
+          {
+            "id": 138,
+            "title": "Flexibilité double/quadruple batterie",
+            "desc": "Les batteries ultra-rapides CTB de 50 Ah passent du mode double au mode quadruple ; la charge 5.5C se termine en 7 minutes.",
+            "image": null
+          },
+          {
+            "id": 139,
+            "title": "Vision neuf-yeux + radar multi-sources",
+            "desc": "Vue environnante 360° fusionnée avec un LiDAR de 920 000 points et un double radar millimétrique, portée de détection de 150 m.",
+            "image": null
+          },
+          {
+            "id": 140,
+            "title": "Transmission d'images 4G+ de 30 km",
+            "desc": "Volez loin en confiance ; double commande d'un seul appareil et 8 heures d'autonomie de la station relais.",
+            "image": null
+          },
+          {
+            "id": 141,
+            "title": "Prêt par tous les temps",
+            "desc": "Protection IP55, résistance au vent niveau 6 et température de fonctionnement de -20 °C à 50 °C.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 72,
+        "eyebrow": "Sécurité",
+        "title": "La protection de l'opérateur d'abord.",
+        "lead": "Des sauvegardes en couches maintiennent les personnes, la charge et l'appareil protégés à chaque phase de la mission.",
+        "cards": [
+          {
+            "id": 142,
+            "title": "Solution de transport intelligent cyclique",
+            "desc": "La séparation homme-machine maintient l'opérateur à l'écart de la zone de levage pour des opérations plus sûres.",
+            "image": null
+          },
+          {
+            "id": 143,
+            "title": "Parachute embarqué",
+            "desc": "Réduit l'impact d'atterrissage pour diminuer les risques et les pertes en cas d'urgence.",
+            "image": null
+          },
+          {
+            "id": 144,
+            "title": "Conscience globale",
+            "desc": "L'état du fuselage, du système d'énergie et de la charge est surveillé en temps réel pour réduire les risques à temps.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 68,
+        "eyebrow": "Ingénierie",
+        "title": "Structure stable, propulsion puissante.",
+        "lead": "Chaque élément du C500 est conçu autour d'une seule mission : déplacer des charges lourdes en toute sécurité sur des terrains exigeants et en altitude.",
+        "cards": [],
+        "image": {
+          "id": 201,
+          "documentId": "p4h8m3nvhsy7qihoetyix440",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/energy_altitude_56ffbd1fbf.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "energy-altitude.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 69,
+        "eyebrow": "Autonomie",
+        "title": "Il voit, décide et vole.",
+        "lead": "Un réseau neuronal de bout en bout réinvente le transport aérien autour de l'autonomie — mille milliards d'opérations embarquées par seconde.",
+        "cards": [],
+        "image": {
+          "id": 202,
+          "documentId": "m0g86216pj9d8hgr3fjhdwin",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/tech_alt_ada74f1f54.jpg",
+          "alternativeText": null,
+          "width": 1600,
+          "height": 901,
+          "mime": "image/jpeg",
+          "name": "tech-alt.jpg"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 70,
+        "eyebrow": "Sur le terrain",
+        "title": "Tous les angles couverts.",
+        "lead": "Du levage de précision à un seul appareil au transport en essaim de quatre drones, le C500 s'adapte à la mission.",
+        "cards": [],
+        "image": {
+          "id": 203,
+          "documentId": "lgq10z85tc5bkf4bpyl7inq8",
+          "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/cluster_quad_7731509495.png",
+          "alternativeText": null,
+          "width": 2800,
+          "height": 1412,
+          "mime": "image/png",
+          "name": "cluster-quad.png"
+        },
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Spécifications",
+        "title": "Spécifications techniques.",
+        "lead": "Chiffres clés du robot volant de fret lourd C500.",
+        "rows": [
+          {
+            "id": 1671,
+            "label": "Charge maximale",
+            "value": "240 kg"
+          },
+          {
+            "id": 1672,
+            "label": "Poids à vide (sans batteries)",
+            "value": "120 kg"
+          },
+          {
+            "id": 1673,
+            "label": "Configuration de propulsion",
+            "value": "Quadri-axes huit hélices, double redondance"
+          },
+          {
+            "id": 1674,
+            "label": "Hélices",
+            "value": "Repliables en fibre de carbone de 73 pouces"
+          },
+          {
+            "id": 1675,
+            "label": "Poussée totale (quadri-axes)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1676,
+            "label": "Vitesse de vol max",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1677,
+            "label": "Résistance au vent",
+            "value": "Niveau 6"
+          },
+          {
+            "id": 1678,
+            "label": "Indice de protection",
+            "value": "IP55"
+          },
+          {
+            "id": 1679,
+            "label": "Température de fonctionnement",
+            "value": "-20 °C à 50 °C"
+          },
+          {
+            "id": 1680,
+            "label": "Configuration des batteries",
+            "value": "CTB ultra-rapide 50 Ah, modes double/quadruple"
+          },
+          {
+            "id": 1681,
+            "label": "Performance de charge",
+            "value": "5.5C ultra-rapide, pleine en 7 min"
+          },
+          {
+            "id": 1682,
+            "label": "Distance de vol max",
+            "value": "35 km"
+          },
+          {
+            "id": 1683,
+            "label": "Système de perception",
+            "value": "Vision neuf-yeux + LiDAR 920k points + double radar mmWave"
+          },
+          {
+            "id": 1684,
+            "label": "Portée de détection",
+            "value": "150 m"
+          },
+          {
+            "id": 1685,
+            "label": "Transmission d'images",
+            "value": "Jusqu'à 30 km 4G+"
+          },
+          {
+            "id": 1686,
+            "label": "Levage en essaim",
+            "value": "400 kg (double) / 720 kg (quadruple)"
+          },
+          {
+            "id": 1687,
+            "label": "Plafond de service",
+            "value": "6 000 m"
+          },
+          {
+            "id": 1688,
+            "label": "Caméra FPV",
+            "value": "4K"
+          },
+          {
+            "id": 1689,
+            "label": "Autonomie de vol",
+            "value": "Réseau neuronal de bout en bout"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Performance",
+        "title": "Une performance qui évolue.",
+        "bigNumber": "240 kg",
+        "unitTitle": "Charge max par appareil",
+        "note": "Chiffres mesurés de la plateforme de fret lourd C500.",
+        "rows": [
+          {
+            "id": 1690,
+            "label": "Charge max (appareil unique)",
+            "value": "240 kg"
+          },
+          {
+            "id": 1691,
+            "label": "Poussée totale (quadri-axes)",
+            "value": "720 kg"
+          },
+          {
+            "id": 1692,
+            "label": "Distance de vol max",
+            "value": "35 km"
+          },
+          {
+            "id": 1693,
+            "label": "Vitesse de vol max",
+            "value": "90 km/h"
+          },
+          {
+            "id": 1694,
+            "label": "Portée de détection",
+            "value": "150 m"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Comparaison",
+        "title": "Drone vs. transport terrestre.",
+        "colLeft": "Partdro C500",
+        "colRight": "Méthode terrestre",
+        "rows": [
+          {
+            "id": 43,
+            "label": "Charge par trajet",
+            "left": "Jusqu'à 240 kg",
+            "right": "Limites du porteur ou du petit véhicule"
+          },
+          {
+            "id": 44,
+            "label": "Accès au terrain",
+            "left": "Montagnes, plateaux, îles — ligne directe",
+            "right": "Nécessite des routes ou pistes"
+          },
+          {
+            "id": 45,
+            "label": "Installation sur site",
+            "left": "Aucune route, tour ni grue nécessaires",
+            "right": "Travaux routiers ou montage de grue"
+          },
+          {
+            "id": 46,
+            "label": "Risque pour la sécurité",
+            "left": "Personnel absent du trajet terrestre",
+            "right": "Travailleurs en terrain dangereux"
+          },
+          {
+            "id": 47,
+            "label": "Fenêtre météo",
+            "left": "Vent niveau 6, -20 °C à 50 °C",
+            "right": "Souvent retardé par le terrain et la météo"
+          },
+          {
+            "id": 48,
+            "label": "Évolutivité de la flotte",
+            "left": "Levage en essaim jusqu'à 720 kg",
+            "right": "Ajoute véhicules et équipages linéairement"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 16,
+        "eyebrow": "Commencer",
+        "title": "Prêt à le voir soulever ?",
+        "text": "Parlez à notre équipe des démonstrations, des tarifs et du déploiement pour vos routes et sites de transport.",
+        "visit": "Retour à l'accueil",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 8,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 29,
+            "title": "Transport solaire",
+            "desc": "Emportez panneaux et équipements directement sur les pentes de montagne où les véhicules ne passent pas.",
+            "image": {
+              "id": 204,
+              "documentId": "lnl4mcxtao8jm3j0oyaxw2in",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_solar_46a689b71f.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-solar.png"
+            }
+          },
+          {
+            "id": 30,
+            "title": "Transport de bois",
+            "desc": "Sortez les grumes des terrains forestiers escarpés sans ouvrir de nouvelles pistes.",
+            "image": {
+              "id": 205,
+              "documentId": "uhjn8o4ovwf9yrfephbf7nbd",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_timber_03c21aa27b.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-timber.png"
+            }
+          },
+          {
+            "id": 31,
+            "title": "Acier & construction",
+            "desc": "Déplacez poutres en acier et matériaux avec un levage de précision.",
+            "image": {
+              "id": 206,
+              "documentId": "zcvvy6758drb2faz1pg9r3tj",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_steel_94a0f75b10.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-steel.png"
+            }
+          },
+          {
+            "id": 32,
+            "title": "Fournitures d'urgence",
+            "desc": "Livrez des secours dans des zones coupées quelques minutes après le décollage.",
+            "image": {
+              "id": 207,
+              "documentId": "zg4nusfesxxw5w44isrmg28n",
+              "url": "https://npxpxlosubxgkgsbyfnv.supabase.co/storage/v1/object/public/product-media/app_emergency_61695b70b2.png",
+              "alternativeText": null,
+              "width": 1180,
+              "height": 628,
+              "mime": "image/png",
+              "name": "app-emergency.png"
+            }
+          }
+        ],
+        "__component": "landing.scenario-list"
+      },
+      {
+        "id": 8,
+        "eyebrow": "",
+        "title": "",
+        "url": "https://youtu.be/SXnInhaaUQ4",
+        "__component": "landing.video"
+      }
+    ],
+    "__locale": "fr"
+  },
+  {
+    "id": 28,
+    "documentId": "t7fmdl0uan64quz4a3wmtpxh",
+    "slug": "sl80-delivery-drone",
+    "name": "sl80-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:06.151Z",
+    "updatedAt": "2026-11-27T13:32:06.151Z",
+    "publishedAt": "2026-11-27T13:32:06.177Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 24,
+        "kicker": "Drone de livraison Partdro",
+        "title1": "Charge lourde, longue autonomie",
+        "title2": "Drone de livraison SL80",
+        "lead": "Quatre batteries semi-solides à haute densité énergétique de série, une capacité de charge de 80 kg et jusqu'à 30 minutes d'autonomie de vol pour le transport en zone montagneuse et la livraison de fournitures d'urgence.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 185,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 186,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 187,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 24,
+        "items": [
+          {
+            "id": 188,
+            "label": "Charge maximale",
+            "value": "80 kg"
+          },
+          {
+            "id": 189,
+            "label": "Autonomie de vol",
+            "value": "30 min"
+          },
+          {
+            "id": 190,
+            "label": "Batteries semi-solides",
+            "value": "4 x 56Ah"
+          },
+          {
+            "id": 191,
+            "label": "Perception LiDAR",
+            "value": "360°"
+          },
+          {
+            "id": 192,
+            "label": "Chargeur intelligent",
+            "value": "12 kW"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 103,
+        "eyebrow": "Pourquoi le choisir",
+        "title": "Des avantages solides là où cela compte.",
+        "lead": "Pourquoi les opérateurs choisissent le SL80 pour les missions de transport exigeantes.",
+        "cards": [
+          {
+            "id": 208,
+            "title": "Pilotage à deux opérateurs",
+            "desc": "Sécurité opérationnelle renforcée grâce au pilotage coordonné.",
+            "image": null
+          },
+          {
+            "id": 209,
+            "title": "Grande autonomie",
+            "desc": "Quatre batteries semi-solides 56Ah 18S de série.",
+            "image": null
+          },
+          {
+            "id": 210,
+            "title": "Longue portée",
+            "desc": "Atteignez des sites isolés bien au-delà de la ligne de vue.",
+            "image": null
+          },
+          {
+            "id": 211,
+            "title": "LiDAR 360°",
+            "desc": "Champ de vision hémisphérique ultra-large avec 850 000 points par seconde.",
+            "image": null
+          },
+          {
+            "id": 212,
+            "title": "Protection parachute",
+            "desc": "Déploiement automatique pour un atterrissage plus sûr en situation anormale.",
+            "image": null
+          },
+          {
+            "id": 213,
+            "title": "Prêt pour tout terrain",
+            "desc": "Opération précise en terrain complexe et par météo difficile.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 104,
+        "eyebrow": "Sécurité",
+        "title": "Perception omnidirectionnelle, décisions intelligentes.",
+        "lead": "Le LiDAR et le radar millimétrique à balayage électronique se combinent en un système de perception où un plus un vaut plus que deux.",
+        "cards": [
+          {
+            "id": 214,
+            "title": "Radar millimétrique à balayage électronique",
+            "desc": "Détecte les variations du terrain pour un vol stable ; fiable dans le brouillard et la boue.",
+            "image": null
+          },
+          {
+            "id": 215,
+            "title": "LiDAR 360°",
+            "desc": "Champ de vision de 360° horizontal et 90° vertical avec 850 000 points par seconde.",
+            "image": null
+          },
+          {
+            "id": 216,
+            "title": "Système parachute",
+            "desc": "Le déploiement automatique à l'arrêt des hélices assure un atterrissage plus sûr.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 101,
+        "eyebrow": "Ingénierie",
+        "title": "Énergie avancée, exploitation efficace.",
+        "lead": "Une conception à baie de 4 batteries pensée pour la longue autonomie.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 102,
+        "eyebrow": "Autonomie",
+        "title": "Contrôle de vol intelligent.",
+        "lead": "Une technologie de contrôle de vol éprouvée pour une exploitation précise en conditions complexes.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 8,
+        "eyebrow": "Capacité principale",
+        "title": "Des modules prêts pour la mission.",
+        "lead": "Le matériel et les systèmes qui rendent chaque mission de transport efficace et sûre.",
+        "nozzles": [
+          {
+            "id": 29,
+            "label": "",
+            "value": "",
+            "desc": "Deux opérateurs partagent une même mission pour plus de sécurité et de fiabilité."
+          },
+          {
+            "id": 30,
+            "label": "",
+            "value": "",
+            "desc": "Quatre batteries semi-solides alimentent de longs cycles de transport."
+          },
+          {
+            "id": 31,
+            "label": "",
+            "value": "",
+            "desc": "Des liaisons à longue distance maintiennent les sites isolés connectés."
+          },
+          {
+            "id": 32,
+            "label": "",
+            "value": "",
+            "desc": "Les hélices s'arrêtent, le parachute se déploie, la cargaison se pose en toute sécurité."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 24,
+        "eyebrow": "Commencer",
+        "title": "Prêt à livrer dans les endroits difficiles d'accès ?",
+        "text": "Parlez à notre équipe des démonstrations, des tarifs et du déploiement sur vos routes de transport.",
+        "visit": "Retour à l'accueil",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "fr"
+  },
+  {
+    "id": 36,
+    "documentId": "wl3vzka9eht9c7dsgzkwz5oq",
+    "slug": "c15",
+    "name": "c15",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:07.274Z",
+    "updatedAt": "2026-11-27T13:32:07.274Z",
+    "publishedAt": "2026-11-27T13:32:07.320Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 30,
+        "kicker": "Nettoyage aérien",
+        "title1": "Le nettoyage aérien complet,",
+        "title2": "Plus sûr et plus intelligent",
+        "lead": "Le drone de nettoyage Partdro C15 assure un lavage haute pression de 16 MPa sur les façades, murs-rideaux et pales d'éoliennes — avec un flexible haute pression de 120 m et jusqu'à 100 m de hauteur de travail, le tout piloté par une seule personne.",
+        "badgeTitle": "Vente directe usine",
+        "badgeText": "Expédition et assistance dans le monde entier",
+        "ctaPrimary": "Demander un devis",
+        "ctaSecondary": "Nous contacter",
+        "image": null,
+        "stats": [
+          {
+            "id": 233,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 234,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 235,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 30,
+        "items": [
+          {
+            "id": 236,
+            "label": "Poids du drone (batterie incluse)",
+            "value": "21 kg"
+          },
+          {
+            "id": 237,
+            "label": "Pression nominale",
+            "value": "16 MPa"
+          },
+          {
+            "id": 238,
+            "label": "Débit nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 239,
+            "label": "Flexible haute pression",
+            "value": "120 m"
+          },
+          {
+            "id": 240,
+            "label": "Hauteur de travail maximale",
+            "value": "100 m"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 127,
+        "eyebrow": "Pourquoi le choisir",
+        "title": "Conçu pour les travaux de nettoyage exigeants.",
+        "lead": "Six raisons pour lesquelles les entreprises choisissent la C15 plutôt que les échafaudages et les équipes d'accès sur cordes.",
+        "cards": [
+          {
+            "id": 262,
+            "title": "Alimentation en eau par flexible",
+            "desc": "Le raccordement extérieur à eau permet un fonctionnement continu sans remplissages fréquents.",
+            "image": null
+          },
+          {
+            "id": 263,
+            "title": "Nettoyage haute pression",
+            "desc": "Une pression maximale de 16 MPa élimine facilement les saletés tenaces à 20 L/min.",
+            "image": null
+          },
+          {
+            "id": 264,
+            "title": "Rayon d’action extra-long",
+            "desc": "120 m de flexible et jusqu’à 100 m de hauteur de travail pour couvrir les grandes façades.",
+            "image": null
+          },
+          {
+            "id": 265,
+            "title": "Fonctionnement léger à une seule personne",
+            "desc": "Sa structure de 21 kg est facile à transporter et à piloter par un seul opérateur.",
+            "image": null
+          },
+          {
+            "id": 266,
+            "title": "Système de lavage résistant à la corrosion",
+            "desc": "Compatible avec plusieurs agents de nettoyage, il reste comme neuf.",
+            "image": null
+          },
+          {
+            "id": 267,
+            "title": "Protection certifiée IP67",
+            "desc": "Résiste au vent, à la pluie et à la poussière pour un travail fiable en extérieur.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 128,
+        "eyebrow": "Sécurité",
+        "title": "Une vision totale pour des opérations plus sûres.",
+        "lead": "La détection multicouche maintient le drone à distance de sécurité tout en offrant à l’opérateur une vue claire de chaque salissure.",
+        "cards": [
+          {
+            "id": 268,
+            "title": "Radar à ondes millimétriques",
+            "desc": "Détecte avec précision la distance au bâtiment pour un maintien en position stable.",
+            "image": null
+          },
+          {
+            "id": 269,
+            "title": "Flux FPV en temps réel",
+            "desc": "Rend visibles pour l’opérateur même les salissures difficiles d’accès.",
+            "image": null
+          },
+          {
+            "id": 270,
+            "title": "Positionnement RTK haute précision",
+            "desc": "Une précision centimétrique pour un contrôle total du vol.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 125,
+        "eyebrow": "Ingénierie",
+        "title": "Léger et flexible, facile à piloter.",
+        "lead": "Une structure compacte pensée pour la réalité du travail sur façade : montage rapide, entretien simple, positionnement facile dans les espaces restreints.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 126,
+        "eyebrow": "Sur le terrain",
+        "title": "Tous les angles couverts.",
+        "lead": "Du bras de pulvérisation au module de capteurs, chaque élément de la C15 est conçu pour le travail sur façade.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Caractéristiques",
+        "title": "Caractéristiques techniques.",
+        "lead": "Chiffres clés de la plateforme de nettoyage aérien C15.",
+        "rows": [
+          {
+            "id": 1815,
+            "label": "Poids du drone (batterie incluse)",
+            "value": "21 kg"
+          },
+          {
+            "id": 1816,
+            "label": "Longueur du bras de pulvérisation",
+            "value": "1.6 m"
+          },
+          {
+            "id": 1817,
+            "label": "Vitesse de vol maximale",
+            "value": "10 m/s"
+          },
+          {
+            "id": 1818,
+            "label": "Longueur du flexible haute pression",
+            "value": "120 m"
+          },
+          {
+            "id": 1819,
+            "label": "Hauteur de travail maximale",
+            "value": "100 m"
+          },
+          {
+            "id": 1820,
+            "label": "Capacité de la batterie",
+            "value": "20 Ah"
+          },
+          {
+            "id": 1821,
+            "label": "Pression nominale",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1822,
+            "label": "Débit nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1823,
+            "label": "Indice de protection",
+            "value": "IP67"
+          },
+          {
+            "id": 1824,
+            "label": "Positionnement",
+            "value": "RTK haute précision"
+          },
+          {
+            "id": 1825,
+            "label": "Détection d’obstacles",
+            "value": "Radar à ondes millimétriques"
+          },
+          {
+            "id": 1826,
+            "label": "Connaissance de la situation",
+            "value": "Caméra FPV en temps réel"
+          },
+          {
+            "id": 1827,
+            "label": "Structure",
+            "value": "Aluminium haute résistance"
+          },
+          {
+            "id": 1828,
+            "label": "Assemblage",
+            "value": "Modulaire, à libération rapide"
+          },
+          {
+            "id": 1829,
+            "label": "Alimentation en eau",
+            "value": "Raccordement extérieur par flexible"
+          },
+          {
+            "id": 1830,
+            "label": "Agents de nettoyage",
+            "value": "Compatible multi-agents"
+          },
+          {
+            "id": 1831,
+            "label": "Exploitation",
+            "value": "Une seule personne"
+          },
+          {
+            "id": 1832,
+            "label": "Système de lavage",
+            "value": "Résistant à la corrosion"
+          },
+          {
+            "id": 1833,
+            "label": "Applications",
+            "value": "Façades et éoliennes"
+          }
+        ],
+        "__component": "landing.spec-list"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Performance",
+        "title": "Un rendement qui passe à l’échelle.",
+        "bigNumber": "100 m",
+        "unitTitle": "Hauteur de travail maximale",
+        "note": "Chiffres mesurés du système de lavage haute pression de la C15.",
+        "rows": [
+          {
+            "id": 1834,
+            "label": "Pression nominale",
+            "value": "16 MPa"
+          },
+          {
+            "id": 1835,
+            "label": "Débit nominal",
+            "value": "20 L/min"
+          },
+          {
+            "id": 1836,
+            "label": "Longueur du bras de pulvérisation",
+            "value": "1.6 m"
+          },
+          {
+            "id": 1837,
+            "label": "Flexible haute pression",
+            "value": "120 m"
+          },
+          {
+            "id": 1838,
+            "label": "Vitesse de vol maximale",
+            "value": "10 m/s"
+          }
+        ],
+        "__component": "landing.output"
+      },
+      {
+        "id": 14,
+        "eyebrow": "Comparatif",
+        "title": "Drone contre nettoyage manuel de façade.",
+        "colLeft": "Partdro C15",
+        "colRight": "Méthode manuelle",
+        "rows": [
+          {
+            "id": 79,
+            "label": "Efficacité",
+            "left": "Grandes façades en quelques minutes",
+            "right": "Lent, section par section"
+          },
+          {
+            "id": 80,
+            "label": "Coût par m²",
+            "left": "Aucun échafaudage requis",
+            "right": "Location d’échafaudages et de nacelles"
+          },
+          {
+            "id": 81,
+            "label": "Risque pour la sécurité",
+            "left": "L’opérateur reste au sol",
+            "right": "Travailleurs en hauteur"
+          },
+          {
+            "id": 82,
+            "label": "Régularité de la qualité",
+            "left": "Jet stable de 16 MPa",
+            "right": "Variable selon l’équipe"
+          },
+          {
+            "id": 83,
+            "label": "Accès en hauteur",
+            "left": "Jusqu’à 100 m de hauteur de travail",
+            "right": "Limité par l’équipement"
+          },
+          {
+            "id": 84,
+            "label": "Temps d’installation",
+            "left": "Quelques minutes",
+            "right": "Des heures de montage"
+          }
+        ],
+        "__component": "landing.compare"
+      },
+      {
+        "id": 30,
+        "eyebrow": "Commencer",
+        "title": "Prêt à la voir à l’œuvre ?",
+        "text": "Parlez à notre équipe des démonstrations, des tarifs et du déploiement pour vos bâtiments ou parcs éoliens.",
+        "visit": "Retour à l'accueil",
+        "__component": "landing.cta"
+      },
+      {
+        "id": 14,
+        "eyebrow": "",
+        "title": "",
+        "lead": "",
+        "items": [
+          {
+            "id": 53,
+            "title": "Nettoyage de bâtiments de grande hauteur",
+            "desc": "Lavez façades et murs-rideaux sans nacelles ni accès sur cordes.",
+            "image": null
+          },
+          {
+            "id": 54,
+            "title": "Maintenance des éoliennes",
+            "desc": "Nettoyez pales et nacelles sur l’ensemble du parc éolien.",
+            "image": null
+          },
+          {
+            "id": 55,
+            "title": "Nettoyage des murs-rideaux en verre",
+            "desc": "L’alimentation en eau par flexible maintient le jet stable à pleine hauteur.",
+            "image": null
+          },
+          {
+            "id": 56,
+            "title": "Ciblage de précision par FPV",
+            "desc": "Le flux caméra en temps réel rend clairement visibles les salissures difficiles d’accès.",
+            "image": null
+          }
+        ],
+        "__component": "landing.scenario-list"
+      }
+    ],
+    "__locale": "fr"
+  },
+  {
+    "id": 44,
+    "documentId": "klpcld2t05ihyoutr6e3hsw9",
+    "slug": "yp800-delivery-drone",
+    "name": "yp800-delivery-drone",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:11.736Z",
+    "updatedAt": "2026-11-27T13:32:11.736Z",
+    "publishedAt": "2026-11-27T13:32:11.755Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 38,
+        "kicker": "Partdro Drone de Livraison",
+        "title1": "Transport à basse altitude",
+        "title2": "YP800 Drone de Livraison",
+        "lead": "Le transport de nouvelle génération à basse altitude : multiples options d'alimentation, configurations de transport variées, longue endurance et exploitation intelligente.",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [
+          {
+            "id": 297,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 298,
+            "label": "",
+            "value": ""
+          },
+          {
+            "id": 299,
+            "label": "",
+            "value": ""
+          }
+        ],
+        "__component": "landing.hero"
+      },
+      {
+        "id": 38,
+        "items": [
+          {
+            "id": 300,
+            "label": "Charge utile maximale",
+            "value": "62 kg"
+          },
+          {
+            "id": 301,
+            "label": "Portée de vol maximale",
+            "value": "6000 m"
+          },
+          {
+            "id": 302,
+            "label": "Câble de levage",
+            "value": "30 m"
+          },
+          {
+            "id": 303,
+            "label": "Caisse de charge",
+            "value": "52 L"
+          },
+          {
+            "id": 304,
+            "label": "Portée double commande",
+            "value": "30 km"
+          }
+        ],
+        "__component": "landing.strip"
+      },
+      {
+        "id": 159,
+        "eyebrow": "Pourquoi le choisir",
+        "title": "Transport polyvalent, une seule plateforme.",
+        "lead": "Pourquoi le YP800 s'adapte aux environnements de transport complexes.",
+        "cards": [
+          {
+            "id": 334,
+            "title": "Structure pliable",
+            "desc": "Cellule repliable autour du fuselage pour un transport pratique.",
+            "image": null
+          },
+          {
+            "id": 335,
+            "title": "Aluminium aéronautique",
+            "desc": "Cellule construite en alliage d'aluminium de qualité aéronautique.",
+            "image": null
+          },
+          {
+            "id": 336,
+            "title": "Configurations multiples",
+            "desc": "Crochet de largage, levage intelligent ou caisse de charge selon la mission.",
+            "image": null
+          },
+          {
+            "id": 337,
+            "title": "Alimentation redondante",
+            "desc": "Double batterie de 34Ah montée latéralement avec redondance mutuelle.",
+            "image": null
+          },
+          {
+            "id": 338,
+            "title": "Charge rapide",
+            "desc": "Un chargeur 12 kW double canal refroidi par air prend en charge les cycles continus.",
+            "image": null
+          },
+          {
+            "id": 339,
+            "title": "Exploitation intelligente",
+            "desc": "Suivi de l'état de vol en temps réel et synchronisation des données avec la plateforme.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 160,
+        "eyebrow": "Sécurité",
+        "title": "La sécurité, intégrée de série.",
+        "lead": "Capteurs de qualité automobile et protection passive à chaque vol.",
+        "cards": [
+          {
+            "id": 340,
+            "title": "Radar 4D qualité automobile",
+            "desc": "Durable et fiable, avec une portée de détection maximale de 150 m ; scanne activement les changements de terrain.",
+            "image": null
+          },
+          {
+            "id": 341,
+            "title": "Système parachute",
+            "desc": "S'ouvre immédiatement en cas d'urgence lorsque les hélices s'arrêtent, garantissant un atterrissage en toute sécurité.",
+            "image": null
+          },
+          {
+            "id": 342,
+            "title": "Détection du poids",
+            "desc": "La surveillance continue de la charge évite les surcharges.",
+            "image": null
+          }
+        ],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 157,
+        "eyebrow": "Ingénierie",
+        "title": "Conçu pour les environnements complexes.",
+        "lead": "Une plateforme quadricoptère conçue pour les missions de transport en montagne, sur les voies navigables et en milieu urbain.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 158,
+        "eyebrow": "Collaboration efficace",
+        "title": "Chaque mission sous contrôle.",
+        "lead": "Gestion efficace des missions de transport avec suivi de l'état de vol en temps réel.",
+        "cards": [],
+        "image": null,
+        "__component": "landing.card-grid"
+      },
+      {
+        "id": 16,
+        "eyebrow": "Configurations de transport",
+        "title": "Trois façons de transporter.",
+        "lead": "Changez de configuration selon la charge et la mission.",
+        "nozzles": [
+          {
+            "id": 61,
+            "label": "",
+            "value": "",
+            "desc": "Câble haute résistance standard de 15 m avec charge utile maximale de 62 kg ; structure simple pour un entretien facile."
+          },
+          {
+            "id": 62,
+            "label": "",
+            "value": "",
+            "desc": "Largage d'urgence en un clic, détection du poids et câble allant jusqu'à 30 m."
+          },
+          {
+            "id": 63,
+            "label": "",
+            "value": "",
+            "desc": "Capacité de 52 L avec ouverture et fermeture pratiques et détection du poids pour des opérations sûres."
+          },
+          {
+            "id": 64,
+            "label": "",
+            "value": "",
+            "desc": "Double batterie de 34Ah montée latéralement avec redondance mutuelle."
+          }
+        ],
+        "__component": "landing.spray"
+      },
+      {
+        "id": 38,
+        "eyebrow": "Commencer",
+        "title": "Prêt à fluidifier votre logistique à basse altitude ?",
+        "text": "Parlez à notre équipe des démonstrations, des tarifs et du déploiement sur vos routes de transport.",
+        "visit": "Retour à l'accueil",
+        "__component": "landing.cta"
+      }
+    ],
+    "__locale": "fr"
+  },
+  {
+    "id": 48,
+    "documentId": "z89omabam1inq4ezw1bxbi01",
+    "slug": "d15r",
+    "name": "d15r",
+    "layoutOrder": [],
+    "createdAt": "2026-11-27T13:32:11.924Z",
+    "updatedAt": "2026-11-27T13:32:11.924Z",
+    "publishedAt": "2026-11-27T13:32:11.940Z",
+    "locale": "fr",
+    "seo": null,
+    "sections": [
+      {
+        "id": 42,
+        "kicker": "Série de Drones de Nettoyage Partdro D15R",
+        "title1": "",
+        "title2": "",
+        "lead": "",
+        "badgeTitle": "",
+        "badgeText": "",
+        "ctaPrimary": "",
+        "ctaSecondary": "",
+        "image": null,
+        "stats": [],
+        "__component": "landing.hero"
+      }
+    ],
+    "__locale": "fr"
+  }
+]
