@@ -1,6 +1,8 @@
 name: Sync Strapi content to production
 
 on:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
     paths:
@@ -37,7 +39,7 @@ permissions:
 # Bulk delete/publish actions can send many Strapi webhooks. Keep the newest
 # requested state and cancel an older build instead of deploying stale snapshots.
 concurrency:
-  group: ${{ github.event_name == 'workflow_dispatch' && 'strapi-content-sync-production' || format('strapi-content-sync-pr-{0}', github.event.pull_request.number) }}
+  group: ${{ github.event_name == 'pull_request' && format('strapi-content-sync-pr-{0}', github.event.pull_request.number) || 'strapi-content-sync-production' }}
   cancel-in-progress: true
 
 jobs:
@@ -75,7 +77,7 @@ jobs:
           echo "Cloudflare Pages build output verified."
 
   export-build-deploy:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
     name: Export, verify, build and deploy
     runs-on: ubuntu-latest
     timeout-minutes: 35
