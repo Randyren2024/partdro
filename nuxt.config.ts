@@ -66,6 +66,9 @@ export default defineNuxtConfig({
     supabaseUrl: '',
     // Strapi CMS server-only read token (NUXT_STRAPI_TOKEN)
     strapiToken: '',
+    // Strapi -> GitHub Actions content-sync relay (server-only).
+    strapiWebhookSecret: '',
+    githubContentSyncToken: '',
     // 新式 secret key（sb_secret_...），对应 NUXT_SUPABASE_SECRET_KEY
     supabaseSecretKey: '',
     // 兼容：部分部署用 service_role JWT 作为 secret（NUXT_SUPABASE_SERVICE_ROLE_KEY）
