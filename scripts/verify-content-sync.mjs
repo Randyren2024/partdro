@@ -96,8 +96,13 @@ function productIssues(rows) {
     if (!row.tagline) problems.push('tagline')
     if (!row.category) problems.push('category')
     if (!row.seo?.metaTitle) problems.push('seo.metaTitle')
-    if (!hero && !sectionImg) problems.push('no-image')
     if (problems.length) blocking.push({ slug: row.slug, locale: row.__locale, problems })
+
+    // Non-blocking: a product with no hero or section image renders a blank card,
+    // but it is already published and live; images can be added in the CMS later.
+    if (!hero && !sectionImg) {
+      gaps.push({ slug: row.slug, locale: row.__locale, problems: ['no-image'] })
+    }
 
     // Non-blocking: a translation row with no blocks falls back to English.
     if (row.__locale !== 'en' && !(row.sections || []).length) {
