@@ -22,6 +22,10 @@ function envFile(name) {
 }
 
 const STRAPI = (process.argv[2] || process.env.STRAPI_URL || envFile('NUXT_PUBLIC_STRAPI_URL') || 'http://localhost:1338').replace(/\/$/, '')
+if (process.env.CI && !process.env.STRAPI_URL) {
+  console.error('CI safety check: STRAPI_URL must explicitly target the intended CMS')
+  process.exit(1)
+}
 const TOKEN = process.argv[3] || process.env.STRAPI_TOKEN || envFile('NUXT_STRAPI_TOKEN')
 if (!TOKEN) { console.error('No API token: pass argv[3], set STRAPI_TOKEN, or add NUXT_STRAPI_TOKEN to .env'); process.exit(1) }
 
