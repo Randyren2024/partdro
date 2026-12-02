@@ -1,10 +1,8 @@
 /**
- * Build-time content source: local JSON exported from Strapi.
- *
- * The CMS runs only on the developer machine, so neither the Cloudflare
- * deployment nor the prerenderer can reach it. `scripts/export-strapi-content.mjs`
- * dumps Strapi into `content/*.json`; every read below comes from those files,
- * which keeps the build fully offline and deterministic.
+ * Build-time content source: local JSON snapshots exported from Strapi.
+ * The export job can read the remote CMS, but the deployed storefront reads
+ * these files only; it does not query Strapi for News content at request time.
+ * Re-export, rebuild and deploy after a published CMS change.
  *
  * Output shapes match the legacy Supabase models (Product / Post) so existing
  * components keep working unchanged.

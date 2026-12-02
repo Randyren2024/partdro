@@ -1,8 +1,8 @@
 import { supabase } from '../../app/supabase/client'
 
 /**
- * API 基地址：本地 / Netlify 部署留空（同源 /api/*）；
- * 阿里云部署时构建注入 VITE_API_BASE 指向函数计算自定义域名。
+ * Legacy API 基地址：本地同源使用 /api/*；旧阿里云兼容构建注入
+ * VITE_API_BASE 指向函数计算自定义域名。此模块不是 Netlify SDK 或 Netlify 部署依赖。
  */
 const API_BASE = ((import.meta.env.VITE_API_BASE as string | undefined) || '').replace(/\/+$/, '')
 

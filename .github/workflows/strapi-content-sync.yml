@@ -1,0 +1,128 @@
+name: Sync Strapi content to production
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'server/**'
+      - 'scripts/**'
+      - 'content/**'
+      - 'nuxt.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'wrangler.toml'
+      - '.github/workflows/strapi-content-sync.yml'
+  workflow_dispatch:
+    inputs:
+      source_event:
+        description: Trigger source (webhook or manual)
+        required: false
+        default: manual
+        type: string
+      source_uid:
+        description: Strapi content type UID
+        required: false
+        default: manual
+        type: string
+      allow_empty_news:
+        description: Allow deployment when the English News collection is empty
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+# Bulk delete/publish actions can send many Strapi webhooks. Keep the newest
+# requested state and cancel an older build instead of deploying stale snapshots.
+concurrency:
+  group: ${{ github.event_name == 'workflow_dispatch' && 'strapi-content-sync-production' || format('strapi-content-sync-pr-{0}', github.event.pull_request.number) }}
+  cancel-in-progress: true
+
+jobs:
+  # Cloudflare-specific build validation for pull requests. It uses the checked-in
+  # content snapshots and does not need CMS/Cloudflare secrets or deploy anything.
+  validate-cloudflare-build:
+    if: github.event_name == 'pull_request'
+    name: Validate Cloudflare Pages build
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        # Use the repository's supported no-lock install and keep its existing Vite 5 / Unhead peer resolution.
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
+
+      - name: Build with the production Cloudflare Pages preset
+        run: node scripts/build-prod.mjs
+
+      - name: Verify build output
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/index.html
+          test -s dist/news.html
+          test -d dist/_nuxt
+          echo "Cloudflare Pages build output verified."
+
+  export-build-deploy:
+    if: github.event_name == 'workflow_dispatch'
+    name: Export, verify, build and deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out production source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Validate required secrets
+        shell: bash
+        env:
+          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$STRAPI_TOKEN" || { echo "::error::Missing STRAPI_CONTENT_API_TOKEN repository secret"; exit 1; }
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::Missing CLOUDFLARE_API_TOKEN repository secret"; exit 1; }
+
+      - name: Install dependencies
+        # Repository guidance: npm ci fails while package-lock.json is out of sync.
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
+
+      - name: Export the currently published Strapi content
+        env:
+          STRAPI_URL: https://cms.droneworld.tech
+          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
+        run: npm run content:export
+
+      - name: Verify exported snapshots against Strapi
+        env:
+          STRAPI_URL: https://cms.droneworld.tech
+          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
+          ALLOW_EMPTY_NEWS: ${{ inputs.allow_empty_news }}
+        run: npm run content:verify
+
+      - name: Build the Cloudflare Pages production artifact
+        run: node scripts/build-prod.mjs
+
+      - name: Deploy the new production site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: f7baff0f09564f34ec470d7f7d0ce474
+        run: npx wrangler pages deploy dist --project-name partdro-nuxt --branch main --commit-dirty=true

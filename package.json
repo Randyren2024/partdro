@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "nuxt dev",
     "content:export": "node scripts/export-strapi-content.mjs",
+    "content:verify": "node scripts/verify-content-sync.mjs",
     "content:sync": "node scripts/export-strapi-content.mjs && npm run build",
     "content:deploy": "node scripts/export-strapi-content.mjs && npm run build && npm run deploy",
     "content:prod": "node scripts/export-strapi-content.mjs && node scripts/build-prod.mjs && wrangler pages deploy dist --branch main --commit-dirty=true",
@@ -24,7 +25,6 @@
     "prerender": "node scripts/prerender.mjs",
     "generate-favicons": "node scripts/generate-favicons.js",
     "test:premium-landings": "node scripts/test-nuxt-premium-landings.mjs",
-    "netlify:dev": "netlify dev",
     "landing:c500:dev": "vite --config landing/eavision-c500/vite.config.mjs",
     "landing:c500:build": "vite build --config landing/eavision-c500/vite.config.mjs && node landing/eavision-c500/scripts/postbuild.mjs && node landing/eavision-c500/scripts/prerender.mjs",
     "landing:c500:serve": "node landing/eavision-c500/scripts/serve.mjs",
@@ -65,7 +65,6 @@
     "ws": "^8.21.3"
   },
   "devDependencies": {
-    "@netlify/functions": "^4.3.0",
     "@playwright/test": "^1.60.0",
     "@types/sortablejs": "^1.15.9",
     "@types/ws": "^8.18.1",
@@ -74,7 +73,6 @@
     "drizzle-orm": "^0.45.4",
     "e2b": "2.31.0",
     "esbuild": "^0.28.2",
-    "netlify-cli": "^26.1.0",
     "playwright": "^1.60.0",
     "sharp": "^0.34.5",
     "typescript": "^5.6.0",

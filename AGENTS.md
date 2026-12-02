@@ -12,8 +12,7 @@
   `https://cms.droneworld.tech` (Docker + Caddy on the VPS). Author there, export here.
 - `legacy-vite/`, `landing/*`, `fc/`, Aliyun OSS chain are rollback/transitional only. Do not add features there.
 - `roadready-auto` is a different Cloudflare project (VAKTRA). Never touch it.
-- `CLAUDE.md` and `README.md` describe older Aliyun FC/OSS + Netlify production. Trust
-  `package.json` / `nuxt.config.ts` / `wrangler.toml` when they conflict.
+- `CLAUDE.md` contains historical Aliyun/legacy deployment notes. Netlify is retired and is not part of the current build/deploy toolchain. Trust `README.md`, `package.json`, `nuxt.config.ts` and `wrangler.toml` for the current Cloudflare Pages deployment.
 
 ## BFF endpoints are not wired to pages
 

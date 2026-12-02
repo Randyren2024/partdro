@@ -23,9 +23,6 @@ extracted_*.json
 public/images/*.jpg
 legacy-vite/public/images/*.JPG
 legacy-vite/public/images/Taurus 80e*.png
-
-# Local Netlify folder
-.netlify
 # Supabase local sync state (contains pooler URL / credentials)
 supabase/.temp/
 **/.temp/
@@ -33,9 +30,6 @@ supabase/.temp/
 iopaint/.venv/
 iopaint/start.log
 .playwright-mcp/
-# netlify dev Edge Functions bootstrap
-deno.lock
-
 # 本地密钥/调试临时文件（webhook secret、阿里云 AK 等）
 .tmp/
 
