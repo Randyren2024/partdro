@@ -1,11 +1,6 @@
-// Export Strapi content to local JSON for the Nuxt build.
-//
-// The CMS only runs locally, so the deployed Cloudflare site cannot reach it.
-// This script dumps everything the storefront needs into `content/` (gitignored
-// build input, or committed if you prefer pinned content), and the build reads
-// those files instead of Supabase.
-//
-// One-shot: run after editing in Strapi, then `npm run build`.
+// Export published content from the configured Strapi CMS into JSON snapshots for the Nuxt build.
+// Run locally or in CI; production sync must explicitly set STRAPI_URL and STRAPI_TOKEN.
+// The deployed storefront reads the exported files from `content/`, not Strapi at request time.
 //
 // Usage: node scripts/export-strapi-content.mjs [STRAPI_URL] [API_TOKEN]
 import fs from 'node:fs'
