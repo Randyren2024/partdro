@@ -1,11 +1,6 @@
-// Export Strapi content to local JSON for the Nuxt build.
-//
-// The CMS only runs locally, so the deployed Cloudflare site cannot reach it.
-// This script dumps everything the storefront needs into `content/` (gitignored
-// build input, or committed if you prefer pinned content), and the build reads
-// those files instead of Supabase.
-//
-// One-shot: run after editing in Strapi, then `npm run build`.
+// Export published content from the configured Strapi CMS into JSON snapshots for the Nuxt build.
+// Run locally or in CI; production sync must explicitly set STRAPI_URL and STRAPI_TOKEN.
+// The deployed storefront reads the exported files from `content/`, not Strapi at request time.
 //
 // Usage: node scripts/export-strapi-content.mjs [STRAPI_URL] [API_TOKEN]
 import fs from 'node:fs'
@@ -27,6 +22,10 @@ function envFile(name) {
 }
 
 const STRAPI = (process.argv[2] || process.env.STRAPI_URL || envFile('NUXT_PUBLIC_STRAPI_URL') || 'http://localhost:1338').replace(/\/$/, '')
+if (process.env.CI && !process.env.STRAPI_URL) {
+  console.error('CI safety check: STRAPI_URL must explicitly target the intended CMS')
+  process.exit(1)
+}
 const TOKEN = process.argv[3] || process.env.STRAPI_TOKEN || envFile('NUXT_STRAPI_TOKEN')
 if (!TOKEN) { console.error('No API token: pass argv[3], set STRAPI_TOKEN, or add NUXT_STRAPI_TOKEN to .env'); process.exit(1) }
 

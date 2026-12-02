@@ -66,6 +66,9 @@ export default defineNuxtConfig({
     supabaseUrl: '',
     // Strapi CMS server-only read token (NUXT_STRAPI_TOKEN)
     strapiToken: '',
+    // Strapi -> GitHub Actions content-sync relay (server-only).
+    strapiWebhookSecret: '',
+    githubContentSyncToken: '',
     // 新式 secret key（sb_secret_...），对应 NUXT_SUPABASE_SECRET_KEY
     supabaseSecretKey: '',
     // 兼容：部分部署用 service_role JWT 作为 secret（NUXT_SUPABASE_SERVICE_ROLE_KEY）
@@ -268,8 +271,8 @@ export default defineNuxtConfig({
   // 动态 prerender：在 build:before hook 里 push 动态路由到 nitro.options.prerender.routes
   hooks: {
     'nitro:build:before'(nitro) {
-      // Slugs come from the local Strapi export (content/*.json), not Supabase:
-      // the CMS runs only on the developer machine and the build must be offline.
+      // Slugs come from the exported Strapi snapshots (content/*.json), not Supabase.
+      // The CMS is queried by the export step; the build itself consumes only this snapshot.
       // Run `npm run content:export` first (or `npm run content:sync`).
       const readSlugs = (file: string): string[] => {
         try {
