@@ -51,15 +51,15 @@ node fc/<function>/test-local.mjs
 - `node scripts/build-fc.mjs` bundles `fc/index.ts` → `dist-fc/index.js` (handler `index.handler`). For production the bundle needs `ALIYUN_OSS_BUCKET=partdro-site` / `ALIYUN_OSS_REGION=cn-hongkong`; otherwise the static server has no bucket.
 - For a manual FC update: back up the existing `oss://partdro-site/fc-code.zip`, build with the production bucket, zip `index.js` at the zip root, upload to `oss://partdro-site/fc-code.zip`, then update `partdro-api` code. Use only the Aliyun profile/account that can see that function.
 
-## Production architecture: Aliyun OSS + FC (not Netlify)
+## Historical Aliyun OSS + FC compatibility notes (not the current deployment)
 
-`www.droneworld.tech` is served by the Aliyun FC function **`partdro-api`** (cn-hongkong), which reads static objects from OSS bucket `partdro-site`. `fc/index.ts` is the full site server:
+The following describes an older production/rollback topology only. Current production is Cloudflare Pages (`partdro-nuxt`); use `README.md`, `wrangler.toml` and `nuxt.config.ts` for current deployment operations. Do not use the historical Aliyun steps below as the current deploy procedure.
 
 - canonical host redirect (apex → www), legacy path 301s (e.g. `/products/c500` → `/products/c500-delivery-drone`, preserving `gclid`/UTM query), cache headers;
-- `/api/*` reuses the Netlify handlers, `/sitemap.xml` reuses the dynamic sitemap handler, `/reply` proxies the `inquiry-reply` FC function;
+- The former function server routed `/api/*`, `/sitemap.xml` and `/reply` through its legacy handlers;
 - static routing: path with an extension → exact OSS object; extensionless path → `<path>/index.html`; otherwise a clean 404. **There is no SPA fallback**, so a legacy/new alias needs an explicit redirect in `fc/index.ts`.
 
-`netlify.toml` and `netlify/functions/*` are for local `netlify dev` and are imported by FC; they do **not** describe production routing. A redirect added only to `netlify.toml` will not work on the live site.
+Netlify deployment configuration, CLI tooling and preview integration have been retired from this repository. Current routing and deployment are handled by Cloudflare Pages and Nitro.
 
 `scripts/prerender.mjs` prerenders routes to `dist/<path>/index.html`; `scripts/inject-seo-links.mjs` injects product links into `dist/index.html`; the sitemap exists both as a build artifact and as the dynamic FC handler.
 
@@ -102,18 +102,14 @@ Content model: `products`, `posts`, `cases`, `documents` each have a `<table>_la
 - Use `gsc_page_daily` for organic totals (query rows are suppressed by GSC privacy limits). Do **not** use raw GA4 `keyEvents` as leads — click/scroll are registered as key events; use `ga4_leads_daily` or Supabase.
 - Report/utility functions: `fc/daily-report` (GSC), `fc/ads-daily-report` (Ads + GA4), `fc/deep-analysis`, `fc/gcfg` (GA4/Ads config read/write), `fc/inquiry-analysis`, `fc/inquiry-reply`.
 
-## Server-side endpoints
+## Server-side endpoints (current Nuxt / Supabase handlers)
 
 | Endpoint | Handler | Auth |
 |---|---|---|
-| `POST /api/landing-content` | `netlify/functions/landing-content.ts` | Admin Bearer token + `admins` table; service_role |
-| `POST /api/admin-products` | `netlify/functions/admin-products.ts` | Same admin gate; service_role |
 | `POST /api/inquiry-webhook` | `server/api/inquiry-webhook.post.ts` | `x-webhook-secret` |
 | `POST /functions/v1/inquiry-notify` | Supabase Edge Function `supabase/functions/inquiry-notify/` | `x-webhook-secret` |
-| `GET /sitemap.xml` | `netlify/functions/sitemap.ts` | public |
 | `GET /reply` | proxy to `inquiry-reply` FC function | signed query token |
 
-`netlify/shared/verifyAdmin.ts`: Bearer access token → `auth.getUser` → `admins` row via service_role. `ws` is a runtime dependency because Node 20 functions have no global WebSocket for Supabase realtime.
 
 ## Known issues / stale docs
 
