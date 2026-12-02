@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "nuxt dev",
     "content:export": "node scripts/export-strapi-content.mjs",
+    "content:verify": "node scripts/verify-content-sync.mjs",
     "content:sync": "node scripts/export-strapi-content.mjs && npm run build",
     "content:deploy": "node scripts/export-strapi-content.mjs && npm run build && npm run deploy",
     "content:prod": "node scripts/export-strapi-content.mjs && node scripts/build-prod.mjs && wrangler pages deploy dist --branch main --commit-dirty=true",
