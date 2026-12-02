@@ -271,8 +271,8 @@ export default defineNuxtConfig({
   // 动态 prerender：在 build:before hook 里 push 动态路由到 nitro.options.prerender.routes
   hooks: {
     'nitro:build:before'(nitro) {
-      // Slugs come from the local Strapi export (content/*.json), not Supabase:
-      // the CMS runs only on the developer machine and the build must be offline.
+      // Slugs come from the exported Strapi snapshots (content/*.json), not Supabase.
+      // The CMS is queried by the export step; the build itself consumes only this snapshot.
       // Run `npm run content:export` first (or `npm run content:sync`).
       const readSlugs = (file: string): string[] => {
         try {
