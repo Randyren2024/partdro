@@ -59,8 +59,8 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        # Repository guidance: npm ci fails while package-lock.json is out of sync.
-        run: npm install --no-package-lock --include=optional --no-audit --no-fund
+        # Use the repository's supported no-lock install and keep its existing Vite 5 / Unhead peer resolution.
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
 
       - name: Build with the production Cloudflare Pages preset
         run: node scripts/build-prod.mjs
@@ -103,7 +103,7 @@ jobs:
 
       - name: Install dependencies
         # Repository guidance: npm ci fails while package-lock.json is out of sync.
-        run: npm install --no-package-lock --include=optional --no-audit --no-fund
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
 
       - name: Export the currently published Strapi content
         env:
