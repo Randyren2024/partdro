@@ -1,6 +1,18 @@
 name: Sync Strapi content to production
 
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'server/**'
+      - 'scripts/**'
+      - 'content/**'
+      - 'nuxt.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'wrangler.toml'
+      - '.github/workflows/strapi-content-sync.yml'
   workflow_dispatch:
     inputs:
       source_event:
@@ -25,11 +37,45 @@ permissions:
 # Bulk delete/publish actions can send many Strapi webhooks. Keep the newest
 # requested state and cancel an older build instead of deploying stale snapshots.
 concurrency:
-  group: strapi-content-sync-production
+  group: ${{ github.event_name == 'workflow_dispatch' && 'strapi-content-sync-production' || format('strapi-content-sync-pr-{0}', github.event.pull_request.number) }}
   cancel-in-progress: true
 
 jobs:
+  # Cloudflare-specific build validation for pull requests. It uses the checked-in
+  # content snapshots and does not need CMS/Cloudflare secrets or deploy anything.
+  validate-cloudflare-build:
+    if: github.event_name == 'pull_request'
+    name: Validate Cloudflare Pages build
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        # Repository guidance: npm ci fails while package-lock.json is out of sync.
+        run: npm install --no-package-lock --include=optional --no-audit --no-fund
+
+      - name: Build with the production Cloudflare Pages preset
+        run: node scripts/build-prod.mjs
+
+      - name: Verify build output
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/index.html
+          test -s dist/news.html
+          test -d dist/_nuxt
+          echo "Cloudflare Pages build output verified."
+
   export-build-deploy:
+    if: github.event_name == 'workflow_dispatch'
     name: Export, verify, build and deploy
     runs-on: ubuntu-latest
     timeout-minutes: 35
