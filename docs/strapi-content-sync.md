@@ -49,9 +49,13 @@ In Cloudflare Dashboard → Workers & Pages → `partdro-nuxt` → Settings → 
 
 Set both as secret values, not plaintext variables. A new deployment is required before the webhook endpoint can read newly added runtime variables.
 
-### 3. Configure a Strapi webhook
+### 3. Deploy the webhook relay once
 
-In Strapi Admin → Settings → Webhooks → Create new webhook:
+The route `server/api/strapi-content-webhook.post.ts` is part of the Nuxt Pages Worker. After merging this change and configuring the two Cloudflare production secrets, manually run **GitHub Actions → Sync Strapi content to production → Run workflow** once. This first run exports the current CMS state and deploys the webhook route to `partdro-nuxt`. The route is under `/api/*`, which is included in the Pages Worker routes.
+
+### 4. Configure a Strapi webhook
+
+Only after the first deployment has completed, open Strapi Admin → Settings → Webhooks → Create new webhook:
 
 - Name: `Partdro production content sync`
 - URL: `https://www.droneworld.tech/api/strapi-content-webhook`
@@ -63,10 +67,6 @@ In Strapi Admin → Settings → Webhooks → Create new webhook:
 - Also subscribe to `media.update` and `media.delete` if media changes should refresh published pages.
 
 Do not subscribe to every `entry.update` or `entry.create` event: ordinary draft edits do not change the storefront and would cause unnecessary builds. Publishing will trigger the publish event.
-
-### 4. Deploy the webhook relay once
-
-The route `server/api/strapi-content-webhook.post.ts` is part of the Nuxt Pages Worker. After merging this change, deploy the current `main` application to `partdro-nuxt` with the two Cloudflare production secrets configured. The route is under `/api/*`, which is included in the Pages Worker routes.
 
 ## How to operate
 
