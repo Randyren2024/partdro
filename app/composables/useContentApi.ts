@@ -2,10 +2,10 @@
  * 内容读取（构建期 + 客户端同源）。
  *
  * News / CMS 产品内容来自 `content/*.json`，由
- * `scripts/export-strapi-content.mjs` 从当前配置的 Strapi CMS 导出。这样：
+ * `scripts/export-supabase-content.mjs` 从 Supabase 内容表导出。这样：
  *   - 构建期不依赖 CMS 的运行时可用性
  *   - Cloudflare 部署读的是打进产物的静态数据
- *   - 发布、取消发布或删除内容后，必须重新导出、构建并部署
+ *   - 内容发布、取消发布或删除后，必须重新导出、构建并部署
  *
  * 导出函数签名与旧实现一致，页面无需改动。
  */

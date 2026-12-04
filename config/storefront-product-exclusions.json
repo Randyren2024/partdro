@@ -1,5 +1,5 @@
 {
-  "description": "Products intentionally excluded from the public storefront. Their source records remain in Strapi and can be restored by removing entries from this list.",
+  "description": "Slugs of published products excluded from the public storefront (kept in Supabase but not rendered).",
   "products": [
     {
       "documentId": "iedyv7u3quhsupyyr2s1kpnq",

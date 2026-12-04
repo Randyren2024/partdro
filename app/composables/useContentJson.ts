@@ -1,8 +1,8 @@
 /**
- * Build-time content source: local JSON snapshots exported from Strapi.
- * The export job can read the remote CMS, but the deployed storefront reads
- * these files only; it does not query Strapi for News content at request time.
- * Re-export, rebuild and deploy after a published CMS change.
+ * Build-time content source: local JSON snapshots exported from Supabase
+ * content tables. The export job reads Supabase; the deployed storefront reads
+ * these files only; it does not query any CMS at request time.
+ * Re-export, rebuild and deploy after published content changes.
  *
  * Output shapes match the legacy Supabase models (Product / Post) so existing
  * components keep working unchanged.
@@ -15,7 +15,7 @@ import storefrontProductExclusions from '../../config/storefront-product-exclusi
 
 type Media = { url: string; alternativeText?: string | null; width?: number; height?: number }
 
-type StrapiProduct = {
+type ContentProduct = {
   slug: string
   code?: string | null
   name?: string | null
@@ -31,7 +31,7 @@ type StrapiProduct = {
   __locale: Lang
 }
 
-type StrapiNews = {
+type ContentNews = {
   slug: string
   title?: string | null
   summary?: string | null
@@ -44,7 +44,7 @@ type StrapiNews = {
   __locale: Lang
 }
 
-type StrapiLanding = {
+type ContentLanding = {
   slug: string
   name?: string | null
   layoutOrder?: any
@@ -67,7 +67,7 @@ function mediaUrl(media: MediaLike): string {
   return media.url ?? ''
 }
 
-/** Strapi category enum -> storefront catalogue category. */
+/** Content category enum -> storefront catalogue category. */
 const CATEGORY_MAP: Record<string, ProductCategory> = {
   agriculture: 'agricultural',
   'delivery-logistics': 'cargo',
@@ -83,7 +83,7 @@ export function toUiCategory(raw?: string | null): ProductCategory {
 }
 
 /** First usable image anywhere in the product's sections (catalogue fallback). */
-function firstSectionImage(row: StrapiProduct): string {
+function firstSectionImage(row: ContentProduct): string {
   for (const section of row.sections ?? []) {
     const direct = mediaUrl(section?.image) || mediaUrl(section?.media)
     if (direct) return direct
@@ -102,11 +102,11 @@ function pick<T extends { __locale: Lang }>(rows: T[], locale: Lang): T | undefi
 
 /**
  * Pick a product row, but fall back to the English row's `sections` when the
- * localized row exists yet carries no blocks. Strapi leaves `sections` empty on
+ * localized row exists yet carries no blocks. Content rows leave `sections` empty on
  * translations that were created before the blocks were authored, and an empty
  * array is truthy — without this the translated page renders a blank body.
  */
-function pickProductRow(rows: StrapiProduct[], locale: Lang): StrapiProduct | undefined {
+function pickProductRow(rows: ContentProduct[], locale: Lang): ContentProduct | undefined {
   const row = pick(rows, locale)
   if (!row) return undefined
   if ((row.sections ?? []).length > 0) return row
@@ -125,7 +125,7 @@ function groupBySlug<T extends { __locale: Lang; slug: string }>(rows: T[]): Map
   return map
 }
 
-function toProduct(row: StrapiProduct): Product {
+function toProduct(row: ContentProduct): Product {
   return {
     id: 0,
     slug: row.slug,
@@ -143,7 +143,7 @@ function toProduct(row: StrapiProduct): Product {
   }
 }
 
-function toPost(row: StrapiNews, all: StrapiNews[]): Post {
+function toPost(row: ContentNews, all: ContentNews[]): Post {
   const availableLangs = [...new Set(all.map((r) => r.__locale))]
   if (!availableLangs.includes('en')) availableLangs.unshift('en')
   return {
@@ -162,9 +162,9 @@ function toPost(row: StrapiNews, all: StrapiNews[]): Post {
 }
 
 export function useContentJson() {
-  const products = productRows as unknown as StrapiProduct[]
-  const news = newsRows as unknown as StrapiNews[]
-  const landing = landingRows as unknown as StrapiLanding[]
+  const products = productRows as unknown as ContentProduct[]
+  const news = newsRows as unknown as ContentNews[]
+  const landing = landingRows as unknown as ContentLanding[]
 
   const productsBySlug = groupBySlug(products)
   const newsBySlug = groupBySlug(news)
@@ -173,7 +173,7 @@ export function useContentJson() {
   function fetchProducts(locale: Lang): Product[] {
     return [...productsBySlug.values()]
       .map((rows) => pick(rows, locale))
-      .filter((r): r is StrapiProduct => Boolean(r) && !EXCLUDED_PRODUCT_SLUGS.has(String(r?.slug ?? '')))
+      .filter((r): r is ContentProduct => Boolean(r) && !EXCLUDED_PRODUCT_SLUGS.has(String(r?.slug ?? '')))
       .map(toProduct)
   }
 
@@ -183,8 +183,8 @@ export function useContentJson() {
     return row ? toProduct(row) : null
   }
 
-  /** Raw Strapi row (keeps `sections`, `heroImage`, `quoteCta`). */
-  function fetchProductRow(slug: string, locale: Lang): StrapiProduct | null {
+  /** Raw content row (keeps `sections`, `heroImage`, `quoteCta`). */
+  function fetchProductRow(slug: string, locale: Lang): ContentProduct | null {
     if (EXCLUDED_PRODUCT_SLUGS.has(slug)) return null
     return pickProductRow(productsBySlug.get(slug) ?? [], locale) ?? null
   }
@@ -192,7 +192,7 @@ export function useContentJson() {
   function fetchPosts(locale: Lang, options: { limit?: number; category?: string } = {}): Post[] {
     let rows = [...newsBySlug.values()]
       .map((all) => ({ all, row: pick(all, locale) }))
-      .filter((x): x is { all: StrapiNews[]; row: StrapiNews } => Boolean(x.row))
+      .filter((x): x is { all: ContentNews[]; row: ContentNews } => Boolean(x.row))
       .map((x) => toPost(x.row, x.all))
       .sort((a, b) => (b.published_at ?? '').localeCompare(a.published_at ?? ''))
     if (options.category) rows = rows.filter((p) => p.category === options.category)

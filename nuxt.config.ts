@@ -1,5 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-// 对齐 shopify-vesper/web 的结构，但后端用 Strapi（本地导出 JSON）+ Supabase（遗留回退）。
+// 对齐 shopify-vesper/web 的结构，后端用 Supabase 内容表（构建期导出为 content/*.json）。
 
 import { readFileSync } from 'node:fs'
 
@@ -64,17 +64,13 @@ export default defineNuxtConfig({
   runtimeConfig: {
     // 服务端 only（不会进客户端 bundle）
     supabaseUrl: '',
-    // Strapi CMS server-only read token (NUXT_STRAPI_TOKEN)
-    strapiToken: '',
-    // Strapi -> GitHub Actions content-sync relay (server-only).
-    strapiWebhookSecret: '',
-    githubContentSyncToken: '',
-    // 新式 secret key（sb_secret_...），对应 NUXT_SUPABASE_SECRET_KEY
     supabaseSecretKey: '',
     // 兼容：部分部署用 service_role JWT 作为 secret（NUXT_SUPABASE_SERVICE_ROLE_KEY）
     supabaseServiceKey: '',
     // legacy service_role key（2027 年初退役），仅作兼容回退
     supabaseServiceRoleKey: '',
+    // GitHub Actions 内容同步 relay（server-only，工作流触发部署用）
+    githubContentSyncToken: '',
     // DirectMail（阿里云）
     directmailAccessKeyId: '',
     directmailAccessKeySecret: '',
@@ -91,16 +87,10 @@ export default defineNuxtConfig({
     inquiryReplyUrl: '',
     // 百炼（AI 起草回复）
     dashscopeApiKey: '',
-    // Snapshot-only mode: skip Strapi entirely and serve web_snapshot.
-    // Set NUXT_STRAPI_DISABLED=true on the Cloudflare deployment, where the CMS
-    // host is not reachable and every read must come from the snapshot.
-    strapiDisabled: false,
 
     public: {
       // 客户端可见
       siteUrl: 'https://www.droneworld.tech',
-      // Strapi CMS origin (public; media + BFF target). NUXT_PUBLIC_STRAPI_URL.
-      strapiUrl: 'http://localhost:1337',
       // Google Search Console ownership (empty omits the meta tag).
       googleSiteVerification: '',
       // publishable key 本来就是公开值（会进浏览器 bundle），默认值避免漏配导致客户端无数据
@@ -271,7 +261,7 @@ export default defineNuxtConfig({
   // 动态 prerender：在 build:before hook 里 push 动态路由到 nitro.options.prerender.routes
   hooks: {
     'nitro:build:before'(nitro) {
-      // Slugs come from the exported Strapi snapshots (content/*.json), not Supabase.
+      // Slugs come from the exported content JSON snapshots (content/*.json).
       // The CMS is queried by the export step; the build itself consumes only this snapshot.
       // Run `npm run content:export` first (or `npm run content:sync`).
       const readSlugs = (file: string): string[] => {

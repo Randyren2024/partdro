@@ -91,7 +91,7 @@ function applyNamespaceOverrides(lang: string, ns: string, overrideTree: any) {
     videoOverridesByLang[lang] = { ...(videoOverridesByLang[lang] || {}), ...videos }
   }
   // 布局语言无关：任一 lang 带有非空 __layout 都覆盖当前 ns 的布局。
-  // 空数组是合法值（空白页），但 Strapi 里"未排版"的翻译行也会导出成 []，
+  // 空数组是合法值（空白页），但内容库"未排版"的翻译行也会导出成 []，
   // 若直接采用会让该语言渲染空白；这里跳过空数组，交给 en 行兜底。
   if (layout && layout.length > 0) {
     layoutByNs[ns] = layout
@@ -103,7 +103,7 @@ function loadAndMerge(lang: string) {
   imgOverridesByLang[lang] = {}
   videoOverridesByLang[lang] = {}
 
-  // 同步读本地 JSON（Strapi 导出），无需请求
+  // 同步读本地 JSON（Supabase 导出），无需请求
   for (const ns of allNamespaces()) {
     const cacheKey = `${ns}::${lang}`
     let content = cache.get(cacheKey)
@@ -178,7 +178,7 @@ function ensureMediaFromEn(lang: string) {
 
 /**
  * Merge one namespace's landing override for a locale into i18n and media
- * overrides. Used by product pages that render Strapi `sections` directly:
+ * overrides. Used by product pages that render content `sections` directly:
  * they only need the namespace registered (for image/video overrides), not a
  * full landing reload.
  */

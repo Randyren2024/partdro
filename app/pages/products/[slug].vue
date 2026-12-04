@@ -11,10 +11,10 @@
     </button>
 
     <main id="top">
-      <ProductSections
-        v-if="useStrapiSections"
-        :product="productRow"
-      />
+    <ProductSections
+      v-if="useBlockSections"
+      :product="productRow"
+    />
       <template v-else v-for="item in legacyLayout" :key="item.id">
         <component
           :is="SECTION_COMPONENTS[item.id]"
@@ -88,10 +88,10 @@ const tt = (p: string) => t(`${ns.value}.${p}`)
 
 watch(ns, (v) => registerProductNamespace(v), { immediate: true })
 
-// Strapi-backed product content (products.json). Products that carry
-// `sections` render through ProductSections; the hand-authored namespaces
-// (d15r / c15 / c500 / sl80 / y160 / yp800) keep the section registry.
-// Everything else uses the Strapi renderer so a CMS product never renders blank.
+  // Product content from content/*.json. Products that carry
+  // sections render through ProductSections; the hand-authored namespaces
+  // (d15r / c15 / c500 / sl80 / y160 / yp800) keep the section registry.
+  // Everything else uses the block renderer so a content entry never renders blank.
 const LEGACY_NAMESPACES = new Set([
   'd15r',
   'c15',
@@ -105,11 +105,11 @@ const productBlocks = computed<any[]>(() => productRow.value?.sections ?? [])
 
 // Legacy hand-authored namespaces only carry English i18n copy (d15r is the
 // exception — it is fully translated). For every other locale, prefer the
-// Strapi sections (which fall back to the English row) so a translated page is
+  // content sections (which fall back to the English row) so a translated page is
 // never blank and never prints raw i18n keys.
 const LEGACY_ALL_LOCALES = new Set(['d15r'])
 const legacyLayout = computed(() => getSectionLayout(ns.value))
-const useStrapiSections = computed(() => {
+const useBlockSections = computed(() => {
   if (productBlocks.value.length === 0) return false
   if (!LEGACY_NAMESPACES.has(ns.value)) return true
   if (locale.value === 'en') return false
@@ -256,13 +256,13 @@ watch([ns, locale, () => t(`${ns.value}.hero.title1`), () => t(`${ns.value}.hero
   const titleKey = `${ns.value}.hero.title1`
   const title1 = t(titleKey)
   const row = productRow.value
-  const strapiTitle1 = row?.tagline || row?.subtitle || ''
-  if (title1 === titleKey && !strapiTitle1) return
+  const cmsTitle1 = row?.tagline || row?.subtitle || ''
+  if (title1 === titleKey && !cmsTitle1) return
   const name = productLabel.value
   const lead = t(`${ns.value}.hero.lead`)
   const leadText = lead === `${ns.value}.hero.lead` ? (row?.subtitle || '') : lead
   // 标题/描述走搜索意图映射（英语手写商业关键词；其他语言沿用本地化文案并规范化）
-  const seo = productSeo(ns.value, locale.value, `${name} - ${title1 === titleKey ? strapiTitle1 : title1}`, `${name} - ${leadText}`)
+  const seo = productSeo(ns.value, locale.value, `${name} - ${title1 === titleKey ? cmsTitle1 : title1}`, `${name} - ${leadText}`)
   const trimmed = seo.description
   // The CMS `seo.metaTitle` / `productSeo()` may already carry a `| Partdro`
   // brand suffix. Strip it so `titleTemplate` in nuxt.config.ts adds the brand

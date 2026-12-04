@@ -1,8 +1,8 @@
 /**
- * Build-time landing page content: local JSON exported from Strapi.
+ * Build-time landing page content: local JSON snapshots exported from Supabase
+ * content tables.
  *
- * Replaces the old `landing_content` Supabase reads. `content/landing-pages.json`
- * is produced by `scripts/export-strapi-content.mjs`; each row is one document
+ * `content/landing-pages.json` is produced by `scripts/export-supabase-content.mjs`; each row is one document
  * per locale with typed `sections` plus `layoutOrder`.
  *
  * The legacy storefront expects a per-namespace override tree:
@@ -29,7 +29,7 @@ const IMAGES_KEY = '__images'
 const VIDEOS_KEY = '__videos'
 const LAYOUT_KEY = '__layout'
 
-/** Legacy block id -> Strapi component (the 10 landing blocks). */
+/** Legacy block id -> content block (the 10 landing blocks). */
 const BLOCK_TO_ID: Record<string, string> = {
   'landing.hero': 'hero',
   'landing.strip': 'strip',
@@ -55,7 +55,7 @@ function cardGridId(block: Block, fallbackIndex: number): string {
   return CARD_GRID_IDS[fallbackIndex] ?? `cardgrid${fallbackIndex}`
 }
 
-/** Convert one Strapi block into the legacy `{ id: {...fields} }` shape. */
+/** Convert one content block into the legacy `{ id: {...fields} }` shape. */
 function blockToEntry(block: Block, cardGridSeen: { n: number }): { id: string; value: any } | null {
   const type = block.__component
   if (type === 'landing.video') {
