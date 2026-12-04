@@ -17,6 +17,14 @@ on:
       - '.github/workflows/strapi-content-sync.yml'
   workflow_dispatch:
     inputs:
+      source:
+        description: Which Strapi CMS to export content from
+        required: false
+        default: production
+        type: choice
+        options:
+          - production
+          - local
       source_event:
         description: Trigger source (webhook or manual)
         required: false
@@ -39,7 +47,7 @@ permissions:
 # Bulk delete/publish actions can send many Strapi webhooks. Keep the newest
 # requested state and cancel an older build instead of deploying stale snapshots.
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && format('strapi-content-sync-pr-{0}', github.event.pull_request.number) || 'strapi-content-sync-production' }}
+  group: ${{ github.event_name == 'pull_request' && format('strapi-content-sync-pr-{0}', github.event.pull_request.number) || format('strapi-content-sync-{0}', inputs.source || 'production') }}
   cancel-in-progress: true
 
 jobs:
@@ -81,6 +89,13 @@ jobs:
     name: Export, verify, build and deploy
     runs-on: ubuntu-latest
     timeout-minutes: 35
+    env:
+      # Content source: "production" reads the cloud CMS, "local" reads the CMS
+      # exposed by the developer's Cloudflare Tunnel. Push events have no inputs,
+      # so they always resolve to production.
+      CONTENT_SOURCE: ${{ inputs.source || 'production' }}
+      STRAPI_URL: ${{ inputs.source == 'local' && secrets.LOCAL_STRAPI_URL || 'https://cms.droneworld.tech' }}
+      STRAPI_TOKEN: ${{ inputs.source == 'local' && secrets.STRAPI_LOCAL_CONTENT_API_TOKEN || secrets.STRAPI_CONTENT_API_TOKEN }}
     steps:
       - name: Check out production source
         uses: actions/checkout@v4
@@ -93,30 +108,33 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Validate required secrets
+      - name: Validate content source configuration
         shell: bash
         env:
-          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           set -euo pipefail
-          test -n "$STRAPI_TOKEN" || { echo "::error::Missing STRAPI_CONTENT_API_TOKEN repository secret"; exit 1; }
+          echo "Content source: $CONTENT_SOURCE"
+          echo "Strapi URL:     $STRAPI_URL"
+          test -n "$STRAPI_URL" || { echo "::error::No Strapi URL resolved for source '$CONTENT_SOURCE'"; exit 1; }
+          test -n "$STRAPI_TOKEN" || { echo "::error::Missing Strapi API token for source '$CONTENT_SOURCE'"; exit 1; }
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::Missing CLOUDFLARE_API_TOKEN repository secret"; exit 1; }
+          if [ "$CONTENT_SOURCE" = "local" ]; then
+            case "$STRAPI_URL" in
+              https://*) ;;
+              *) echo "::error::Local CMS URL must be HTTPS (Cloudflare Tunnel) so the runner can reach it"; exit 1 ;;
+            esac
+          fi
 
       - name: Install dependencies
         # Repository guidance: npm ci fails while package-lock.json is out of sync.
         run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
 
       - name: Export the currently published Strapi content
-        env:
-          STRAPI_URL: https://cms.droneworld.tech
-          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
         run: npm run content:export
 
       - name: Verify exported snapshots against Strapi
         env:
-          STRAPI_URL: https://cms.droneworld.tech
-          STRAPI_TOKEN: ${{ secrets.STRAPI_CONTENT_API_TOKEN }}
           ALLOW_EMPTY_NEWS: ${{ inputs.allow_empty_news }}
         run: npm run content:verify
 
