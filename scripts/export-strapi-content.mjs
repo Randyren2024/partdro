@@ -29,6 +29,13 @@ if (process.env.CI && !process.env.STRAPI_URL) {
 const TOKEN = process.argv[3] || process.env.STRAPI_TOKEN || envFile('NUXT_STRAPI_TOKEN')
 if (!TOKEN) { console.error('No API token: pass argv[3], set STRAPI_TOKEN, or add NUXT_STRAPI_TOKEN to .env'); process.exit(1) }
 
+const PRODUCT_EXCLUSION_CONFIG = JSON.parse(
+  fs.readFileSync(path.join(root, 'config/storefront-product-exclusions.json'), 'utf8'),
+)
+const EXCLUDED_PRODUCT_DOCUMENT_IDS = new Set(
+  (PRODUCT_EXCLUSION_CONFIG.products ?? []).map((product) => String(product.documentId)),
+)
+
 const LOCALES = ['en', 'de', 'es', 'fr']
 const MEDIA = ['url', 'alternativeText', 'width', 'height', 'mime', 'name']
 
@@ -144,8 +151,17 @@ async function main() {
     })
     products.push(...rows.map((p) => ({ ...p, __locale: locale })))
   }
-  write('products.json', products)
-  console.log(`    ${products.length} rows (${LOCALES.length} locales)`)
+  const storefrontProducts = products.filter(
+    (product) => !EXCLUDED_PRODUCT_DOCUMENT_IDS.has(String(product.documentId)),
+  )
+  const excludedRows = products.length - storefrontProducts.length
+  const matchedExclusions = new Set(
+    products
+      .filter((product) => EXCLUDED_PRODUCT_DOCUMENT_IDS.has(String(product.documentId)))
+      .map((product) => String(product.documentId)),
+  )
+  write('products.json', storefrontProducts)
+  console.log(`    ${storefrontProducts.length} rows (${LOCALES.length} locales; ${excludedRows} rows excluded for storefront; ${matchedExclusions.size}/${EXCLUDED_PRODUCT_DOCUMENT_IDS.size} configured products matched)`)
 
   // ---- News ----
   const news = []

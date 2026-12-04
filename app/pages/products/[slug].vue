@@ -55,8 +55,16 @@ import { SECTION_COMPONENTS } from '~/components/product/sectionRegistry'
 import ProductSections from '~/components/product/ProductSections.vue'
 import '~/components/product/landing.css'
 
+import storefrontProductExclusions from '../../../config/storefront-product-exclusions.json'
+
 const route = useRoute()
 const { t, locale } = useI18n()
+const excludedProductSlugs = new Set(
+  (storefrontProductExclusions.products ?? []).map((product) => product.slug),
+)
+if (excludedProductSlugs.has(String(route.params.slug ?? ''))) {
+  throw createError({ statusCode: 404, statusMessage: 'Product not found' })
+}
 // Initialize the module-level i18n bridge before registering dynamic product namespaces.
 useLandingContent()
 const { fetchProductRow } = useContentJson()

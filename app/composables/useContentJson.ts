@@ -11,6 +11,7 @@ import type { Lang, Post, Product, ProductCategory } from '~/types'
 import productRows from '../../content/products.json'
 import newsRows from '../../content/news.json'
 import landingRows from '../../content/landing-pages.json'
+import storefrontProductExclusions from '../../config/storefront-product-exclusions.json'
 
 type Media = { url: string; alternativeText?: string | null; width?: number; height?: number }
 
@@ -53,6 +54,9 @@ type StrapiLanding = {
 }
 
 const FALLBACK_LOCALE: Lang = 'en'
+const EXCLUDED_PRODUCT_SLUGS = new Set(
+  (storefrontProductExclusions.products ?? []).map((product) => product.slug),
+)
 
 /** Media in the export can be a populated object or a bare documentId. */
 type MediaLike = Media | string | null | undefined
@@ -169,17 +173,19 @@ export function useContentJson() {
   function fetchProducts(locale: Lang): Product[] {
     return [...productsBySlug.values()]
       .map((rows) => pick(rows, locale))
-      .filter((r): r is StrapiProduct => Boolean(r))
+      .filter((r): r is StrapiProduct => Boolean(r) && !EXCLUDED_PRODUCT_SLUGS.has(String(r?.slug ?? '')))
       .map(toProduct)
   }
 
   function fetchProduct(slug: string, locale: Lang): Product | null {
+    if (EXCLUDED_PRODUCT_SLUGS.has(slug)) return null
     const row = pickProductRow(productsBySlug.get(slug) ?? [], locale)
     return row ? toProduct(row) : null
   }
 
   /** Raw Strapi row (keeps `sections`, `heroImage`, `quoteCta`). */
   function fetchProductRow(slug: string, locale: Lang): StrapiProduct | null {
+    if (EXCLUDED_PRODUCT_SLUGS.has(slug)) return null
     return pickProductRow(productsBySlug.get(slug) ?? [], locale) ?? null
   }
 
