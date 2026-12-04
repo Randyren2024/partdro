@@ -37,8 +37,15 @@ export default defineEventHandler(async (event) => {
   const config = useRuntimeConfig(event)
   const expectedSecret = String(config.strapiWebhookSecret || '')
   const suppliedSecret = getHeader(event, 'x-partdro-webhook-secret') || ''
+  const secretsMatch = constantTimeEqual(suppliedSecret, expectedSecret)
 
-  if (!constantTimeEqual(suppliedSecret, expectedSecret)) {
+  if (!secretsMatch) {
+    // Deliberately log only booleans. Never log either secret or its length.
+    console.warn('[strapi-content-webhook] Authentication rejected', {
+      expectedSecretConfigured: Boolean(expectedSecret),
+      suppliedHeaderPresent: Boolean(suppliedSecret),
+      secretsMatch,
+    })
     throw createError({ statusCode: 401, statusMessage: 'Unauthorized webhook' })
   }
 
