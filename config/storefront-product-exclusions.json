@@ -1,0 +1,130 @@
+{
+  "description": "Products intentionally excluded from the public storefront. Their source records remain in Strapi and can be restored by removing entries from this list.",
+  "products": [
+    {
+      "documentId": "iedyv7u3quhsupyyr2s1kpnq",
+      "name": "AQ600 Multispectral Camera",
+      "slug": "aq600-multispectral-camera"
+    },
+    {
+      "documentId": "o7b3bmkoe3ogl5wwp4cnpe5c",
+      "name": "CHCNAV AlphaAir 10",
+      "slug": "chcnav-alphaair-10-lightweight-uav-lidar-rgb-system"
+    },
+    {
+      "documentId": "azpr4tqjc9tabj6xvhlw7frn",
+      "name": "ZY-E4 Tethered Drone Lighting System",
+      "slug": "zy-e4-tethered-drone-lighting-system"
+    },
+    {
+      "documentId": "x8ki3tp7gpix3zu3a6kwzswt",
+      "name": "P39 Drone Ground Station",
+      "slug": "p39-drone-ground-station"
+    },
+    {
+      "documentId": "s7gv8odrd18vl7tor6y4qwr1",
+      "name": "ZY-GZ140 Coaxial Dual Rotor Drone System",
+      "slug": "zy-gz140-coaxial-dual-rotor-drone-system"
+    },
+    {
+      "documentId": "v8aejgj4zu3k6was84nnb6hv",
+      "name": "ZTX260 Tethered Drone System",
+      "slug": "ztx260-tethered-drone-system"
+    },
+    {
+      "documentId": "h3nuq06sq7ejh11iy14t5g76",
+      "name": "ZMD200 Heavy Lift Drone",
+      "slug": "zmd200-heavy-lift-drone"
+    },
+    {
+      "documentId": "e7h88qx1j0uhpbu6weyjinyv",
+      "name": "ZTX65 Tethered Drone System",
+      "slug": "ztx65-tethered-drone-system"
+    },
+    {
+      "documentId": "ou7642f6m8eb3a8ojqi1aqju",
+      "name": "TS-X12 Tethered Drone System",
+      "slug": "ts-x12-tethered-drone-system"
+    },
+    {
+      "documentId": "i10g84bwnmmx1gf7pytw6tv8",
+      "name": "ZV150P Hybrid Composite Wing UAV System",
+      "slug": "zv150p-hybrid-composite-wing-uav-system"
+    },
+    {
+      "documentId": "iiw4dx8pl2xa0wwwbcxqyvca",
+      "name": "AirLink P39 Drone Ground Station",
+      "slug": "airlink-p39-drone-ground-station"
+    },
+    {
+      "documentId": "exafz4qhzqdcijfrj67o3b8o",
+      "name": "TXC-3K Multispectral Target Recognition and Tracking System",
+      "slug": "txc-3k-multispectral-target-recognition-tracking-system"
+    },
+    {
+      "documentId": "ccz4xecvfb3i6hj1wq7s8bi8",
+      "name": "LY-150Pro/150Max Heavy-Lift Multifunctional Drone",
+      "slug": "ly-150pro-150max-heavy-lift-multifunctional-drone"
+    },
+    {
+      "documentId": "ysudj37hydsqgbibpkn0uo9t",
+      "name": "D1200 Integrated Reconnaissance and Strike Drone",
+      "slug": "d1200-integrated-reconnaissance-and-strike-drone"
+    },
+    {
+      "documentId": "qha1ur5qjwm63gib5woduou1",
+      "name": "F2000 Hexacopter Drone",
+      "slug": "hexacopter-f2000"
+    },
+    {
+      "documentId": "kbvg7z9h8tkoemfgj6ogk5gx",
+      "name": "Hexacopter F1800 Pro",
+      "slug": "hexacopter-f1800pro"
+    },
+    {
+      "documentId": "l6ak7wtrnh2hr2wvq7na5ipe",
+      "name": "D900 Integrated Reconnaissance and Strike Drone",
+      "slug": "d900-integrated-reconnaissance-and-strike-drone"
+    },
+    {
+      "documentId": "m0pa70craretch4qq9tstok5",
+      "name": "T900-MINI-T05 Dual Serial Data Radio",
+      "slug": "t900-mini-t05-dual-serial-data-radio"
+    },
+    {
+      "documentId": "o0u7bpt3gs5as4qmayjrvxnw",
+      "name": "Hexacopter F1800",
+      "slug": "hexacopter-f1800"
+    },
+    {
+      "documentId": "ci9d0iwohi1bf5aipfh77gi8",
+      "name": "Quadcopter Drone D1800",
+      "slug": "quadcopter-drone-d1800"
+    },
+    {
+      "documentId": "h9o3elzh0vy18aj8mfuddqgx",
+      "name": "F1200 Hexacopter Drone",
+      "slug": "hexacopter-f1200"
+    },
+    {
+      "documentId": "d6ew3jh0bmte4dy0hnnmhppl",
+      "name": "D2000 Transport Drone",
+      "slug": "d2000-transport-drone"
+    },
+    {
+      "documentId": "v7h8o32bxye3eql9013jd303",
+      "name": "SLAM100 Handheld LiDAR Scanner",
+      "slug": "slam100-handheld-lidar-scanner"
+    },
+    {
+      "documentId": "ertthynty2cxs64p01ho53wn",
+      "name": "Feima V10 Multi-Mission UAV System",
+      "slug": "feima-v10-multi-mission-uav"
+    },
+    {
+      "documentId": "grrcq9jen6hlxmfxlame1b6h",
+      "name": "JoLiDAR-120 UAV LiDAR System",
+      "slug": "jolidar-120-ultimate-uav-lidar-system"
+    }
+  ]
+}
