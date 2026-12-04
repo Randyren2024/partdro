@@ -53,6 +53,8 @@ Set both as secret values, not plaintext variables. A new deployment is required
 
 The route `server/api/strapi-content-webhook.post.ts` is part of the Nuxt Pages Worker. After merging this change and configuring the two Cloudflare production secrets, manually run **GitHub Actions → Sync Strapi content to production → Run workflow** once. This first run exports the current CMS state and deploys the webhook route to `partdro-nuxt`. The route is under `/api/*`, which is included in the Pages Worker routes.
 
+**Production deployment must use the GitHub Actions workflow and Wrangler Direct Upload.** The Cloudflare Pages Git integration is intentionally configured with production deployments disabled. Do not use the Cloudflare Dashboard's Retry deployment for production releases: that path invokes Cloudflare's own build pipeline (`npm clean-install`) and may fail on the repository's existing peer-dependency constraints. For recovery, trigger **Sync Strapi content to production** in GitHub Actions; it runs the repository's verified export, validation, build and direct-upload commands.
+
 ### 4. Configure a Strapi webhook
 
 Only after the first deployment has completed, open Strapi Admin → Settings → Webhooks → Create new webhook:
