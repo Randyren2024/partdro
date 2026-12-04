@@ -30,6 +30,12 @@ const STRAPI = (
 const TOKEN = process.argv[3] || process.env.STRAPI_TOKEN || envFile('NUXT_STRAPI_TOKEN')
 const ALLOW_EMPTY_NEWS = process.env.ALLOW_EMPTY_NEWS === 'true'
 const LOCALES = ['en', 'de', 'es', 'fr']
+const PRODUCT_EXCLUSION_CONFIG = JSON.parse(
+  fs.readFileSync(path.join(root, 'config/storefront-product-exclusions.json'), 'utf8'),
+)
+const EXCLUDED_PRODUCT_DOCUMENT_IDS = new Set(
+  (PRODUCT_EXCLUSION_CONFIG.products ?? []).map((product) => String(product.documentId)),
+)
 
 if (!TOKEN) {
   console.error('No Strapi API token. Set STRAPI_TOKEN or NUXT_STRAPI_TOKEN.')
@@ -146,7 +152,10 @@ async function main() {
 
     for (const locale of LOCALES) {
       const local = localRows.filter((row) => row.__locale === locale)
-      const remote = await publishedRows(spec.collection, locale)
+      const cmsRows = await publishedRows(spec.collection, locale)
+      const remote = spec.collection === 'products'
+        ? cmsRows.filter((row) => !EXCLUDED_PRODUCT_DOCUMENT_IDS.has(String(row.documentId)))
+        : cmsRows
       const localKeys = local.map(identity).filter(Boolean).map((id) => `${locale}:${id}`)
       const remoteKeys = remote.map(identity).filter(Boolean).map((id) => `${locale}:${id}`)
       const localSet = new Set(localKeys)
