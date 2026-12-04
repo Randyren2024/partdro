@@ -62,44 +62,96 @@ export default defineEventHandler(async (event) => {
   const isContentEvent = ENTRY_EVENTS.has(eventName) && CONTENT_TYPES.has(uid)
   const isMediaEvent = MEDIA_EVENTS.has(eventName)
 
+  console.info('[strapi-content-webhook] Event received', {
+    event: eventName || 'unknown',
+    uid: uid || 'unknown',
+    source,
+    authenticated: true,
+    contentEventMatched: isContentEvent,
+    mediaEventMatched: isMediaEvent,
+  })
+
   if (!isContentEvent && !isMediaEvent) {
+    console.info('[strapi-content-webhook] Event ignored', {
+      event: eventName || 'unknown',
+      uid: uid || 'unknown',
+      reason: 'outside_sync_scope',
+    })
     return { accepted: true, ignored: true, reason: 'Event is outside the published-content sync scope' }
   }
 
   const githubToken = String(config.githubContentSyncToken || '')
   if (!githubToken) {
+    console.error('[strapi-content-webhook] GitHub dispatch not configured', {
+      event: eventName,
+      uid: uid || 'media',
+      githubTokenConfigured: false,
+    })
     throw createError({ statusCode: 503, statusMessage: 'Content sync dispatch is not configured' })
   }
 
-  const response = await fetch(
-    'https://api.github.com/repos/Randyren2024/partdro/actions/workflows/strapi-content-sync.yml/dispatches',
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${githubToken}`,
-        Accept: 'application/vnd.github+json',
-        'Content-Type': 'application/json',
-        'X-GitHub-Api-Version': '2022-11-28',
-      },
-      body: JSON.stringify({
-        ref: 'main',
-        inputs: {
-          source,
-          source_event: eventName,
-          source_uid: uid || 'media',
+  console.info('[strapi-content-webhook] GitHub dispatch started', {
+    event: eventName,
+    uid: uid || 'media',
+    source,
+    githubTokenConfigured: true,
+  })
+
+  let response: Response
+  try {
+    response = await fetch(
+      'https://api.github.com/repos/Randyren2024/partdro/actions/workflows/strapi-content-sync.yml/dispatches',
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${githubToken}`,
+          Accept: 'application/vnd.github+json',
+          'Content-Type': 'application/json',
+          'X-GitHub-Api-Version': '2022-11-28',
         },
-      }),
-    },
-  )
+        body: JSON.stringify({
+          ref: 'main',
+          inputs: {
+            source,
+            source_event: eventName,
+            source_uid: uid || 'media',
+          },
+        }),
+      },
+    )
+  } catch (error) {
+    console.error('[strapi-content-webhook] GitHub dispatch request errored', {
+      event: eventName,
+      uid: uid || 'media',
+      source,
+      errorName: error instanceof Error ? error.name : 'UnknownError',
+    })
+    throw createError({
+      statusCode: 502,
+      statusMessage: 'GitHub dispatch request failed',
+    })
+  }
 
   if (!response.ok) {
-    const detail = (await response.text()).slice(0, 400)
-    console.error('[strapi-content-webhook] GitHub dispatch failed', response.status, detail)
+    // Do not log response bodies: upstream error details are not needed here.
+    console.error('[strapi-content-webhook] GitHub dispatch rejected', {
+      event: eventName,
+      uid: uid || 'media',
+      source,
+      githubStatus: response.status,
+    })
     throw createError({
       statusCode: 502,
       statusMessage: 'GitHub did not accept the content-sync dispatch',
     })
   }
+
+  console.info('[strapi-content-webhook] GitHub dispatch accepted', {
+    event: eventName,
+    uid: uid || 'media',
+    source,
+    githubStatus: response.status,
+  })
 
   setResponseStatus(event, 202)
   return {
