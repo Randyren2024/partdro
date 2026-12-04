@@ -20,6 +20,10 @@ const MEDIA_EVENTS = new Set([
   'media.delete',
 ])
 
+/** Content source the dispatch should export from. */
+const CONTENT_SOURCES = new Set(['production', 'local'])
+const DEFAULT_CONTENT_SOURCE = 'production'
+
 function constantTimeEqual(left: string, right: string): boolean {
   if (!left || !right || left.length !== right.length) return false
   let mismatch = 0
@@ -41,6 +45,12 @@ export default defineEventHandler(async (event) => {
   const body = await readBody<Record<string, unknown>>(event)
   const eventName = getHeader(event, 'x-strapi-event') || String(body?.event || '')
   const uid = typeof body?.uid === 'string' ? body.uid : ''
+
+  // The CMS that sent the webhook selects which Strapi the workflow exports
+  // from. The local CMS sets `x-partdro-source: local`; anything else (including
+  // the cloud CMS, which omits the header) falls back to production.
+  const requestedSource = (getHeader(event, 'x-partdro-source') || '').toLowerCase()
+  const source = CONTENT_SOURCES.has(requestedSource) ? requestedSource : DEFAULT_CONTENT_SOURCE
 
   const isContentEvent = ENTRY_EVENTS.has(eventName) && CONTENT_TYPES.has(uid)
   const isMediaEvent = MEDIA_EVENTS.has(eventName)
@@ -67,6 +77,7 @@ export default defineEventHandler(async (event) => {
       body: JSON.stringify({
         ref: 'main',
         inputs: {
+          source,
           source_event: eventName,
           source_uid: uid || 'media',
         },
@@ -87,6 +98,7 @@ export default defineEventHandler(async (event) => {
   return {
     accepted: true,
     workflow: 'strapi-content-sync',
+    source,
     event: eventName,
     contentType: uid || 'media',
   }
