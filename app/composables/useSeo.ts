@@ -1,15 +1,14 @@
 import { useLocaleHead } from '#i18n'
 
 /**
- * Unified SEO head builder (mirrors the partdro reference).
+ * Combined SEO head builder.
  *
  * Combines three sources so every page gets consistent, locale-aware metadata:
  *   1. @nuxtjs/i18n `useLocaleHead()` — emits <html lang>, canonical and
  *      hreflang alternates (en/de/es/fr + x-default) for the current route.
  *   2. Per-page inputs (title / description / image / robots / JSON-LD).
- *   3. The Strapi `shared.seo` component values, when a page passes `seo`.
+ *   3. Page `seo` meta values from content, when a page passes `seo`.
  */
-
 type SeoInput = {
   title?: string | (() => string | undefined | null)
   description?: string | (() => string | undefined | null)
@@ -33,8 +32,6 @@ export function useSeo(input: SeoInput = {}) {
   const localeHead = useLocaleHead()
   const config = useRuntimeConfig()
   const SITE_URL = (config.public.siteUrl || 'https://www.droneworld.tech').replace(/\/$/, '')
-  const asset = useStrapiAsset()
-
   const siteName = 'Partdro'
   // Page titles are expected to be complete; detail pages append their own suffix.
   const titleSuffix = '%s'
@@ -69,7 +66,7 @@ export function useSeo(input: SeoInput = {}) {
     const title = resolve(input.title) || (fallbackTitle && !fallbackTitle.startsWith('meta.') ? fallbackTitle : 'Partdro')
     const description = resolve(input.description) || ''
     const rawImage = resolve(input.image)
-    const image = rawImage ? absUrl(asset(rawImage)) : undefined
+    const image = rawImage ? absUrl(rawImage) : undefined
     const robots = resolve(input.robots) || 'index, follow, max-image-preview:large'
     const type = resolve(input.type) || 'website'
     const jsonLd = resolve(input.jsonLd as any)

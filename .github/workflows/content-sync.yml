@@ -1,0 +1,140 @@
+name: Sync Supabase content to production
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'server/**'
+      - 'scripts/**'
+      - 'content/**'
+      - 'nuxt.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'wrangler.toml'
+      - '.github/workflows/content-sync.yml'
+  workflow_dispatch:
+    inputs:
+      source_event:
+        description: Trigger source (webhook or manual)
+        required: false
+        default: manual
+        type: string
+      source_uid:
+        description: Source table/row identifier
+        required: false
+        default: manual
+        type: string
+      allow_empty_news:
+        description: Allow deployment when the English News table is empty
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+# Bulk publish actions can send many Supabase webhooks. Keep the newest
+# requested state and cancel an older build instead of deploying stale snapshots.
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('content-sync-pr-{0}', github.event.pull_request.number) || format('content-sync-{0}', inputs.source_event || 'production') }}
+  cancel-in-progress: true
+
+jobs:
+  # Cloudflare-specific build validation for pull requests. It uses the checked-in
+  # content snapshots and does not need CMS/Cloudflare secrets or deploy anything.
+  validate-cloudflare-build:
+    if: github.event_name == 'pull_request'
+    name: Validate Cloudflare Pages build
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
+
+      - name: Build with the production Cloudflare Pages preset
+        run: node scripts/build-prod.mjs
+
+      - name: Verify build output
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/index.html
+          test -s dist/news.html
+          test -d dist/_nuxt
+          echo "Cloudflare Pages build output verified."
+
+  export-build-deploy:
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    name: Export, verify, build and deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      # Content source: Supabase project partdro (npxpxlosubxgkgsbyfnv).
+      SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://npxpxlosubxgkgsbyfnv.supabase.co' }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || '' }}
+    steps:
+      - name: Check out production source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
+
+      - name: Validate Supabase content configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "Content source: $SUPABASE_URL"
+          test -n "$SUPABASE_URL" || { echo "::error::No Supabase URL configured"; exit 1; }
+
+      - name: Install dependencies
+        name: Install Node dependencies
+        run: npm install --no-package-lock --legacy-peer-deps --include=optional --no-audit --no-fund
+
+      - name: Export published content from Supabase
+        run: npm run content:export
+
+      - name: Verify exported snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s content/products.json
+          test -s content/news.json
+          test -s content/landing-pages.json
+          node -e "
+            const p = require('./content/products.json');
+            const n = require('./content/news.json');
+            const l = require('./content/landing-pages.json');
+            if (!Array.isArray(p) || p.length === 0) throw new Error('products.json empty');
+            if (!Array.isArray(n) || n.length === 0 && process.env.ALLOW_EMPTY_NEWS !== 'true') throw new Error('news.json empty');
+            if (!Array.isArray(l) || l.length === 0) throw new Error('landing-pages.json empty');
+            console.log('content snapshots OK: products=' + p.length + ' news=' + n.length + ' landing=' + l.length);
+          "
+
+      - name: Build the Cloudflare Pages production artifact
+        run: node scripts/build-prod.mjs
+
+      - name: Deploy the new production site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: f7baff0f09564f34ec470d7f7d0ce474
+        run: npx wrangler pages deploy dist --project-name partdro-nuxt --branch main --commit-dirty=true

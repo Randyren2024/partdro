@@ -1,8 +1,6 @@
 // GET /api/sitemap/urls — dynamic URLs for @nuxtjs/sitemap.
-// The module expands each entry across i18n locales with hreflang alternates.
-//
-// Slugs come from the local Strapi export (content/*.json) so the sitemap works
-// on the deployed static site with no runtime data source.
+// Slugs come from the exported content JSON snapshots (content/*.json), so the
+// sitemap works on the deployed static site with no runtime data source.
 
 import { readFileSync } from 'node:fs'
 
