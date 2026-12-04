@@ -3,7 +3,7 @@
  * Supabase is now the content source of truth; the deployed storefront reads
  * these files only, same as before (previously they came from Strapi).
  *
- * Env: SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (service role, server-side only).
+ * Env: NUXT_SUPABASE_URL + NUXT_SUPABASE_SERVICE_ROLE_KEY (service role, server-side only).
  *
  * Usage: node scripts/export-supabase-content.mjs
  */
@@ -11,10 +11,10 @@ import { createClient } from '@supabase/supabase-js'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const url = process.env.SUPABASE_URL
-const key = process.env.SUPABASE_SERVICE_ROLE_KEY
+const url = process.env.NUXT_SUPABASE_URL
+const key = process.env.NUXT_SUPABASE_SERVICE_ROLE_KEY
 if (!url || !key) {
-  throw new Error('Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY')
+  throw new Error('Set NUXT_SUPABASE_URL and NUXT_SUPABASE_SERVICE_ROLE_KEY')
 }
 
 const sb = createClient(url, key)
