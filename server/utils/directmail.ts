@@ -1,6 +1,5 @@
 /**
  * 阿里云 DirectMail 发信（RPC 风格 API，HMAC-SHA1 签名）。
- * 迁移自 partdro/netlify/functions/inquiry-webhook.ts。
  */
 import { createHmac, randomUUID } from 'node:crypto'
 

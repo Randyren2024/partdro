@@ -11,7 +11,7 @@
         <a-row :gutter="[32, 32]" align="top">
           <a-col :xs="24" :lg="14">
             <div class="contact-form-panel">
-              <InquiryForm />
+              <QuoteForm />
             </div>
           </a-col>
           <a-col :xs="24" :lg="10">
@@ -56,7 +56,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { PhoneOutlined, MailOutlined, EnvironmentOutlined, ClockCircleOutlined } from '@ant-design/icons-vue'
-import InquiryForm from '~/components/common/InquiryForm.vue'
+import QuoteForm from '~/components/common/QuoteForm.vue'
 import { trackEvent } from '~/composables/useTracking'
 
 const { t } = useI18n({ useScope: 'global' })
@@ -79,12 +79,6 @@ useSeo({
   border-radius: var(--pd-radius-lg);
   background: var(--pd-surface);
   box-shadow: var(--pd-shadow-sm);
-}
-.contact-form-panel :deep(.inquiry-form__card) {
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
 }
 .contact-info {
   height: 100%;

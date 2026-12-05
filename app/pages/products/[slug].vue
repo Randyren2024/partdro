@@ -12,9 +12,10 @@
 
     <main id="top">
     <ProductSections
-      v-if="useBlockSections"
+      v-if="useBlockSections && !isC500"
       :product="productRow"
     />
+    <C500Sections v-if="useBlockSections && isC500" :product="productRow" />
       <template v-else v-for="item in legacyLayout" :key="item.id">
         <component
           :is="SECTION_COMPONENTS[item.id]"
@@ -53,6 +54,7 @@ import { parseVideoUrl } from '~/composables/useVideo'
 import { landingSectionKey } from '~/components/product/sectionContext'
 import { SECTION_COMPONENTS } from '~/components/product/sectionRegistry'
 import ProductSections from '~/components/product/ProductSections.vue'
+import C500Sections from '~/components/product/C500Sections.vue'
 import '~/components/product/landing.css'
 
 import storefrontProductExclusions from '../../../config/storefront-product-exclusions.json'
@@ -95,13 +97,15 @@ watch(ns, (v) => registerProductNamespace(v), { immediate: true })
 const LEGACY_NAMESPACES = new Set([
   'd15r',
   'c15',
-  'c500-delivery-drone',
   'sl80-delivery-drone',
   'y160-delivery-drone',
   'yp800-delivery-drone',
 ])
 const productRow = computed<any>(() => fetchProductRow(ns.value, locale.value as any))
 const productBlocks = computed<any[]>(() => productRow.value?.sections ?? [])
+// C500 uses the EAVision C-500 layout (full-bleed gallery sections) instead of the
+// generic block renderer.
+const isC500 = computed(() => ns.value === 'c500-delivery-drone')
 
 // Legacy hand-authored namespaces only carry English i18n copy (d15r is the
 // exception — it is fully translated). For every other locale, prefer the
@@ -276,6 +280,7 @@ watch([ns, locale, () => t(`${ns.value}.hero.title1`), () => t(`${ns.value}.hero
     ? (row.heroImage.url.startsWith('http') ? row.heroImage.url : SITE_URL + row.heroImage.url)
     : SITE_URL + imgEdit('page001_img001.png', `${ns.value}.hero.mainImg`)
   const url = `${SITE_URL}${route.path}`
+  const canonicalHref = url
 
   // useHead (not document.title) so the tags are baked into the prerendered HTML.
   const headDescription = row?.seo?.metaDescription || trimmed
@@ -291,6 +296,7 @@ watch([ns, locale, () => t(`${ns.value}.hero.title1`), () => t(`${ns.value}.hero
       { name: 'twitter:description', content: headDescription },
       { name: 'twitter:image', content: heroImg },
     ],
+    link: [{ rel: 'canonical', href: canonicalHref }],
   })
 
   // 结构化数据：Product + BreadcrumbList（内联 ld+json 会被预渲染固化进静态 HTML）

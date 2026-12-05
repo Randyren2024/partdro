@@ -1,9 +1,9 @@
 {
   "locale": "en",
   "meta": {
-    "title": "C500 Heavy-Lift Cargo Drone (EAVision) | Partdro",
-    "description": "The EAVision C500 heavy-lift cargo drone: 240 kg payload, 30 km 4G+ video transmission, end-to-end autonomous decisions and cluster lifting — supplied worldwide by Partdro.",
-    "keywords": "EAVision C500, heavy-lift cargo drone, 240 kg payload, autonomous cargo drone, cluster lifting, Partdro",
+    "title": "C500 Heavy-Lift Cargo Drone – 240 kg Payload | Partdro",
+    "description": "EAVision C500 heavy-lift cargo drone: 240 kg payload per aircraft, 720 kg cluster lifting, 35 km range and 30 km 4G+ video. Request a quote.",
+    "keywords": "heavy-lift cargo drone, 240 kg payload drone, heavy payload drone, drone package delivery, delivery drone price, EAVision C500, cluster lifting, Partdro",
     "ogLocale": "en_US",
     "productName": "EAVision C500 Heavy-Lift Flying Robot"
   },
@@ -515,5 +515,35 @@
     "breadcrumbHome": "Home",
     "breadcrumbProducts": "Products",
     "breadcrumbCurrent": "C500 EAVision"
+  },
+  "faq": {
+    "heading": "C500 heavy-lift cargo drone — frequently asked questions",
+    "items": [
+      {
+        "question": "How much payload can the C500 carry?",
+        "answer": "A single C500 carries up to 240 kg. Two-aircraft collaboration lifts up to 400 kg, and four-aircraft cluster lifting reaches 720 kg. Payload is measured at sea level and decreases with takeoff altitude."
+      },
+      {
+        "question": "How much does the C500 cost?",
+        "answer": "C500 pricing depends on the configuration (standard lifting or smart air-lift, charger or charging-station version), your region and deployment scale. There is no public list price — request a quote and Partdro will send a tailored offer."
+      },
+      {
+        "question": "Can the C500 be used for package and cargo delivery?",
+        "answer": "Yes. The C500 is built for heavy-lift cargo and aerial logistics: solar panels, timber, steel and emergency supplies, with a 35 km maximum flight distance and 4G+ video transmission up to 30 km for beyond-visual-line-of-sight operations."
+      },
+      {
+        "question": "How fast does the battery charge and how long can it fly?",
+        "answer": "The 50Ah CTB battery supports 5.5C fast charging — a full charge in as little as 7 minutes — with dual- and quad-battery configurations. Maximum flight distance is 35 km, and maximum flight speed is 90 km/h."
+      },
+      {
+        "question": "Does Partdro provide certification and after-sales support?",
+        "answer": "Partdro supplies the C500 worldwide with configuration advice, certification support and after-sales planning. EAVision is the manufacturer; Partdro is an independent global supplier."
+      }
+    ]
+  },
+  "related": {
+    "label": "Related reading",
+    "title": "Partdro C500 heavy-lift cargo drone: 240 kg payload explained",
+    "url": "/news/partdro-c500-heavy-lift-cargo-drone-240kg-payload"
   }
 }

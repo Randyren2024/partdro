@@ -260,3 +260,10 @@ button:focus-visible{outline:2px solid #8092fa;outline-offset:4px}
 html.industrial-product-detail-scroll{--csstools-color-scheme--dark:initial;color-scheme:dark;scrollbar-color:#b4b4b5 #1c1c1e}
 html.industrial-product-detail-scroll body{color-scheme:normal;scrollbar-color:auto}
 html.industrial-product-detail-scroll.industrial-scroll-indicator-visible{scrollbar-color:transparent transparent}
+
+/* C500 FAQ + related (SEO) */
+.c500 .faq__item p{color:#b4b4b5;font-size:15px;line-height:1.8;max-width:920px;margin:0;padding:0 0 26px}
+.c500 .related__label{color:#8092fa;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.c500 .related__link{color:#fff;display:inline-block;font-size:18px;line-height:1.5;margin-top:14px;text-decoration:none;border-bottom:1px solid #666;padding-bottom:4px}
+.c500 .related__link:hover{border-color:#fff}
+@media (max-width:720px){.c500 .related__link{font-size:16px}}

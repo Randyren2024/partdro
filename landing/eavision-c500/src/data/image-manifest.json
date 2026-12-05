@@ -11,29 +11,11 @@
     "height": 400,
     "bytes": 40084
   },
-  "abilityPayload": {
-    "file": "images/abilityPayload-67f4b1bb.webp",
-    "width": 1200,
-    "height": 1112,
-    "bytes": 3290
-  },
   "abilitySpeed": {
     "file": "images/abilitySpeed-ac560183.webp",
     "width": 1200,
     "height": 607,
     "bytes": 15390
-  },
-  "abilityShort": {
-    "file": "images/abilityShort-69d85627.webp",
-    "width": 1104,
-    "height": 560,
-    "bytes": 1508
-  },
-  "abilityDecision": {
-    "file": "images/abilityDecision-6f9be8a2.webp",
-    "width": 1200,
-    "height": 1110,
-    "bytes": 3384
   },
   "abilityBattery": {
     "file": "images/abilityBattery-94ae6ccf.webp",
@@ -59,23 +41,11 @@
     "height": 1081,
     "bytes": 40838
   },
-  "storyPlaceholder": {
-    "file": "images/storyPlaceholder-b089eeb5.webp",
-    "width": 1600,
-    "height": 901,
-    "bytes": 2656
-  },
   "functionsBackground": {
     "file": "images/functionsBackground-a061d209.webp",
     "width": 1600,
     "height": 900,
     "bytes": 139708
-  },
-  "landscape": {
-    "file": "images/landscape-7d67e4cc.webp",
-    "width": 1600,
-    "height": 807,
-    "bytes": 3192
   },
   "powerFront": {
     "file": "images/powerFront-a7623fd9.webp",
@@ -100,24 +70,6 @@
     "width": 1400,
     "height": 706,
     "bytes": 92676
-  },
-  "functionPlaceholder": {
-    "file": "images/functionPlaceholder-1f3c95ee.webp",
-    "width": 1264,
-    "height": 700,
-    "bytes": 2258
-  },
-  "functionAirlift": {
-    "file": "images/functionAirlift-bb4dcf93.webp",
-    "width": 1264,
-    "height": 700,
-    "bytes": 2260
-  },
-  "decisionPlaceholder": {
-    "file": "images/decisionPlaceholder-b9882028.webp",
-    "width": 1200,
-    "height": 894,
-    "bytes": 2828
   },
   "applicationSolar": {
     "file": "images/applicationSolar-2c028df0.webp",
@@ -172,6 +124,150 @@
     "width": 320,
     "height": 107,
     "bytes": 8680
+  },
+  "video1": {
+    "file": "images/video1-45c53bc6.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 41962
+  },
+  "video2": {
+    "file": "images/video2-73672b7a.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 12120
+  },
+  "video3": {
+    "file": "images/video3-01de768d.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 17064
+  },
+  "video4": {
+    "file": "images/video4-46f7d861.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 27574
+  },
+  "video5": {
+    "file": "images/video5-e645e170.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 31688
+  },
+  "video6": {
+    "file": "images/video6-8f0c61ba.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 27790
+  },
+  "video7": {
+    "file": "images/video7-83a4e0a5.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14902
+  },
+  "video8": {
+    "file": "images/video8-d4db2394.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 17106
+  },
+  "video9": {
+    "file": "images/video9-efe47dfd.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 35592
+  },
+  "video10": {
+    "file": "images/video10-8617ba00.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 97172
+  },
+  "video11": {
+    "file": "images/video11-e950b5ba.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 43396
+  },
+  "video12": {
+    "file": "images/video12-25d97dc2.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 40650
+  },
+  "video13": {
+    "file": "images/video13-59e50970.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 63690
+  },
+  "video14": {
+    "file": "images/video14-7c31e698.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 89726
+  },
+  "video15": {
+    "file": "images/video15-3b4b2bcf.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 33032
+  },
+  "video16": {
+    "file": "images/video16-c503a5df.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 32704
+  },
+  "video17": {
+    "file": "images/video17-10c09af5.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 34198
+  },
+  "video18": {
+    "file": "images/video18-f1a8078a.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 73998
+  },
+  "video19": {
+    "file": "images/video19-17657577.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 35802
+  },
+  "video20": {
+    "file": "images/video20-3111dc3f.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 94142
+  },
+  "video23": {
+    "file": "images/video23-a94595b5.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 84322
+  },
+  "video24": {
+    "file": "images/video24-7a72deff.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 29558
+  },
+  "video25": {
+    "file": "images/video25-8212d205.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 44010
+  },
+  "video26": {
+    "file": "images/video26-a4faf969.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 85658
   },
   "og": {
     "file": "images/og-c500.jpg",

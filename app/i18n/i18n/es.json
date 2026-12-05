@@ -65,7 +65,7 @@
     "all": "Todos",
     "category": {
       "agricultural": "Dron Agrícola",
-      "cargo": "Dron de Reparto",
+      "delivery": "Dron de Reparto",
       "cleaning": "Dron de Limpieza",
       "EVTOL": "EVTOL",
       "multi-mission": "Dron Multimisión",
@@ -137,7 +137,15 @@
       "emailInvalid": "Introduzca una dirección de correo electrónico válida.",
       "messageRequired": "Escriba un mensaje.",
       "messageMin": "Escriba al menos 5 caracteres."
-    }
+    },
+    "region": "País / Región",
+    "configuration": "Paquete / Configuración",
+    "configurationPlaceholder": "p. ej. Paquete estándar",
+    "messagePlaceholder": "¿Cómo podemos ayudarle?",
+    "privacy": "Usamos sus datos solo para responder a su consulta.",
+    "honeypot": "Sitio web",
+    "submitting": "Enviando…",
+    "fallbackLink": "envíenos un correo"
   },
   "about": {
     "hero": {

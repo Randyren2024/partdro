@@ -158,6 +158,109 @@
           </details>
         </div>
       </section>
+
+      <!-- EAVision C500 block types (one-to-one mirror of source page) -->
+      <section v-else-if="block.__component === 'sections.abilities'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+            <p v-if="block.description" class="lead">{{ block.description }}</p>
+          </div>
+          <div class="ps-items">
+            <article v-for="(item, i) in block.items || []" :key="i" class="ps-item">
+              <div v-if="item.image" class="ps-media">
+                <img :src="item.image.url" :alt="item.image.alternativeText || item.title" loading="lazy" @error="$event.target.style.display='none'" @load="hideIfBroken" />
+              </div>
+              <h3>{{ item.title }}</h3>
+              <p v-if="item.detail">{{ item.detail }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-else-if="block.__component === 'sections.power-metrics'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+          </div>
+          <div class="ps-stats">
+            <div v-for="(m, i) in block.items || []" :key="i" class="ps-stat">
+              <strong>{{ m.value }}{{ m.unit }}</strong>
+              <span>{{ m.label }}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section v-else-if="block.__component === 'sections.gallery'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+          </div>
+          <div class="ps-split" :class="{ 'ps-split--single': !block.image }">
+            <div class="ps-items">
+              <article v-for="(item, i) in block.items || []" :key="i" class="ps-item">
+                <h3>{{ item.title }}</h3>
+                <p v-if="item.detail">{{ item.detail }}</p>
+              </article>
+            </div>
+            <div v-if="block.image" class="ps-media">
+              <img :src="block.image.url" :alt="block.image.alternativeText || block.title" loading="lazy" @error="$event.target.style.display='none'" @load="hideIfBroken" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section v-else-if="block.__component === 'sections.decisions'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+          </div>
+          <div class="ps-items">
+            <article v-for="(item, i) in block.items || []" :key="i" class="ps-item">
+              <h3>{{ item.title }}</h3>
+              <p v-if="item.description">{{ item.description }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-else-if="block.__component === 'sections.packages'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+            <p v-if="block.description" class="lead">{{ block.description }}</p>
+          </div>
+          <div class="ps-apps">
+            <article v-for="(item, i) in block.items || []" :key="i" class="ps-app">
+              <div v-if="item.image" class="ps-media">
+                <img :src="item.image.url" :alt="item.image.alternativeText || item.name" loading="lazy" @error="$event.target.style.display='none'" @load="hideIfBroken" />
+              </div>
+              <div class="ps-app__body">
+                <h3>{{ item.name }}</h3>
+                <p v-if="item.variant" class="ps-item__spec">{{ item.variant }}</p>
+                <p v-if="item.summary">{{ item.summary }}</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-else-if="block.__component === 'sections.notes'" class="ps-section">
+        <div class="lp-container">
+          <div class="section-head">
+            <h2>{{ block.title }}</h2>
+          </div>
+          <div v-if="block.intro" class="ps-intro">
+            <p v-for="(t, i) in block.intro" :key="i" class="lead">{{ t }}</p>
+          </div>
+          <div class="ps-items">
+            <article v-for="(t, i) in block.items || []" :key="i" class="ps-item">
+              <p>{{ t }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
     </template>
 
     <section class="ps-section ps-cta">

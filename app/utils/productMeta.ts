@@ -29,7 +29,7 @@ const EN: Record<string, ProductSeoCopy> = {
   'c500-delivery-drone': {
     title: 'C500 Heavy-Lift Cargo Drone – 240 kg Payload | Partdro',
     description:
-      'Heavy-lift cargo drone with 240 kg single-aircraft payload and 720 kg cluster lift for construction, emergency and remote logistics.',
+      'EAVision C500 heavy-lift cargo drone: 240 kg payload per aircraft, 720 kg cluster lifting, 35 km range and 30 km 4G+ video. Request a quote.',
   },
   'sl80-delivery-drone': {
     title: 'SL80 Heavy Cargo Drone – 80 kg Payload | Partdro',
