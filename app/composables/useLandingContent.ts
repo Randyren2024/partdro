@@ -8,7 +8,7 @@ import { defaultLandingTemplate } from '../i18n/landingTemplate'
 // This is only used for getSectionLayout() which reads top-level namespace keys
 // to determine which sections are available.
 const STATIC: Record<string, any> = {
-  en: {}, de: {}, es: {}, fr: {},
+  en: {}, de: {}, es: {}, fr: {}, ar: {}, pt: {},
 }
 import {
   defaultSectionLayout,

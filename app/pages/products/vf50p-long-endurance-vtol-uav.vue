@@ -7,13 +7,13 @@ import '../../../landing/vf50p/src/styles/shell.css'
 import '../../../landing/vf50p/src/styles/vf50p.css'
 definePageMeta({ layout: false })
 const { locale } = useI18n()
-const localeCode = computed(() => { const v = String(locale.value || 'en').toLowerCase().split('-')[0]; return ['en','es','de','fr'].includes(v) ? v : 'en' })
+const localeCode = computed(() => { const v = String(locale.value || 'en').toLowerCase().split('-')[0]; return ['en','es','de','fr','ar','pt'].includes(v) ? v : 'en' })
 const content = computed(() => contentFor(localeCode.value))
 const route = useRoute()
 const origin = 'https://www.droneworld.tech'
 const path = '/products/vf50p-long-endurance-vtol-uav'
 const localizedPath = computed(() => localeCode.value === 'en' ? path : `/${localeCode.value}${path}`)
-const locales = ['en','es','de','fr']
+const locales = ['en','es','de','fr','ar','pt']
 const imageUrl = `${origin}${ogImage}`
 const ogDimensions = imageSize('og')
 const allContent = Object.fromEntries(locales.map(code => [code, contentFor(code)]))

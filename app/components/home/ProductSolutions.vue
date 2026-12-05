@@ -66,9 +66,9 @@ const lp = useLocalePath()
 const { data: products } = useProducts()
 
 const lang = computed<Lang>(() => (isLocale(locale.value) ? locale.value : DEFAULT_LOCALE))
-const ui = computed(() => SOLUTION_UI[lang.value])
+const ui = computed(() => SOLUTION_UI[lang.value] ?? SOLUTION_UI.en)
 const solutionLinks = computed(() =>
-  SOLUTION_SLUGS.map((slug) => ({ slug, eyebrow: SOLUTIONS[slug][lang.value].eyebrow })),
+  SOLUTION_SLUGS.map((slug) => ({ slug, eyebrow: SOLUTIONS[slug][lang.value]?.eyebrow ?? SOLUTIONS[slug].en.eyebrow })),
 )
 
 const categoryLabel = (cat: string) => t(`products.category.${cat}`)

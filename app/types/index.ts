@@ -1,4 +1,4 @@
-export type Lang = 'en' | 'es' | 'de' | 'fr'
+export type Lang = 'en' | 'es' | 'de' | 'fr' | 'ar' | 'pt'
 
 export type ProductCategory =
   | 'agricultural'

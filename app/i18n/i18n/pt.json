@@ -1,0 +1,1500 @@
+{
+  "meta": {
+    "home": {
+      "title": "Fornecedor Industrial de Drones – Limpeza, Carga e Agricultura {'|'} Partdro",
+      "description": "A Partdro (droneworld.tech) fornece drones de limpeza de fachadas com fio, drones de carga pesada e drones agrícolas de pulverização em todo o mundo. Solicite um orçamento."
+    },
+    "products": {
+      "title": "UAVs Industriais – Limpeza, Carga e Drones Agrícolas {'|'} Partdro",
+      "description": "Navegue pelos drones industriais da Partdro: drones de limpeza de fachadas e painéis solares, drones de carga de 80–240 kg e drones agrícolas de pulverização e semeadura."
+    },
+    "cases": {
+      "title": "Estudos de Caso {'|'} Partdro",
+      "description": "Casos reais de aplicação de drones de clientes da Partdro em todo o mundo, cobrindo limpeza de fachadas, entrega e operações agrícolas."
+    },
+    "news": {
+      "title": "Notícias e Insights {'|'} Partdro",
+      "description": "As últimas notícias da Partdro, lançamentos de produtos e insights da indústria de UAV."
+    },
+    "documents": {
+      "title": "Documentos e Downloads {'|'} Partdro",
+      "description": "Baixe catálogos de produtos, fichas técnicas, manuais e certificados da Partdro."
+    },
+    "about": {
+      "title": "Sobre Nós {'|'} Partdro",
+      "description": "Conheça a Partdro: nossa jornada, equipe de liderança, valores e rede global de serviços de UAV atendendo clientes na Oceania e além."
+    },
+    "contact": {
+      "title": "Fale Conosco {'|'} Partdro",
+      "description": "Contate a Partdro para soluções de drones, orçamentos e suporte pós-venda. Entre em contato com nossa equipe por e-mail, telefone ou WhatsApp."
+    }
+  },
+  "nav": {
+    "home": "Início",
+    "products": "Produtos",
+    "solutions": "Soluções",
+    "cases": "Estudos de Caso",
+    "news": "Notícias",
+    "about": "Sobre Nós",
+    "contact": "Fale Conosco",
+    "documents": "Documentos"
+  },
+  "hero": {
+    "title": "Soluções Profissionais de Limpeza com Drones",
+    "subtitle": "Drone profissional de limpeza de janelas D15R com posicionamento de precisão RTK e pressão de 20 MPa.",
+    "cta": "Solicite uma Cotação",
+    "ctaSecondary": "Saiba Mais",
+    "eyebrow": "SISTEMAS INDUSTRIAIS DE DRONES",
+    "precision": "PRECISÃO RTK",
+    "delivery": "ENTREGA GLOBAL",
+    "support": "SUPORTE 24/7"
+  },
+  "stats": {
+    "countries": "Países Atendidos",
+    "years": "Anos de Experiência",
+    "patents": "Patentes",
+    "team": "Membros da Equipe"
+  },
+  "products": {
+    "title": "Nossos Produtos",
+    "subtitle": "Drones profissionais de limpeza de alta altitude, projetados para fachadas de arranha-céus.",
+    "viewAll": "Ver Todos",
+    "viewDetails": "Ver Detalhes",
+    "specs": "Especificações",
+    "features": "Principais Recursos",
+    "all": "Todos",
+    "category": {
+      "agricultural": "Drone Agrícola",
+      "delivery": "Drone de Entrega",
+      "cleaning": "Drone de Limpeza",
+      "EVTOL": "EVTOL",
+      "multi-mission": "Drone Multimisão",
+      "inspection-mapping": "Inspeção e Mapeamento",
+      "other": "Outros"
+    },
+    "u15": {
+      "name": "Drone Multimisão U15",
+      "category": "Drone Multimisão",
+      "desc": "Carga de 15 kg, autonomia de 75 minutos e uma cápsula de quatro sensores — uma aeronave para entrega, inspeção e amostragem de água."
+    },
+    "searchPlaceholder": "Pesquisar por modelo, capacidade ou aplicação",
+    "results": "produtos",
+    "noResults": "Nenhum drone correspondente encontrado",
+    "noResultsHint": "Tente outro modelo, categoria ou capacidade, ou entre em contato conosco para obter ajuda.",
+    "clearFilters": "Limpar filtros",
+    "c80": {
+      "name": "Drone de Limpeza de Fachadas EAUAV Vertex C80/C80P",
+      "category": "Drone de Limpeza",
+      "desc": "Sistema de limpeza de fachadas alimentado por água para edifícios de até 120 m — autonomia de 45 min, até 1.000 m²/h, bicos de espuma e pressão."
+    }
+  },
+  "cases": {
+    "title": "Casos de Aplicação",
+    "subtitle": "Veja nossos drones em ação ao redor do mundo",
+    "location": "Localização",
+    "viewAll": "Ver Todos os Casos"
+  },
+  "news": {
+    "title": "Últimas Notícias",
+    "subtitle": "Mantenha-se atualizado com nossos últimos desenvolvimentos",
+    "readMore": "Ler Mais",
+    "viewAll": "Ver Todas as Notícias",
+    "relatedProducts": "Produtos Relacionados",
+    "relatedArticles": "Artigos Relacionados",
+    "backToNews": "Voltar às Notícias"
+  },
+  "contact": {
+    "title": "Fale Conosco",
+    "subtitle": "Entre em contato com nossa equipe",
+    "formTitle": "Envie-nos uma Mensagem",
+    "name": "Nome Completo",
+    "email": "Endereço de E-mail",
+    "phone": "Número de Telefone",
+    "company": "Nome da Empresa",
+    "type": "Tipo de Solicitação",
+    "typeContact": "Solicitação Geral",
+    "typeBooking": "Agendamento de Serviço",
+    "typeFranchise": "Solicitação de Franquia",
+    "message": "Mensagem",
+    "submit": "Enviar",
+    "success": "Obrigado! Entraremos em contato em breve.",
+    "error": "Algo deu errado. Tente novamente ou envie um e-mail diretamente para nós.",
+    "info": {
+      "heading": "Informações de Contato",
+      "phoneLabel": "Telefone",
+      "phoneValue": "+86 16788684420",
+      "emailLabel": "E-mail",
+      "emailValue": "info{'@'}droneworld.tech",
+      "addressLabel": "Endereço",
+      "addressValue": "Shenzhen, Guangdong, China",
+      "hoursLabel": "Horário Comercial",
+      "hoursValue": "Seg - Sex: 9:00 às 18:00"
+    },
+    "validation": {
+      "nameRequired": "Por favor, insira seu nome.",
+      "nameMin": "Insira pelo menos 2 caracteres.",
+      "emailRequired": "Por favor, insira seu endereço de e-mail.",
+      "emailInvalid": "Por favor, insira um endereço de e-mail válido.",
+      "messageRequired": "Por favor, insira sua mensagem.",
+      "messageMin": "Insira pelo menos 5 caracteres."
+    },
+    "region": "País / Região",
+    "configuration": "Pacote / Configuração",
+    "configurationPlaceholder": "ex.: Pacote Padrão",
+    "messagePlaceholder": "Como podemos ajudar?",
+    "privacy": "Usamos seus dados apenas para responder à sua solicitação.",
+    "honeypot": "Site",
+    "submitting": "Enviando…",
+    "fallbackLink": "envie um e-mail diretamente"
+  },
+  "about": {
+    "hero": {
+      "title": "Soluções Premium de Drones para Cada Missão",
+      "subtitle": "Seu parceiro confiável para soluções de UAV para consumidores e empresas"
+    },
+    "intro": {
+      "title": "Sobre a Partdro",
+      "subtitle": "Seu parceiro confiável para soluções premium de drones",
+      "p1": "A Partdro é uma revendedora especializada de drones que conecta a tecnologia de UAV mais avançada às necessidades de consumidores e empresas em todo o mundo. De entusiastas de fotografia aérea a equipes de inspeção corporativas, oferecemos soluções premium de drones com suporte especializado.",
+      "p2": "Com profundas conexões na cadeia de suprimentos com os principais fabricantes de drones, oferecemos preços competitivos, entrega rápida e suporte pós-venda local. Seja você um amador, um fotógrafo profissional ou um gerente de operações corporativas, a Partdro tem o UAV certo para sua missão."
+    },
+    "journey": {
+      "title": "Nossa Jornada",
+      "subtitle": "De entusiastas de drones a líderes da indústria",
+      "items": {
+        "0": {
+          "year": "2015-2018",
+          "title": "Equipe do Sistema de Percepção Inteligente DJI",
+          "desc": "Membro principal, pioneiro na produção em massa de 8.000 unidades/dia. A DJI detinha 90% de participação de mercado em drones de consumo e agricultura."
+        },
+        "1": {
+          "year": "2018-2022",
+          "title": "Acade­mia DAMO da Alibaba",
+          "desc": "Arquiteto da equipe de robótica, reportado ao Professor Tan Ping (especialista em visão 3D). Focado em inteligência espacial e tecnologias robóticas."
+        },
+        "2": {
+          "year": "2022",
+          "title": "Empresa de Robô Cortador de Grama",
+          "desc": "Co-fundador de empresa com investimento do Sr. Lei Jun (Xiaomi) e Sr. Zeng Liqing (Tencent). Alcançou produção em massa bem-sucedida e exportação para o exterior."
+        },
+        "3": {
+          "year": "2024",
+          "title": "Partdro AgriTech",
+          "desc": "Estendeu a experiência para a agricultura em larga escala. Fez parceria com a Associação China-Austrália de Agricultura. Estabeleceu matriz de produtos incluindo robôs agrícolas e cortadores de grama."
+        }
+      }
+    },
+    "team": {
+      "title": "Equipe de Liderança",
+      "subtitle": "Experiência que impulsa a inovação",
+      "members": {
+        "0": {
+          "name": "Sr. Gan",
+          "position": "Fundador e CEO",
+          "bio1": "Especialista de alto nível na indústria de drones e robótica com mais de 15 anos de experiência profunda. Ex-membro principal da equipe de percepção inteligente da DJI e arquiteto da Academia DAMO da Alibaba.",
+          "bio2": "Liderou a produção em massa de 8.000 unidades/dia na DJI e co-fundou uma empresa de robô cortador de grama que recebeu investimento do Sr. Lei Jun (Xiaomi) e Sr. Zeng Liqing (Tencent)."
+        },
+        "1": {
+          "name": "Randy Ren",
+          "position": "Especialista da Indústria de Drones",
+          "bio1": "Randy Ren traz muitos anos de experiência na indústria de drones, com profundo conhecimento de produtos de drones e suas aplicações no mundo real.",
+          "bio2": "Na Partdro, ele ajuda clientes em todo o mundo a selecionar e implantar as soluções de drones certas para seus negócios."
+        }
+      }
+    },
+    "values": {
+      "title": "Nossos Valores",
+      "subtitle": "O que nos move",
+      "items": {
+        "0": {
+          "title": "Excelência Técnica",
+          "desc": "Manter os mais altos padrões na seleção de produtos e validação técnica, garantindo que cada solução atenda a rígidos padrões de qualidade."
+        },
+        "1": {
+          "title": "Parceria com Clientes",
+          "desc": "Ver clientes como parceiros de longo prazo, oferecendo suporte abrangente desde a seleção do produto até o pós-venda."
+        },
+        "2": {
+          "title": "Inteligência de Mercado",
+          "desc": "Compreensão profunda das capacidades de fabricação chinesas e das necessidades do mercado global para o melhor ajuste produto-mercado."
+        },
+        "3": {
+          "title": "Serviço Localizado",
+          "desc": "Construir sistemas de serviço localizados profundos para atender verdadeiramente clientes globais com soluções completas, não apenas produtos."
+        }
+      }
+    },
+    "stats": {
+      "title": "Por Que Nos Escolher",
+      "subtitle": "Nosso histórico comprovado",
+      "items": {
+        "0": {
+          "title": "10+ Anos de Experiência",
+          "desc": "Experiência profunda em tecnologia de UAV, inovando continuamente desde 2014."
+        },
+        "1": {
+          "title": "Múltiplas Linhas de Produtos",
+          "desc": "Soluções abrangentes cobrindo drones de consumo, empresas, agricultura e acessórios."
+        },
+        "2": {
+          "title": "Alcance Global",
+          "desc": "Atendendo clientes na Oceania e globalmente com suporte localizado."
+        },
+        "3": {
+          "title": "Parceiros Confiáveis",
+          "desc": "Fortes parcerias com os principais fabricantes de drones e redes de distribuição."
+        }
+      }
+    },
+    "cta": {
+      "title": "Pronto para Transformar Sua Agricultura?",
+      "description": "Seja qual for sua necessidade — robôs agrícolas, sistemas de navegação inteligente ou soluções personalizadas — nossa equipe está pronta para ajudar você a encontrar a tecnologia perfeita.",
+      "contactBtn": "Fale Conosco",
+      "demoBtn": "Solicitar Demonstração",
+      "email": "info{'@'}droneworld.tech",
+      "phone": "+86 16788684420",
+      "location": "Shenzhen, China"
+    }
+  },
+  "documents": {
+    "title": "Documentos Técnicos",
+    "subtitle": "Baixe manuais, guias e especificações",
+    "download": "Baixar",
+    "loading": "Carregando documentos…",
+    "errorTitle": "Não foi possível carregar os documentos",
+    "error": "Tente novamente em um momento.",
+    "emptyTitle": "Nenhum documento disponível ainda",
+    "empty": "Documentos técnicos aparecerão aqui quando forem publicados.",
+    "unavailable": "Arquivo indisponível",
+    "retry": "Tentar Novamente"
+  },
+  "footer": {
+    "company": "Empresa",
+    "products": "Produtos",
+    "support": "Suporte",
+    "followUs": "Siga-nos",
+    "copyright": "Todos os direitos reservados.",
+    "cta": {
+      "eyebrow": "Soluções Partdro Drone",
+      "title": "Vamos encontrar a solução de drone certa para o seu projeto.",
+      "text": "Converse com a Partdro sobre a configuração e o cenário de aplicação certos para o seu trabalho.",
+      "mail": "info{'@'}droneworld.tech",
+      "visit": "Explorar Produtos"
+    },
+    "description": "Soluções de drones para agricultura, carga, limpeza e aplicações industriais."
+  },
+  "topBar": {
+    "phone": "Telefone",
+    "email": "E-mail",
+    "franchise": "Franquia Global"
+  },
+  "d15r": {
+    "hero": {
+      "kicker": "Série Drone de Limpeza Partdro D15R",
+      "title1": "Drone de Limpeza de Janelas e Fachadas",
+      "title2": "Nascido para a limpeza.",
+      "lead": "Drone de limpeza de fachadas e janelas com fio: 20 MPa, 1.000 m²/h, mangueira de 100 m. Limpa fachadas de vidro, painéis solares e pás de turbinas eólicas, sem andaimes.",
+      "ctaPrimary": "Explorar D15R",
+      "ctaSecondary": "Falar com a Partdro",
+      "stats": {
+        "0": "Até 20 MPa de pressão máxima",
+        "1": "Até 1.000 m²/h de limpeza leve",
+        "2": "Mangueira amarrada de 100 m"
+      },
+      "badgeTitle": "Nascido para a limpeza.",
+      "badgeText": "Uma plataforma aérea de limpeza modular construída para trabalhos repetidos em altura."
+    },
+    "strip": {
+      "0": {
+        "value": "15 L/min",
+        "label": "Vazão de pulverização"
+      },
+      "1": {
+        "value": "100 m",
+        "label": "Comprimento da mangueira"
+      },
+      "2": {
+        "value": "45 min",
+        "label": "Tempo de voo em fachada de vidro"
+      },
+      "3": {
+        "value": "55 min",
+        "label": "Tempo de voo em painel fotovoltaico"
+      },
+      "4": {
+        "value": "12 m/s",
+        "label": "Velocidade máxima do vento"
+      }
+    },
+    "why": {
+      "eyebrow": "Alta eficiência",
+      "title": "Limpeza rápida de 1.000 m²/h sob alta pressão.",
+      "lead": "A limpeza manual (aranhas, cradles) ainda é o método principal de limpeza, enfrentando risco operacional, baixa eficiência de limpeza, pouca flexibilidade operacional e alto custo. O drone de limpeza D15R possui design modular com dois tipos de acessórios de limpeza e quatro bicos de ângulos diferentes, oferecendo uma solução aérea de limpeza de alta pressão conveniente, eficiente e multi-cenário.",
+      "cards": {
+        "0": {
+          "title": "Fornecimento de água com fio",
+          "desc": "Operação contínua por longo período sem qualquer limitação de capacidade do tanque de água."
+        },
+        "1": {
+          "title": "Máximo de 1.000 m²/h de Lavagem Rápida",
+          "desc": "Lavagem rápida durante a suspensão (hovering), o drone D15R pode ser opcionalmente equipado com braços de pulverização oscilantes duplos para cobertura de até 1.000 m²/h."
+        },
+        "2": {
+          "title": "Pressão Instantânea Máxima de 20 MPa",
+          "desc": "Remoção rápida e eficaz de manchas teimosas com lavagem de alta pressão."
+        },
+        "3": {
+          "title": "Instalação e Implantação Rápidas",
+          "desc": "Design dobrável para transporte e armazenamento fáceis; modo de liberação rápida para implantação em 1 minuto."
+        },
+        "4": {
+          "title": "Quatro tipos de bicos como padrão",
+          "desc": "Ângulos de pulverização de 0°, 15°, 25° e 40° — um bico de pulverização, múltiplos tipos de jato, alternando entre 0-40° conforme desejado."
+        },
+        "5": {
+          "title": "Adaptável a dois tipos de cargas",
+          "desc": "O drone D15R pode ser adaptado a dois tipos de acessórios de limpeza: bicos de ângulo ajustável e bicos oscilantes."
+        }
+      }
+    },
+    "designed": {
+      "eyebrow": "Multicenário — Design Modular",
+      "title": "Adaptável a múltiplas configurações.",
+      "lead": "O drone de limpeza D15R apresenta design modular, compatível com dois tipos de acessórios de limpeza: bicos de ângulo ajustável e bicos oscilantes. Equipado com quatro bicos de ângulos diferentes, fornece uma solução conveniente, eficiente e multicenário de limpeza aérea de alta pressão.",
+      "items": {
+        "0": {
+          "title": "Bico de Água (Fixo)",
+          "desc": "Bico de 1500 mm mantém a fuselagem longe da parede, seguro e confiável. O bico pode oscilar horizontalmente para esquerda e direita."
+        },
+        "1": {
+          "title": "Bico Oscilante",
+          "desc": "O alcance de oscilação do bico é de ±15°, e a velocidade de oscilação pode ser ajustada no controle remoto de acordo com o nível de mancha."
+        },
+        "2": {
+          "title": "Braço de Pulverização Duplo Oscilante Opcional",
+          "desc": "Kit opcional combina bicos de espuma e água para alternância com um botão sem pousar. Completa amolecimento completo com espuma e enxágue com água em um único voo."
+        }
+      }
+    },
+    "output": {
+      "eyebrow": "Produção de Limpeza",
+      "unitTitle": "Capacidade máxima de limpeza leve de 1.000 m²/h",
+      "note": "O panfleto do produto especifica 500 m²/h para limpeza profunda. O resultado real depende da superfície de trabalho, nível de contaminação, líquido de limpeza e condições de operação.",
+      "rows": {
+        "0": {
+          "label": "Pressão máxima da água",
+          "value": "20 MPa (instantâneo)"
+        },
+        "1": {
+          "label": "Pressão nominal da água",
+          "value": "10 MPa"
+        },
+        "2": {
+          "label": "Vazão de pulverização",
+          "value": "15 L/min"
+        },
+        "3": {
+          "label": "Distância bico-superfície",
+          "value": "2-3 m"
+        },
+        "4": {
+          "label": "Peso máximo de decolagem",
+          "value": "≤ 24.9 kg"
+        }
+      }
+    },
+    "spray": {
+      "eyebrow": "Multicenário — Adaptável a Múltiplos Bicos",
+      "title": "4 tipos de bicos de pulverização, instalação sem ferramentas.",
+      "lead": "O design modular do bico atende às necessidades dos clientes por tarefas de limpeza diversificadas. Um cano de pulverização, múltiplos tipos de jato — alternando tipos de jato de 0-40° conforme desejado.",
+      "nozzles": {
+        "0": {
+          "angle": "0° jato de alta pressão",
+          "desc": "Para enxaguamento de frestas, manchas teimosas, etc."
+        },
+        "1": {
+          "angle": "15° jato em formato de leque",
+          "desc": "Para enxágue rápido de manchas."
+        },
+        "2": {
+          "angle": "25° jato de descarga em formato de leque",
+          "desc": "Enxágue rápido de areia e solo, maior eficiência."
+        },
+        "3": {
+          "angle": "40° leque largo",
+          "desc": "Para enxágue de grandes áreas após pulverização de detergente."
+        }
+      }
+    },
+    "intelligence": {
+      "eyebrow": "Inteligência — Planejamento Automático de Rotas",
+      "title": "D15R 5.0 — Operação autônoma com planejamento de rotas.",
+      "lead": "A nova versão D15R 5.0 adiciona planejamento inteligente de rotas para alcançar operação autônoma. Pode definir rotas para diferentes cenários de limpeza, melhorando muito a eficiência e flexibilidade do drone de limpeza.",
+      "items": {
+        "0": {
+          "title": "Planejamento de Rotas com Cobertura Completa",
+          "desc": "Missões são planejadas por local e altura, evitando omissões e pontos cegos em toda a matriz."
+        },
+        "1": {
+          "title": "Voo de Precisão RTK",
+          "desc": "RTK duplo mantém a posição e atitude precisas para caminhos de limpeza consistentes e repetíveis."
+        },
+        "2": {
+          "title": "Alta Automação",
+          "desc": "Rotas planejadas na estação terrestre são executadas automaticamente sem controle manual em tempo real."
+        },
+        "3": {
+          "title": "Operação Remota",
+          "desc": "O operador pode controlar e monitorar o drone do solo, longe da zona de limpeza."
+        }
+      }
+    },
+    "safety": {
+      "eyebrow": "Segurança — Operações Sem Tripulante em Grandes Alturas",
+      "title": "RTK Duplo + Radar de Rastreamento de Fachada para voo seguro.",
+      "lead": "Permitindo operações em grande altura sem tripulação. Substituindo o trabalho manual em altura com controle remoto de drone, construído com módulos RTK duplos para posicionamento de nível centímetros, e um sistema de percepção inteligente com radar de acompanhamento de parede.",
+      "cards": {
+        "0": {
+          "title": "Substituindo o trabalho manual em altura",
+          "desc": "O controle remoto permite ao pessoal completar todo tipo de tarefa de limpeza complexa em grandes altitudes, eliminando os riscos potenciais de trabalhar em altura."
+        },
+        "1": {
+          "title": "Módulo RTK Duplo de Alta Precisão Integrado",
+          "desc": "Equipado com módulos RTK duplos de alta precisão, pode gerar dados de posicionamento de nível centímetros, garantindo posicionamento preciso e operação segura."
+        },
+        "2": {
+          "title": "Sistema de Percepção Inteligente",
+          "desc": "O radar de acompanhamento de parede montado na parte dianteira sente as informações de posição alvo em tempo real, mantém uma distância segura e garante um voo mais seguro."
+        }
+      }
+    },
+    "multiangle": {
+      "eyebrow": "Multicenário — Operação estável em grandes altitudes",
+      "title": "Diversos bicos, cobrindo ângulos difíceis.",
+      "lead": "Design modular para diferentes cargas, operação estável em grandes altitudes, operação flexível e cobertura de vários ângulos de superfícies inferiores e superiores.",
+      "items": {
+        "0": {
+          "title": "Design Modular",
+          "desc": "Cargas e bicos podem ser personalizados de acordo com diferentes tarefas para atender aos requisitos de configuração de várias limpezas em altura."
+        },
+        "1": {
+          "title": "Operação Estável em Grandes Alturas",
+          "desc": "Equipado com RTK duplo e um sistema de percepção-decisão-execução em circuito fechado, adaptando-se a vários requisitos de limpeza em altura."
+        },
+        "2": {
+          "title": "Operação Flexível",
+          "desc": "Deslocamento flexível, não temendo distâncias estreitas de edifícios e outros espaços complexos de edifícios."
+        },
+        "3": {
+          "title": "Cobertura de Múltiplos Ângulos de Superfícies Inferiores e Superiores",
+          "desc": "Suportando diferentes configurações, pode cobrir facilmente superfícies inferiores, superiores e outras superfícies complexas."
+        }
+      }
+    },
+    "compare": {
+      "eyebrow": "Comparação entre D15R e operação manual tradicional",
+      "title": "D15R oferece vantagens significativas em segurança, eficiência e custo.",
+      "colD15r": "Sistema de Limpeza Aérea D15R",
+      "colManual": "Operação Manual Tradicional",
+      "rows": {
+        "0": {
+          "label": "Segurança",
+          "d15r": "A operação do drone substitui o trabalho manual em altura, reduzindo muito o risco",
+          "manual": "A operação manual tem riscos potenciais de segurança"
+        },
+        "1": {
+          "label": "Eficiência de Limpeza",
+          "d15r": "1.000 m²/h, limpeza rápida de alta pressão, suporta operação contínua",
+          "manual": "Velocidade de limpeza lenta, tempo de operação longo"
+        },
+        "2": {
+          "label": "Custo",
+          "d15r": "Investimento único de equipamento e baixos custos operacionais a longo prazo",
+          "manual": "Alto custo de mão de obra, cada vez requer muita mão de obra e tempo"
+        },
+        "3": {
+          "label": "Efeito de Limpeza",
+          "d15r": "Limpeza de alta pressão de 20 MPa, com agentes de limpeza profissionais, remove completamente manchas difíceis e mofo",
+          "manual": "Difícil limpar completamente, afetando a aparência do edifício e a vida útil do material"
+        },
+        "4": {
+          "label": "Tempo de Instalação",
+          "d15r": "Instalação rápida em 1 min",
+          "manual": "Demorado e trabalhoso: montar andaimes ou cradles"
+        },
+        "5": {
+          "label": "Flexibilidade Operacional",
+          "d15r": "2 tipos de montagem, 4 bicos, cobertura multiatangular e multienário",
+          "manual": "Baixa flexibilidade, difícil cobrir todas as superfícies de trabalho"
+        }
+      }
+    },
+    "applications": {
+      "eyebrow": "Estudos de Caso",
+      "title": "Projetos de manutenção reais.",
+      "lead": "O panfleto do produto documenta casos de uso em fachadas de edifícios, painéis fotovoltaicos e ambientes de turbinas eólicas.",
+      "badges": {
+        "case": "Estudo de Caso",
+        "operation": "Operação",
+        "application": "Aplicação"
+      },
+      "cases": {
+        "0": {
+          "badge": "case",
+          "title": "Manutenção de fachada de um edifício em Dongguan"
+        },
+        "1": {
+          "badge": "case",
+          "title": "Limpeza de fachada externa de um edifício em Songgang"
+        },
+        "2": {
+          "badge": "case",
+          "title": "Manutenção de fachada externa de um edifício em Shenzhen"
+        },
+        "3": {
+          "badge": "case",
+          "title": "Manutenção de edifício de um edifício em Shenzhen"
+        },
+        "4": {
+          "badge": "operation",
+          "title": "Fluxo de trabalho de limpeza aérea de fachada"
+        },
+        "5": {
+          "badge": "application",
+          "title": "Limpeza de painel fotovoltaico"
+        }
+      }
+    },
+    "scenarios": {
+      "0": {
+        "title": "Limpeza de edifício",
+        "desc": "Manutenção de fachadas e paredes-cortina de edifícios"
+      },
+      "1": {
+        "title": "Limpeza fotovoltaica",
+        "desc": "Lavagem de grandes áreas de painéis solares"
+      },
+      "2": {
+        "title": "Limpeza de pás de turbina eólica",
+        "desc": "Manutenção de superfície em grande altitude"
+      },
+      "3": {
+        "title": "Limpeza de placas de rodovia",
+        "desc": "Infraestrutura rodoviária de difícil acesso"
+      }
+    },
+    "video": {
+      "eyebrow": "Veja funcionando",
+      "title": "D15R em ação.",
+      "url": "https://txgcloud.obs.cn-east-3.myhuaweicloud.com/Overseas/%E6%B5%B7%E5%A4%96%E7%8B%AC%E7%AB%8B%E7%AB%99%E7%B4%A0%E6%9D%90/C15/C15%E6%B8%85%E6%B4%97%E7%89%87%E7%89%87%E8%83%8C%E6%99%AF.mp4"
+    },
+    "specs": {
+      "eyebrow": "Especificações Técnicas",
+      "title": "D15R de um olhar.",
+      "lead": "Especificações principais transcritas do folheto do produto D15R V6.0.",
+      "items": {
+        "0": {
+          "label": "Modelo",
+          "value": "D15R"
+        },
+        "1": {
+          "label": "Dimensões gerais (braços + hélices implantadas)",
+          "value": "1945 × 1945 × 730 mm"
+        },
+        "2": {
+          "label": "Dimensões gerais (apenas braços implantados)",
+          "value": "1150 × 1150 × 730 mm"
+        },
+        "3": {
+          "label": "Vazão de pulverização",
+          "value": "15 L/min"
+        },
+        "4": {
+          "label": "Comprimento da mangueira",
+          "value": "100 m"
+        },
+        "5": {
+          "label": "Tempo de voo",
+          "value": "45 min fachada / 55 min painel solar / 30 min turbina eólica"
+        },
+        "6": {
+          "label": "Distância bico-superfície",
+          "value": "2-3 m (ajustável)"
+        },
+        "7": {
+          "label": "Bateria",
+          "value": "14S 22000 mAh"
+        },
+        "8": {
+          "label": "Tubo de pulverização",
+          "value": "1500 mm"
+        },
+        "9": {
+          "label": "Velocidade máxima de voo horizontal",
+          "value": "15 m/s"
+        },
+        "10": {
+          "label": "Temperatura de trabalho",
+          "value": "-10°C a 40°C"
+        },
+        "11": {
+          "label": "Umidade de operação",
+          "value": "0-90%"
+        },
+        "12": {
+          "label": "Velocidade máxima do vento",
+          "value": "12 m/s"
+        },
+        "13": {
+          "label": "Pressão de água nominal",
+          "value": "10 MPa"
+        },
+        "14": {
+          "label": "Pressão máxima de água (instantânea)",
+          "value": "20 MPa"
+        },
+        "15": {
+          "label": "Limpeza leve",
+          "value": "1000 m²/h"
+        },
+        "16": {
+          "label": "Limpeza profunda",
+          "value": "500 m²/h"
+        },
+        "17": {
+          "label": "Tempo de carregamento",
+          "value": "40 minutos"
+        },
+        "18": {
+          "label": "Peso máximo de decolagem",
+          "value": "≤ 24.9 kg"
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Série de Drones de Limpeza Partdro D15R",
+      "title": "Nascido para limpar.",
+      "text": "Converse com a Partdro sobre a configuração correta de limpeza, configuração de bicos e cenário de aplicação para o seu projeto.",
+      "visit": "Visite partdro.com"
+    }
+  },
+  "c15": {
+    "hero": {
+      "kicker": "Limpeza Aérea",
+      "title1": "Limpeza Aérea Tudo-em-um,",
+      "title2": "Mais Segura e Inteligente",
+      "lead": "O drone de limpeza aéreo Partdro C15 fornece lavagem de alta pressão de 16 MPa para fachadas, fachadas de vidro cortina e pás de turbinas eólicas — com uma mangueira de alta pressão de 120 m e até 100 m de altura de operação, tudo controlado por um único operador.",
+      "ctaPrimary": "Solicitar Orçamento",
+      "ctaSecondary": "Contatar Vendas",
+      "badgeTitle": "Direto da Fábrica",
+      "badgeText": "Envio e suporte mundiais",
+      "stats": {
+        "0": "21 kg",
+        "1": "16 MPa",
+        "2": "100 m"
+      }
+    },
+    "strip": {
+      "0": {
+        "value": "21 kg",
+        "label": "Peso do drone (incl. bateria)"
+      },
+      "1": {
+        "value": "16 MPa",
+        "label": "Pressão Nominal"
+      },
+      "2": {
+        "value": "20 L/min",
+        "label": "Vazão nominal"
+      },
+      "3": {
+        "value": "120 m",
+        "label": "Mangueira de alta pressão"
+      },
+      "4": {
+        "value": "100 m",
+        "label": "Altura máxima de operação"
+      }
+    },
+    "why": {
+      "eyebrow": "Por que escolher",
+      "title": "Construído para trabalhos de limpeza exigentes.",
+      "lead": "Seis razões pelas quais os contratados escolhem o C15 em vez de andaimes e equipes de acesso por corda.",
+      "cards": {
+        "0": {
+          "title": "Fornecimento de água com fio",
+          "desc": "Conexão de água externa permite operação contínua sem reabastecimentos frequentes."
+        },
+        "1": {
+          "title": "Limpeza de alta pressão",
+          "desc": "Pressão máxima de 16 MPa remove facilmente sujeira teimosa a 20 L/min."
+        },
+        "2": {
+          "title": "Raio de operação extra longo",
+          "desc": "Mangueira de 120 m e até 100 m de altura de operação cobrem fachadas de grande área."
+        },
+        "3": {
+          "title": "Operação leve de uma pessoa",
+          "desc": "Estrutura aérea de 21 kg é fácil para um operador transportar e voar."
+        },
+        "4": {
+          "title": "Sistema de lavagem resistente à corrosão",
+          "desc": "Compatível com múltiplos agentes de limpeza e permanece como novo."
+        },
+        "5": {
+          "title": "Proteção IP67",
+          "desc": "Resistente a vento, chuva e poeira para trabalho externo confiável."
+        }
+      }
+    },
+    "designed": {
+      "eyebrow": "Engenharia",
+      "title": "Leve e flexível, fácil de operar.",
+      "lead": "Uma estrutura compacta projetada de acordo com as realidades do trabalho em fachadas: rápida de montar, simples de manter, fácil de posicionar em espaços apertados.",
+      "items": {
+        "0": {
+          "title": "Design leve",
+          "desc": "21 kg incluindo bateria para operação confortável por uma pessoa."
+        },
+        "1": {
+          "title": "Estrutura modular",
+          "desc": "Montagem rápida e manutenção fácil entre trabalhos."
+        },
+        "2": {
+          "title": "Corpo compacto",
+          "desc": "Operação suave em espaços estreitos ou complexos."
+        }
+      }
+    },
+    "output": {
+      "eyebrow": "Desempenho",
+      "title": "Produção que escala.",
+      "bigNumber": "100 m",
+      "unitTitle": "Altura máxima de operação",
+      "note": "Valores medidos para o sistema de lavagem de alta pressão C15.",
+      "rows": {
+        "0": {
+          "label": "Pressão nominal",
+          "value": "16 MPa"
+        },
+        "1": {
+          "label": "Vazão nominal",
+          "value": "20 L/min"
+        },
+        "2": {
+          "label": "Comprimento do braço de pulverização",
+          "value": "1.6 m"
+        },
+        "3": {
+          "label": "Mangueira de alta pressão",
+          "value": "120 m"
+        },
+        "4": {
+          "label": "Velocidade máxima de voo",
+          "value": "10 m/s"
+        }
+      }
+    },
+    "safety": {
+      "eyebrow": "Segurança",
+      "title": "Consciência total para operações mais seguras.",
+      "lead": "Sensores em camadas mantêm o drone a uma distância segura enquanto dão ao operador uma visão clara de cada mancha.",
+      "cards": {
+        "0": {
+          "title": "Radar de ondas milimétricas",
+          "desc": "Detecta com precisão a distância do edifício para um posicionamento estável."
+        },
+        "1": {
+          "title": "Feed FPV em tempo real",
+          "desc": "Torna até as manchas mais difíceis de alcançar claramente visíveis ao operador."
+        },
+        "2": {
+          "title": "Posicionamento RTK de alta precisão",
+          "desc": "Posicionamento de nível centímetros para controle total do voo."
+        }
+      }
+    },
+    "multiangle": {
+      "eyebrow": "Em campo",
+      "title": "Todo ângulo coberto.",
+      "lead": "Do braço de pulverização à cápsula do sensor, cada parte do C15 é construída para trabalho de fachada.",
+      "items": {
+        "0": {
+          "title": "Frente",
+          "desc": "Bico de alta pressão rastreia a linha de manchas através da fachada."
+        },
+        "1": {
+          "title": "Lado",
+          "desc": "Braço de pulverização de 1,6 m varre uma área de lavagem ampla e uniforme."
+        },
+        "2": {
+          "title": "Topo",
+          "desc": "Mangueira amarrada alimenta suprimento contínuo de água do solo."
+        },
+        "3": {
+          "title": "Detalhes",
+          "desc": "Módulos classificados IP67 resistem a vento, chuva e poeira."
+        }
+      }
+    },
+    "compare": {
+      "eyebrow": "Comparação",
+      "title": "Drone vs. limpeza manual de fachadas.",
+      "colD15r": "Partdro C15",
+      "colManual": "Método Manual",
+      "rows": {
+        "0": {
+          "label": "Eficiência",
+          "d15r": "Fachadas grandes em minutos",
+          "manual": "Lento, seção por seção"
+        },
+        "1": {
+          "label": "Custo por m²",
+          "d15r": "Sem necessidade de andaimes",
+          "manual": "Aluguel de andaimes e gôndolas"
+        },
+        "2": {
+          "label": "Risco de segurança",
+          "d15r": "Operador fica no chão",
+          "manual": "Trabalhadores em altura"
+        },
+        "3": {
+          "label": "Consistência de qualidade",
+          "d15r": "Jato de 16 MPa estável",
+          "manual": "Varia de acordo com a equipe"
+        },
+        "4": {
+          "label": "Acesso a alturas",
+          "d15r": "Altura de operação de até 100 m",
+          "manual": "Limitado pelo equipamento"
+        },
+        "5": {
+          "label": "Tempo de configuração",
+          "d15r": "Minutos",
+          "manual": "Horas de montagem"
+        }
+      }
+    },
+    "scenarios": {
+      "0": {
+        "title": "Limpeza de Edifícios Altos",
+        "desc": "Limpe fachadas e paredes-cortina sem gôndolas ou acesso por corda."
+      },
+      "1": {
+        "title": "Manutenção de Turbinas Eólicas",
+        "desc": "Limpe lâminas e naceles em todo o parque eólico."
+      },
+      "2": {
+        "title": "Limpeza de Fachada de Vidro",
+        "desc": "Mangueira amarrada alimenta jato contínuo na altura total."
+      },
+      "3": {
+        "title": "Alvo de Precisão FPV",
+        "desc": "Feed de câmera em tempo real torna até manchas difíceis claramente visíveis."
+      }
+    },
+    "video": {
+      "eyebrow": "Veja funcionando",
+      "title": "C15 em ação.",
+      "url": "https://txgcloud.obs.cn-east-3.myhuaweicloud.com/Overseas/%E6%B5%B7%E5%A4%96%E7%8B%AC%E7%AB%8B%E7%AB%99%E7%B4%A0%E6%9D%90/C15/C15%E6%B8%85%E6%B4%97%E7%89%87%E7%89%87%E8%83%8C%E6%99%AF.mp4"
+    },
+    "specs": {
+      "eyebrow": "Especificações",
+      "title": "Especificações Técnicas.",
+      "lead": "Figuras principais para o drone de limpeza aérea C15.",
+      "items": {
+        "0": {
+          "label": "Peso do drone (incl. bateria)",
+          "value": "21 kg"
+        },
+        "1": {
+          "label": "Comprimento do braço de pulverização",
+          "value": "1.6 m"
+        },
+        "2": {
+          "label": "Velocidade máxima de voo",
+          "value": "10 m/s"
+        },
+        "3": {
+          "label": "Comprimento da mangueira de alta pressão",
+          "value": "120 m"
+        },
+        "4": {
+          "label": "Altura máxima de operação",
+          "value": "100 m"
+        },
+        "5": {
+          "label": "Capacidade da bateria",
+          "value": "20 Ah"
+        },
+        "6": {
+          "label": "Pressão nominal",
+          "value": "16 MPa"
+        },
+        "7": {
+          "label": "Vazão nominal",
+          "value": "20 L/min"
+        },
+        "8": {
+          "label": "Classificação de proteção",
+          "value": "IP67"
+        },
+        "9": {
+          "label": "Posicionamento",
+          "value": "RTK de alta precisão"
+        },
+        "10": {
+          "label": "Detecção de obstáculos",
+          "value": "Radar de ondas milimétricas"
+        },
+        "11": {
+          "label": "Consciência situacional",
+          "value": "Câmera FPV em tempo real"
+        },
+        "12": {
+          "label": "Estrutura",
+          "value": "Alumínio de alta resistência"
+        },
+        "13": {
+          "label": "Montagem",
+          "value": "Modular, liberação rápida"
+        },
+        "14": {
+          "label": "Fornecimento de água",
+          "value": "Conexão amarrada externa"
+        },
+        "15": {
+          "label": "Agentes de limpeza",
+          "value": "Compatível com múltiplos agentes"
+        },
+        "16": {
+          "label": "Operação",
+          "value": "Pessoa única"
+        },
+        "17": {
+          "label": "Sistema de lavagem",
+          "value": "Resistente à corrosão"
+        },
+        "18": {
+          "label": "Aplicações",
+          "value": "Fachadas e turbinas eólicas"
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Comece agora",
+      "title": "Pronto para vê-lo limpar?",
+      "text": "Converse com nossa equipe sobre demonstrações, preços e implantação para seus edifícios ou parques eólicos.",
+      "visit": "Voltar para a página inicial"
+    }
+  },
+  "fp800-agricultural-drone": {
+    "hero": {
+      "kicker": "Drone agrícola",
+      "title1": "Profissional",
+      "title2": "Proteção de colheita",
+      "lead": "O FP800 combina um tanque de pulverização de 80 L com um espalhador de 120 L em uma única estrutura — quatro bicos centrífugos traseiros, largura de trabalho de até 10 m, detecção por radar duplo e capacidade de carga de 85 kg para pulverização, fertilização e semeadura durante toda a temporada.",
+      "ctaPrimary": "Ver especificações",
+      "ctaSecondary": "Contatar vendas",
+      "badgeTitle": "Direto da Fábrica",
+      "badgeText": "Envio e suporte mundiais",
+      "stats": {
+        "0": "80 L spray",
+        "1": "120 L spread",
+        "2": "85 kg carga"
+      }
+    },
+    "strip": {
+      "0": {
+        "value": "80 L",
+        "label": "Tanque de pulverização"
+      },
+      "1": {
+        "value": "120 L",
+        "label": "Tanque de espalhamento"
+      },
+      "2": {
+        "value": "85 kg",
+        "label": "Carga máxima"
+      },
+      "3": {
+        "value": "10 m",
+        "label": "Largura de trabalho"
+      },
+      "4": {
+        "value": "IP67",
+        "label": "Proteção"
+      }
+    },
+    "why": {
+      "eyebrow": "Por que escolher",
+      "title": "Duas missões, uma estrutura.",
+      "lead": "Por que agricultores e contratados de pulverização escolhem o FP800 para proteção de culturas em grandes campos.",
+      "cards": {
+        "0": {
+          "title": "Pulverização e espalhamento em uma unidade",
+          "desc": "Troque o tanque de pulverização de 80 L pelo espalhador de 120 L para passar da pulverização para a adubação e semeadura sem mudar de plataforma."
+        },
+        "1": {
+          "title": "Carga máxima de 85 kg",
+          "desc": "Transporta mais por voo, reduz paradas de reabastecimento e levanta até 85 kg no cabo de alta resistência para cargas agrícolas."
+        },
+        "2": {
+          "title": "Quatro bicos centrífugos",
+          "desc": "Bicos traseiros montados fornecem até 40 L/min com gotas ajustáveis de 30-500 µm e precisão de pulverização dentro de 5%."
+        },
+        "3": {
+          "title": "Detecção por radar duplo",
+          "desc": "Lidar + radar de fase mmWave varre 360°, rastreia alvos dinâmicos e estáticos e planeja rotas de evasão em tempo real."
+        },
+        "4": {
+          "title": "Estrutura para todas as condições climáticas",
+          "desc": "Estrutura de alumínio aeroespacial com proteção IP67, braços dobráveis e fiação bem roteada para manutenção de campo rápida."
+        },
+        "5": {
+          "title": "Operação contínua",
+          "desc": "Carregamento rápido de bateria dupla com carregador resfriado a ar de 12 kW mantém o FP800 voando durante longos períodos de pulverização."
+        }
+      }
+    },
+    "designed": {
+      "eyebrow": "Engenharia",
+      "title": "Construído para o campo.",
+      "lead": "Um design de plataforma que vira rápido: braços dobráveis, medição de alto fluxo e um sistema de potência projetado para calor, poeira e longos dias.",
+      "items": {
+        "0": {
+          "title": "Design da plataforma",
+          "desc": "Estrutura de alumínio aeroespacial com proteção IP67 e hélices resistentes ao calor de 63 polegadas."
+        },
+        "1": {
+          "title": "Medição de canal duplo",
+          "desc": "Bombas de medição de canal duplo de alto fluxo alimentam quatro bicos centrífugos traseiros em uma largura de pulverização de até 10 m."
+        },
+        "2": {
+          "title": "Layout amigável à manutenção",
+          "desc": "Cabo organizado melhora a eficiência de manutenção e o tempo de turnaround entre missões."
+        }
+      }
+    },
+    "output": {
+      "eyebrow": "Desempenho",
+      "title": "Produção que escala.",
+      "bigNumber": "5%",
+      "unitTitle": "Desvio de precisão de pulverização",
+      "note": "Valores de fábrica. Taxa de alimentação máxima testada com adureio de grão médio; a produção real varia com cultivo, terreno e clima.",
+      "rows": {
+        "0": {
+          "label": "Tanque de pulverização",
+          "value": "80 L"
+        },
+        "1": {
+          "label": "Tanque de espalhamento",
+          "value": "120 L"
+        },
+        "2": {
+          "label": "Largura de trabalho",
+          "value": "Até 10 m"
+        },
+        "3": {
+          "label": "Taxa máxima de alimentação",
+          "value": "400 L/min"
+        },
+        "4": {
+          "label": "Tamanho da gota",
+          "value": "30-500 µm"
+        }
+      }
+    },
+    "intelligence": {
+      "eyebrow": "Autonomia",
+      "title": "Detecção inteligente, voo inteligente.",
+      "lead": "Controle FPV colorido completo e um controle remoto novo dão ao operador uma visão clara, enquanto o radar duplo mantém o caminho de voo seguro.",
+      "items": {
+        "0": {
+          "title": "Sistema de radar duplo",
+          "desc": "Lidar + radar de fase mmWave escaneia 360° para detecção de obstáculos em amplo alcance."
+        },
+        "1": {
+          "title": "Evitamento em tempo real",
+          "desc": "Rastreia alvos dinâmicos e estáticos simultaneamente e planeja rotas de evasão ideais em tempo real."
+        },
+        "2": {
+          "title": "FPV colorido em tempo real",
+          "desc": "Detalhes de imagem claros mesmo em condições de pouca luz, apoiados por luzes de alta brilho duplas de 80 W."
+        },
+        "3": {
+          "title": "Consciência em baixa altitude",
+          "desc": "Evita inteligentemente obstáculos em baixa altitude sobre copas de culturas irregulares."
+        }
+      }
+    },
+    "multiangle": {
+      "eyebrow": "Em campo",
+      "title": "Cada ângulo coberto.",
+      "lead": "Uma plataforma para pulverização, espalhamento e levantamento — veja como cada módulo de missão funciona.",
+      "items": {
+        "0": {
+          "title": "Plataforma",
+          "desc": "Braços dobráveis para transição rápida e transporte entre campos."
+        },
+        "1": {
+          "title": "Pulverização",
+          "desc": "Quatro bicos centrífugos traseiros com gotas atomizadas ajustáveis."
+        },
+        "2": {
+          "title": "Espalhamento",
+          "desc": "Disco centrífugo entrega largura de espalhamento uniforme de até 10 m."
+        },
+        "3": {
+          "title": "Levantamento",
+          "desc": "Sistema inteligente anti-oscilação, liberação automática de gancho e pesagem em tempo real."
+        }
+      }
+    },
+    "compare": {
+      "eyebrow": "Comparação",
+      "title": "FP800 vs. trabalho manual.",
+      "colD15r": "FP800",
+      "colManual": "Método Manual",
+      "rows": {
+        "0": {
+          "label": "Eficiência",
+          "d15r": "Largura de até 10 m por passagem",
+          "manual": "Pulverizador manual, linha por linha"
+        },
+        "1": {
+          "label": "Capacidade",
+          "d15r": "80 L pulverização · 120 L espalhamento",
+          "manual": "Cerca de 16 L por reabastecimento"
+        },
+        "2": {
+          "label": "Exposição a produtos químicos",
+          "d15r": "Operador permanece longe da pulverização",
+          "manual": "Exposição contínua no campo"
+        },
+        "3": {
+          "label": "Consistência",
+          "d15r": "Altura controlada por radar, fluxo dentro de 5%",
+          "manual": "Varia de acordo com o operador"
+        },
+        "4": {
+          "label": "Acesso ao terreno",
+          "d15r": "Campos úmidos, inclinados e com colheitas altas",
+          "manual": "Limitado pelas condições do solo"
+        },
+        "5": {
+          "label": "Missões adicionais",
+          "d15r": "Adubação, semeadura e elevação de 85 kg",
+          "manual": "Equipamentos e mão de obra separados"
+        }
+      }
+    },
+    "specs": {
+      "eyebrow": "Especificações",
+      "title": "Especificações Técnicas.",
+      "lead": "Valores de fábrica para o drone agrícola FP800.",
+      "items": {
+        "0": {
+          "label": "Capacidade do tanque de pulverização",
+          "value": "80 L"
+        },
+        "1": {
+          "label": "Capacidade do tanque de espalhamento",
+          "value": "120 L"
+        },
+        "2": {
+          "label": "Carga máxima",
+          "value": "85 kg"
+        },
+        "3": {
+          "label": "Taxa máxima de alimentação",
+          "value": "40 L/min"
+        },
+        "4": {
+          "label": "Tipo de espalhador",
+          "value": "Alimentador por parafuso"
+        },
+        "5": {
+          "label": "Tamanho da gota",
+          "value": "30-500 µm"
+        },
+        "6": {
+          "label": "Taxa máxima de descarga",
+          "value": "400 L/min"
+        },
+        "7": {
+          "label": "Largura de pulverização",
+          "value": "Até 10 m"
+        },
+        "8": {
+          "label": "Largura de espalhamento",
+          "value": "Até 10 m"
+        },
+        "9": {
+          "label": "Bicos",
+          "value": "Quatro centrífugos traseiros"
+        },
+        "10": {
+          "label": "Precisão de pulverização",
+          "value": "Dentro de 5%"
+        },
+        "11": {
+          "label": "Sistema de radar",
+          "value": "LiDAR + radar de fase mmWave"
+        },
+        "12": {
+          "label": "Estrutura",
+          "value": "Alumínio aeroespacial, IP67"
+        },
+        "13": {
+          "label": "Hélices",
+          "value": "63 in, duráveis e resistentes ao calor"
+        },
+        "14": {
+          "label": "Bateria",
+          "value": "Alta tensão inteligente"
+        },
+        "15": {
+          "label": "Carregador",
+          "value": "12 kW resfriado a ar"
+        },
+        "16": {
+          "label": "Elevação",
+          "value": "85 kg, corda de alta resistência"
+        },
+        "17": {
+          "label": "Luzes",
+          "value": "Par de luzes de alta brilho 80 W"
+        },
+        "18": {
+          "label": "FPV",
+          "value": "Full-color, capaz em pouca luz"
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Comece agora",
+      "title": "Pronto para ver o FP800 em ação?",
+      "text": "Converse com nossa equipe sobre demonstrações, preços e implantação para seus campos.",
+      "visit": "Voltar para a página inicial"
+    }
+  },
+  "d50r": {
+    "hero": {
+      "kicker": "Série de Drones de Limpeza Solar Partdro D50R",
+      "title1": "Limpeza Fotovoltaica Inteligente,",
+      "title2": "Construída para usinas solares.",
+      "lead": "O D50R combina um tanque de água de 50 L com limpeza automática completa e planejamento de rotas — posicionamento RTK duplo, radar de obstáculos frontal e bicos de alta pressão padrão mantêm grandes conjuntos fotovoltaicos limpos sem enviar trabalhadores para os painéis.",
+      "ctaPrimary": "Explorar D50R",
+      "ctaSecondary": "Falar com a Partdro",
+      "badgeTitle": "Construída para usinas solares.",
+      "badgeText": "Uma plataforma de limpeza fotovoltaica de 50 L com planejamento automático completo de rotas."
+    },
+    "strip": {
+      "0": {
+        "value": "50 L",
+        "label": "Capacidade do tanque de água"
+      },
+      "1": {
+        "value": "8-10 MPa",
+        "label": "Limpeza de alta pressão"
+      },
+      "2": {
+        "value": "0-45°",
+        "label": "Ângulo de balanço do braço de pulverização"
+      },
+      "3": {
+        "value": "RTK Duplo",
+        "label": "Posicionamento de nível centímetro"
+      },
+      "4": {
+        "value": "5.500 m²",
+        "label": "Limpeza diária (estudo de caso)"
+      }
+    },
+    "why": {
+      "eyebrow": "Por que escolher",
+      "title": "Uma plataforma para cada trabalho de limpeza solar.",
+      "lead": "De usinas terrestres a usinas fotovoltaicas de pescaria, o D50R substitui a limpeza manual em altura por um fluxo de trabalho automático com drone.",
+      "cards": {
+        "0": {
+          "title": "Tanque de água de 50 L grande",
+          "desc": "Menos reabastecimentos e mudanças de líquido rápidas permitem que o drone trabalhe em grandes áreas em uma única operação."
+        },
+        "1": {
+          "title": "Automação de todo o processo",
+          "desc": "Limpeza e planejamento de rotas funcionam de ponta a ponta: planeje a missão uma vez e o drone a executa automaticamente."
+        },
+        "2": {
+          "title": "Bicos de alta pressão padrão",
+          "desc": "Jatos de alta pressão alcançam frestas e manchas difíceis, com um jato pontual de 0° para a sujeira mais difícil."
+        },
+        "3": {
+          "title": "Controle de voo integrado",
+          "desc": "Um operador voa e limpa de uma única estação, com integração personalizada para múltiplas plataformas de voo."
+        },
+        "4": {
+          "title": "RTK duplo mais radar de obstáculos",
+          "desc": "Posicionamento de nível centrômetro e sensoriamento de obstáculos frontal mantêm cada passagem estável e segura sobre a matriz."
+        },
+        "5": {
+          "title": "Substitui trabalho manual em altura",
+          "desc": "Sem andaimes, sem cordas, sem trabalhadores nos telhados — um piloto e um operador de solo executam todo o trabalho."
+        }
+      }
+    },
+    "designed": {
+      "eyebrow": "Destaques de design",
+      "title": "Design modular, pronto para múltiplos cenários.",
+      "lead": "Uma plataforma de limpeza modular que se adapta a diferentes usinas solares — tanque, braços e bicos são todos intercambiáveis para a tarefa em questão.",
+      "items": {
+        "0": {
+          "title": "Operação estável em grande altura",
+          "desc": "RTK duplo e o ciclo percepção-decisão-execução mantêm a lavagem estável na altura de operação."
+        },
+        "1": {
+          "title": "Expansão multi-módulo",
+          "desc": "Tanque, braços e bicos podem ser configurados para diferentes tarefas de limpeza."
+        },
+        "2": {
+          "title": "Compatível com múltiplos bicos",
+          "desc": "Bicos de alta pressão padrão lidam com frestas e manchas difíceis em diferentes tipos de painel."
+        },
+        "3": {
+          "title": "Cobertura de ângulo amplo",
+          "desc": "Braços de pulverização balançando de 0° a 45° cobrem superfícies superior e inferior em menos passagens."
+        }
+      }
+    },
+    "compare": {
+      "eyebrow": "Comparação entre D50R e limpeza fotovoltaica manual",
+      "title": "O D50R limpa mais rápido, mais seguro e com menor custo.",
+      "colD15r": "Partdro D50R",
+      "colManual": "Limpeza fotovoltaica manual",
+      "rows": {
+        "0": {
+          "label": "Segurança",
+          "d15r": "O drone trabalha em altura enquanto a equipe permanece no chão",
+          "manual": "Trabalhadores limpam telhados e arrays pessoalmente"
+        },
+        "1": {
+          "label": "Eficiência",
+          "d15r": "5.500 m² por dia com uma equipe de 2 pessoas",
+          "manual": "Abaixo de 900 m² por pessoa-dia com projetos de um mês"
+        },
+        "2": {
+          "label": "Custo",
+          "d15r": "Investimento único de equipamento com baixo custo operacional",
+          "manual": "Grandes equipes de trabalho recorrentes para cada lavagem"
+        },
+        "3": {
+          "label": "Efeito de limpeza",
+          "d15r": "Enxágue de alta pressão de 8-10 MPa remove manchas difíceis",
+          "manual": "Espaços entre painéis e sujeira teimosa são difíceis de limpar completamente"
+        },
+        "4": {
+          "label": "Cronograma",
+          "d15r": "18 dias para uma usina de 100.000 m²",
+          "manual": "Mais de um mês para a mesma área"
+        },
+        "5": {
+          "label": "Saída de energia",
+          "d15r": "Geração aumenta 12-15% após a limpeza",
+          "manual": "Perdas por sujidade persistem entre as lavagens manuais"
+        }
+      }
+    },
+    "scenarios": {
+      "0": {
+        "title": "Usinas solares terrestres",
+        "desc": "Limpeza linha por linha para grandes usinas solares de utilidade pública."
+      },
+      "1": {
+        "title": "Telhados comerciais e industriais",
+        "desc": "Limpe painéis solares em telhados com segurança — sem trabalhadores no telhado."
+      },
+      "2": {
+        "title": "Usinas Pescaria-FV",
+        "desc": "Enxágue com água de 8-10 MPa ajustado para painéis sobre lagoas de aquicultura."
+      },
+      "3": {
+        "title": "Sistemas solares residenciais e distribuídos",
+        "desc": "Voos compactos adequam-se a sistemas solares residenciais e distribuídos."
+      }
+    },
+    "video": {
+      "eyebrow": "Veja funcionando",
+      "title": "D50R em ação.",
+      "emptyHint": "Adicione um URL de vídeo no editor para mostrar o D50R aqui."
+    },
+    "specs": {
+      "eyebrow": "Especificações Técnicas",
+      "title": "D50R de um olhar.",
+      "lead": "Especificações principais do drone de limpeza fotovoltaico D50R.",
+      "items": {
+        "0": {
+          "label": "Modelo",
+          "value": "D50R"
+        },
+        "1": {
+          "label": "Categoria",
+          "value": "Drone inteligente de limpeza fotovoltaica"
+        },
+        "2": {
+          "label": "Capacidade do tanque de água",
+          "value": "50 L"
+        },
+        "3": {
+          "label": "Pressão de limpeza",
+          "value": "8-10 MPa (enxágue com água de alta pressão)"
+        },
+        "4": {
+          "label": "Sistema de pulverização",
+          "value": "Braços de pulverização duplos, 0-45°"
+        },
+        "5": {
+          "label": "Bicos",
+          "value": "Bicos de alta pressão padrão, jato pontual de 0°"
+        },
+        "6": {
+          "label": "Posicionamento",
+          "value": "RTK duplo de alta precisão"
+        },
+        "7": {
+          "label": "Detecção de obstáculos",
+          "value": "Radar frontal"
+        },
+        "8": {
+          "label": "Automação",
+          "value": "Limpeza completa com planejamento de rotas"
+        },
+        "9": {
+          "label": "Operação",
+          "value": "1 piloto + 1 operador de solo"
+        },
+        "10": {
+          "label": "Área por decolagem",
+          "value": "138 m²"
+        },
+        "11": {
+          "label": "Produção diária de limpeza",
+          "value": "Até 5.500 m²"
+        },
+        "12": {
+          "label": "Plataformas de voo",
+          "value": "Integração personalizada para múltiplas plataformas"
+        },
+        "13": {
+          "label": "Aplicações",
+          "value": "Usinas solares terrestres, em telhado, distribuídas e de pescaria-FV"
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Série de Drones de Limpeza Solar Partdro D50R",
+      "title": "Pronto para manter seus painéis limpos?",
+      "text": "Converse com a Partdro sobre a configuração certa do D50R para sua usina solar — configuração de tanque, bicos e plano de implantação.",
+      "visit": "Visite partdro.com"
+    }
+  }
+}

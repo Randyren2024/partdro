@@ -12,7 +12,7 @@ const { locale } = useI18n()
 const route = useRoute()
 const origin = 'https://www.droneworld.tech'
 const path = '/products/u15-multi-mission-drone'
-const locales = ['en', 'de', 'es', 'fr']
+const locales = ['en', 'de', 'es', 'fr', 'ar', 'pt']
 const localeCode = computed(() => {
   const value = String(locale.value || 'en').toLowerCase().split('-')[0]
   return locales.includes(value) ? value : 'en'

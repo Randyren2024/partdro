@@ -1,4 +1,5 @@
 import { useLocaleHead } from '#i18n'
+import { SUPPORTED_LOCALES } from '../i18n'
 
 /**
  * Combined SEO head builder.
@@ -47,7 +48,7 @@ export function useSeo(input: SeoInput = {}) {
     const p = resolve(input.path)
     if (p) return p.startsWith('/') ? p : `/${p}`
     const seg = useRoute().path.split('/')[1]
-    const bare = seg && ['en', 'de', 'es', 'fr'].includes(seg) && seg !== 'en'
+    const bare = seg && SUPPORTED_LOCALES.includes(seg) && seg !== 'en'
       ? useRoute().path.slice(seg.length + 1) || '/'
       : useRoute().path
     return bare

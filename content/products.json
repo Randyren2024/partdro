@@ -9058,6 +9058,988 @@
     "__locale": "en"
   },
   {
+    "id": 9001,
+    "seo": {
+      "id": 9001,
+      "keywords": "heavy-lift cargo drone, 240 kg payload drone, heavy payload drone, drone package delivery, delivery drone price, EAVision C500, cluster lifting, Partdro",
+      "metaImage": null,
+      "metaTitle": "طائرة C500 للشحن الثقيل – حمولة 240 كجم | Partdro",
+      "metaRobots": "index, follow, max-image-preview:large",
+      "metaSocial": [],
+      "canonicalURL": "https://www.droneworld.tech/ar/products/c500-delivery-drone",
+      "metaViewport": null,
+      "structuredData": null,
+      "metaDescription": "طائرة EAVision C500 للشحن الثقيل: حمولة 240 كجم لكل طائرة، رفع جماعي 720 كجم، مدى 35 كم ونقل فيديو 4G+ 30 كم. اطلب عرض سعر."
+    },
+    "code": "PD-C500DELI",
+    "name": "طائرة EAVision C500 للشحن الثقيل",
+    "slug": "c500-delivery-drone",
+    "locale": "ar",
+    "tagline": "حمولة 240 كجم | قرارات مستقلة من النهاية للنهاية | الرفع الجماعي",
+    "category": "delivery-logistics",
+    "sections": [
+      {
+        "__component": "sections.overview",
+        "body": "Meet the all-new EAVision C500, with up to 240 kg of payload on a single aircraft. A four-axis, eight-propeller layout delivers 720 kg of total thrust for outstanding stability and reliability, while dual- and quad-battery configurations switch flexibly with a 7-minute ultra-fast charge.\n\nNine-eye vision and multi-source radar fuse into an all-domain perception shield, and an end-to-end neural network paradigm redefines aerial logistics.\n\nAutomatic swing elimination across the full safety envelope. 30 km 4G+ video transmission. Multi-aircraft collaboration that pushes past the limits of payload.",
+        "stats": [
+          {
+            "label": "أقصى حمولة لكل طائرة",
+            "value": "240 كجم"
+          },
+          {
+            "label": "أقصى سرعة أفقية",
+            "value": "90 كم/س"
+          },
+          {
+            "label": "الحد الأقصى لارتفاع الطيران",
+            "value": "6000 م"
+          },
+          {
+            "label": "مقاومة الرياح (بوفورت)",
+            "value": "6"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/hero.png",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.showcase",
+        "title": "أساس تكنولوجي من خمس طبقات",
+        "media": {
+          "url": "/images/c500-delivery-drone/tech-alt.jpg",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        },
+        "caption": "إحضار الذكاء التجسيدي إلى الرفع الثقيل: من عقل القرار، ودماغ الإدراك، والمخيخ التحكم في الطيران، والهيكل المدمج ونظام العمليات — أساس تكنولوجي من خمس طبقات لروبوت طائر حقيقي للرفع الثقيل"
+      },
+      {
+        "__component": "sections.abilities",
+        "title": "القدرات الأساسية",
+        "items": [
+          {
+            "title": "أقصى حمولة 240 كجم",
+            "detail": ""
+          },
+          {
+            "title": "أقصى سرعة طيران",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilitySpeed-ac560183.webp",
+              "alternativeText": "أقصى سرعة طيران"
+            }
+          },
+          {
+            "title": "مستقر هيكليًا",
+            "detail": "عارضة صب متكاملة أمامية-خلفية"
+          },
+          {
+            "title": "الإدراك الشامل من النهاية للنهاية",
+            "detail": ""
+          },
+          {
+            "title": "نموذج شبكة عصبية من النهاية للنهاية",
+            "detail": "إعادة تعريف اللوجستيات الجوية"
+          },
+          {
+            "title": "تشغيل ببطاقتين / أربعي",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityBattery-94ae6ccf.webp",
+              "alternativeText": "تشغيل ببطاقتين / أربعي"
+            }
+          },
+          {
+            "title": "Multi-aircraft collaboration",
+            "detail": "حمولة تصل إلى 720 كجم",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityCluster-f2280ccd.webp",
+              "alternativeText": "Multi-aircraft collaboration"
+            }
+          },
+          {
+            "title": "More applications, more possibilities",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityApplications-915072b7.webp",
+              "alternativeText": "More applications, more possibilities"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.power-metrics",
+        "title": "الأداء",
+        "items": [
+          {
+            "label": "أقصى حمولة لكل طائرة",
+            "value": "240",
+            "unit": "kg"
+          },
+          {
+            "label": "أقصى سرعة أفقية",
+            "value": "90",
+            "unit": "km/h"
+          },
+          {
+            "label": "الحد الأقصى لارتفاع الطيران",
+            "value": "6000",
+            "unit": "m"
+          },
+          {
+            "label": "مقاومة الرياح",
+            "value": "12",
+            "unit": "m/s"
+          }
+        ]
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "ابتكار الطاقة، هيكل طيران مستقر",
+        "items": [
+          {
+            "title": "أربعة محاور، ثمانية مراوح، تكرار مزدوج",
+            "detail": "مروحات طي من ألياف الكربون 73 بوصة | محركات سلك مسطح جديدة بالكامل | دفع إجمالي 720 كجم عبر أربعة محاور"
+          },
+          {
+            "title": "تخميد اهتزاز نهائي، مستقر هيكليًا",
+            "detail": "عارضة صب متكاملة وأقفال أمان المروحة | صلابة هيكل أعلى بنسبة 300%، انخفاض نقل الاهتزاز بنسبة 70%"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/powerFront-a7623fd9.webp",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "الطاقة تحدد حدود الحمولة",
+        "items": [
+          {
+            "title": "طاقة قوية، شحن سريع فعال",
+            "detail": "بطارية CTB فائقة الشحن السريع 50 أمبير/ساعة: تشغيل ببطاقتين وأربعي؛ شحن سريع 5.5C: شحن كامل في أقل من 7 دقائق"
+          },
+          {
+            "title": "تحمل طويل، تشغيل دون جهد",
+            "detail": "أقصى مسافة طيران 35 كم"
+          },
+          {
+            "title": "عمل على ارتفاعات عالية",
+            "detail": "أقصى حمولة 240 كجم عند 3000 م؛ 200 كجم عند 4500 م؛ عند 6000 م (الحد الأقصى للارتفاع التشغيلي)، أقصى حمولة 160 كجم"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/energy-altitude.png",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "إدراك بدون حدود، دقة حتى المليمتر",
+        "items": [
+          {
+            "title": "رؤية nine-eyed",
+            "detail": "نظام محيط من أربعة أعين 2× + FPV 4K = صور محيطية من تسعة أعين 360° مباشرة، تُنقل مباشرة بدون زمن استجابة"
+          },
+          {
+            "title": "Multi-radar perception system",
+            "detail": "LiDAR سحابة نقاط 920,000 مثبت في الأمام بكثافة سحابة نقاط أعلى بـ 3.5 ضعف متوسط الصناعة. رادارات מילليمترية مزدوجة أعلاه وأسفله تتيح إدراكًا أكثر دقة مع نطاق كشف يصل إلى 150 م"
+          },
+          {
+            "title": "نظام إدراك كل مجال بنموذج كبير من النهاية للنهاية",
+            "detail": "الدمج العميق لرؤية nine-eyed والرادار متعدد المصادر يبني درع إدراك لكل مجال"
+          },
+          {
+            "title": "تجنب عقبات الحمولة، إلغاء التذبذب تلقائيًا",
+            "detail": "ملاحظة حقيقية للبيئة المحيطة بالطائرة، وحالة الطاقة، والحمولة تقلل المخاطر المحتملة عند ظهورها"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/functionsBackground-a061d209.webp",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "نظام الرفع الجماعي، خلف حدود الرفع الثقيل",
+        "items": [
+          {
+            "title": "Multi-aircraft collaboration, all-domain coverage",
+            "detail": ""
+          },
+          {
+            "title": "تعاون طائرتين، حمولة تصل إلى 400 كجم",
+            "detail": ""
+          },
+          {
+            "title": "تعاون أربع طائرات، حمولة تصل إلى 720 كجم",
+            "detail": ""
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/cluster-quad.png",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "More Configurations, More Capabilities",
+        "items": [
+          {
+            "title": "نقل الفيديو",
+            "detail": "Up to 30 km 4G+ video transmission | Dual control per aircraft\nRelay station endurance 8 hours"
+          },
+          {
+            "title": "التحكم الصوتي الذكي",
+            "detail": "الاستيقاظ الصوتي والتحكم بالأوامر الصوتية"
+          },
+          {
+            "title": "حل النقل الدوري الذكي",
+            "detail": "تصميم يعطي الأولوية للبشر مع فصل إنسان-طائرة لرحلات أكثر أمانًا وعمليات دون قلق"
+          },
+          {
+            "title": "خيار المظلة",
+            "detail": "يخفف تأثير الهبوط ويقلل المخاطر والخسائر"
+          },
+          {
+            "title": "نظام الرفع الجوي الذكي",
+            "detail": "رافعة كهربائية مع طي حر"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/functionsBackground-a061d209.webp",
+          "alternativeText": "روبوت طائر للتحميل الثقيل EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.decisions",
+        "title": "قرارات مستقلة من النهاية للنهاية",
+        "items": [
+          {
+            "title": "من النهاية للنهاية: ترى، وتقرر، وتطير بمفردها",
+            "description": "تعلم تقليد المسار الخبير والتعلم الوكالي | تدفق المطابقة، نماذج العالم، وتدريب ما قبل إعادة البناء، مع تريليونات العمليات على الجهاز في الثانية"
+          },
+          {
+            "title": "مسارات ذكية",
+            "description": "أسرع مع كل رحلة، تحسين مسارها باستمرار"
+          },
+          {
+            "title": "إعادة تشغيل المسار",
+            "description": "استدعاء مسارات فعالة بنقرة واحدة لتقليل عبء العمل"
+          }
+        ]
+      },
+      {
+        "__component": "sections.applications",
+        "title": "تطبيقات تتجاوز هذا، قدرات تتجاوز البصر",
+        "items": [
+          {
+            "title": "نقل الألواح الشمسية",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-solar.png",
+              "alternativeText": "نقل الألواح الشمسية"
+            }
+          },
+          {
+            "title": "نقل الأخشاب",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-timber.png",
+              "alternativeText": "نقل الأخشاب"
+            }
+          },
+          {
+            "title": "نقل الفولاذ",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-steel.png",
+              "alternativeText": "نقل الفولاذ"
+            }
+          },
+          {
+            "title": "نقل الإمدادات الطارئة",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-emergency.png",
+              "alternativeText": "نقل الإمدادات الطارئة"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.packages",
+        "title": "EAVision C-500",
+        "description": "أربعة تكوينات مصنع، كل منها مبني حول حمولة وإعداد شحن مختلفين.",
+        "items": [
+          {
+            "name": "حزمة الرفع القياسية",
+            "variant": "إصدار الشاحن",
+            "summary": "نظام رفع EAVision C500، 4× بطاريات CTB ذكية، جهاز تحكم عن بعد للشحن، 2× مشتتات حرارة للشحن.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageStandardCharger-38e1135a.webp",
+              "alternativeText": "حزمة الرفع القياسية"
+            }
+          },
+          {
+            "name": "حزمة الرفع القياسية",
+            "variant": "إصدار محطة الشحن",
+            "summary": "نظام رفع EAVision C500، 4× بطاريات CTB ذكية، جهاز تحكم عن بعد للشحن، 2× مشتتات حرارة للشحن، 2× مولدات.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageStandardStation-7282282d.webp",
+              "alternativeText": "حزمة الرفع القياسية"
+            }
+          },
+          {
+            "name": "حزمة الرفع الجوي الذكي",
+            "variant": "إصدار الشاحن",
+            "summary": "نظام الرفع الجوي الذكي EAVision C500، 4× بطاريات CTB ذكية، جهاز تحكم عن بعد للشحن، 2× مشتتات حرارة للشحن.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageAirliftCharger-10c5b247.webp",
+              "alternativeText": "حزمة الرفع الجوي الذكي"
+            }
+          },
+          {
+            "name": "حزمة الرفع الجوي الذكي",
+            "variant": "إصدار محطة الشحن",
+            "summary": "نظام الرفع الجوي الذكي EAVision C500، 4× بطاريات CTB ذكية، جهاز تحكم عن بعد للشحن، 2× مشتتات حرارة للشحن، 2× مولدات.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageAirliftStation-fb5d6668.webp",
+              "alternativeText": "حزمة الرفع الجوي الذكي"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.specifications",
+        "title": "مواصفات روبوت طائر للتحميل الثقيل",
+        "rows": [
+          {
+            "label": "أقصى حمولة",
+            "value": "240 كجم"
+          },
+          {
+            "label": "الوزن الفارغ (باستثناء البطاريات)",
+            "value": "145 كجم"
+          },
+          {
+            "label": "إعداد الطاقة",
+            "value": "أربعة محاور، ثمانية مراوح، تكرار مزدوج أمان الطاقة"
+          },
+          {
+            "label": "المروحات",
+            "value": "مروحات طي من ألياف الكربون 73 بوصة"
+          },
+          {
+            "label": "الدفع الإجمالي (أربعة محاور)",
+            "value": "720 كجم"
+          },
+          {
+            "label": "أقصى سرعة طيران",
+            "value": "90 كم/س"
+          },
+          {
+            "label": "مقاومة الرياح",
+            "value": "12 م/ث"
+          },
+          {
+            "label": "حماية الدخول",
+            "value": "IP55"
+          },
+          {
+            "label": "درجة الحرارة التشغيلية",
+            "value": "-20°م إلى 50°م"
+          },
+          {
+            "label": "إعداد البطارية",
+            "value": "بطارية CTB فائقة الشحن السريع 50 أمبير/ساعة، تشغيل ببطاقتين وأربعي"
+          },
+          {
+            "label": "الشحن",
+            "value": "شحن سريع 5.5C، شحن كامل في أقل من 7 دقائق"
+          },
+          {
+            "label": "المدى",
+            "value": "أقصى مسافة طيران 35 كم"
+          },
+          {
+            "label": "نظام الإدراك",
+            "value": "رؤية nine-eyed (نظام محيط من أربعة أعين 2× + FPV 4K)، LiDAR سحابة نقاط 920,000، رادار ميلليمتري أعلاه وأسفله"
+          },
+          {
+            "label": "نطاق الكشف",
+            "value": "150 م"
+          },
+          {
+            "label": "نقل الفيديو",
+            "value": "نقل فيديو 4G+ يصل إلى 30 كم"
+          },
+          {
+            "label": "الرفع الجماعي",
+            "value": "حتى 400 كجم مع طائرتين، حتى 720 كجم مع أربع"
+          }
+        ]
+      },
+      {
+        "__component": "sections.notes",
+        "title": "ملاحظات استخدام المنتج وشروط البيانات",
+        "intro": [
+          "* يرجى التحقق من القوانين واللوائح المحلية والالتزام الصارم بها قبل الطيران.",
+          "** All videos and images on this page were captured in strict compliance with applicable local laws and regulations. Please familiarize yourself with local laws and regulations and ensure the aircraft has the required certifications before flying.",
+          "*** مظهر المنتج يخضع للوحدة الفعلية المرسلة.",
+          "**** قياسات الحمولة تُقاس على مستوى سطح البحر. يقوم التطبيق بتقييم سلامة التحميل بشكل ذكي بناءً على حالة الطائرة وحالة البطارية والظروف البيئية. يرجى التحميل وفقًا لحالة الوزن المعروضة في التطبيق؛ وإلا قد تتأثر سلامة الطيران."
+        ],
+        "items": [
+          "1. قُيس مع C500 في تكوين بطارية رباعية، غير محمل، مزود بنظام الرفع، يطير إلى الأمام بسرعة 20 م/ث على ارتفاع يعادل مستوى سطح البحر، درجة حرارة محيطة 25°م، في ظروف رياح ساكنة، حتى نفاد البطارية والهبوط القسري. البيانات مرجعية فقط؛ قد تختلف النتائج تحت بيئات خارجية مختلفة وطرق استخدام وإصدارات البرامج الثابتة. يرجى الانتباه إلى تنبيهات التطبيق أثناء الرحلات الفعلية.",
+          "2. The 30 km transmission distance is achieved only under the FCC standard. In mainland China, where the SRRC standard applies, the maximum video transmission distance is 20 km. The above data was measured outdoors in open, interference-free conditions and represents the maximum one-way, no-return communication distance under each standard. Please pay attention to return-to-home prompts in the app during actual flights.",
+          "3. مشتق من المقارنات مع طائرات الشحن التقليدية؛ قد تختلف الاستنتاجات تحت ظروف اختبار مختلفة.",
+          "4. تعتمد سرعة الطيران القصوى على عدد البطاريات ووزن الحمولة. يرجى الطيران بأمان وفقًا لتطبيقات التحذير والتحذيرات.",
+          "5. تنخفض قدرة الحمولة مع زيادة ارتفاع الإقلاع. 6000 م هو الحد الأقصى لارتفاع الطيران الآمن للطائرة (مع الإقلاع من 4500 م).",
+          "6. يتطلب شراء إضافي اختياري.",
+          "7. سيتم دعم هذه الميزة من خلال تحديث البرنامج الثابت المستقبلي. يرجى متابعة ملاحظات تحديث البرنامج الثابت ذات الصلة على وحدة التحكم عن بعد والموقع الرسمي.",
+          "8. يختلف نطاق الاستشعار الفعال وقدرات تجنب الالتفاف والتجاوز مع الضوء المحيط والمطر والضباب، ومواد المواقع والأشكال المستهدفة. تساعد الاستشعار الهابط في متابعة الارتفاع من حيث التضاريس، بينما يُستخدم الاستشعار في اتجاهات أخرى لتجنب العوائق. باستثناء السيناريوهات ذات العوائق الخطية، إذا فشل تجنب العوائق عند سرعات 13.8 م/ث أو أقل وتسبب في تلف الطائرة، يمكن تحديد المسؤولية من خلال تحليل السجلات، والإصلاحات مجانية إذا لم يكن السبب خطأً بشريًا. في سيناريوهات العوائق الخطية، السرعة المقابلة 10 م/ث أو أقل. للسلامة التشغيلية، يوصى بوضع خطوط الكهرباء والأسلاك والمخاطر المماثلة كعوائق.",
+          "9. وحدة التحكم عن بعد الثانية اختيارية وتتطلب شراء إضافي.",
+          "10. قُيس على ارتفاع يعادل مستوى سطح البحر، درجة حرارة محيطة 15–40°م، مع شحن بطارية واحدة تسلسليًا، من 30% إلى 95% من الشحن. يُدعم الشحن السريع عندما تكون درجة حرارة خلية البطارية بين 15°م و70°م. يختلف وقت الشحن حسب طاقة الدخول والارتفاع ومستوى الشحن الأولي وعوامل أخرى."
+        ]
+      },
+      {
+        "__component": "sections.faq",
+        "title": "الأسئلة الشائعة حول طائرة C500 للشحن الثقيل",
+        "items": [
+          {
+            "question": "كم حمولة يمكن أن تحملها C500؟",
+            "answer": "تحمل طائرة C500 واحدة حتى 240 كجم. يرفع التعاون بين طائرتين حتى 400 كجم، ويصل الرفع الجماعي لأربع طائرات إلى 720 كجم. تُقاس الحمولة على مستوى سطح البحر وتتناقص مع ارتفاع الإقلاع."
+          },
+          {
+            "question": "كم تكلفة C500؟",
+            "answer": "يعتمد سعر C500 على التكوين (الرفع القياسي أو الرفع الجوي الذكي، إصدار الشاحن أو محطة الشحن)، منطقتك ومقياس النشر. لا توجد قائمة أسعار عامة — اطلب عرض سعر وسي gửi Partdro عرضًا مخصصًا."
+          },
+          {
+            "question": "هل يمكن استخدام C500 لتسليم الطرود والشحن؟",
+            "answer": "نعم. تم بناء C500 للشحن الثقيل واللوجستيات الجوية: ألواح شمسية، أخشاب، فولاذ، وإمدادات طارئة، مع مدى طيران أقصى 35 كم ونقل فيديو 4G+ 30 كم لعمليات ما وراء خط الرؤية."
+          },
+          {
+            "question": "كم-speed تُشحن البطارية ومدة الطيران؟",
+            "answer": "تدعم بطارية CTB 50 أمبير/ساعة الشحن السريع 5.5C — شحن كامل في أقل من 7 دقائق — مع تكوينات بطارية مزدوجة وأربعية. أقصى مسافة طيران 35 كم، وأقصى سرعة طيران 90 كم/س."
+          },
+          {
+            "question": "هل توفر Partdro الشهادة والدعم ما بعد البيع؟",
+            "answer": "تُوفر Partdro طائرة C500 حول العالم مع مشورة التكوين، ودعم الشهادة، وتخطيط ما بعد البيع. EAVision هي الشركة المصنعة؛ وPartdro هي مورد مستقل عالمي."
+          }
+        ]
+      },
+      {
+        "__component": "sections.quote-cta",
+        "title": "اطلب عرض سعر",
+        "description": "يعتمد سعر C500 على تكوينك ومنطقتك ومقياس النشر. أخبرنا بما تحتاجه وسيreturn فريقنا بعرض مخصص."
+      }
+    ],
+    "subtitle": "",
+    "createdAt": "2026-11-26T18:04:00.000Z",
+    "heroImage": {
+      "id": 115,
+      "url": "/images/c500-delivery-drone/hero.png",
+      "mime": "image/png",
+      "name": "hero.png",
+      "width": 1920,
+      "height": 1081,
+      "documentId": null,
+      "alternativeText": "EAVision C500 heavy-lift flying robot"
+    },
+    "updatedAt": "2026-12-05T10:45:46.939Z",
+    "documentId": "c500-delivery-drone",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "__locale": "ar",
+    "canonicalURL": "https://www.droneworld.tech/ar/products/c500-delivery-drone"
+  },
+  {
+    "id": 9001,
+    "seo": {
+      "id": 9001,
+      "keywords": "heavy-lift cargo drone, 240 kg payload drone, heavy payload drone, drone package delivery, delivery drone price, EAVision C500, cluster lifting, Partdro",
+      "metaImage": null,
+      "metaTitle": "Drone de Carga C500 – Carga de 240 kg | Partdro",
+      "metaRobots": "index, follow, max-image-preview:large",
+      "metaSocial": [],
+      "canonicalURL": "https://www.droneworld.tech/pt/products/c500-delivery-drone",
+      "metaViewport": null,
+      "structuredData": null,
+      "metaDescription": "Drone de carga pesada EAVision C500: 240 kg de carga por aeronave, 720 kg de elevação em cluster, alcance de 35 km e transmissão de vídeo 4G+ de 30 km. Solicite um orçamento."
+    },
+    "code": "PD-C500DELI",
+    "name": "Drone de Carga Pesada EAVision C500",
+    "slug": "c500-delivery-drone",
+    "locale": "pt",
+    "tagline": "Carga de 240 kg | Decisões autônomas de ponta a ponta | Elevação em cluster",
+    "category": "delivery-logistics",
+    "sections": [
+      {
+        "__component": "sections.overview",
+        "body": "Meet the all-new EAVision C500, with up to 240 kg of payload on a single aircraft. A four-axis, eight-propeller layout delivers 720 kg of total thrust for outstanding stability and reliability, while dual- and quad-battery configurations switch flexibly with a 7-minute ultra-fast charge.\n\nNine-eye vision and multi-source radar fuse into an all-domain perception shield, and an end-to-end neural network paradigm redefines aerial logistics.\n\nAutomatic swing elimination across the full safety envelope. 30 km 4G+ video transmission. Multi-aircraft collaboration that pushes past the limits of payload.",
+        "stats": [
+          {
+            "label": "Carga útil máxima por aeronave",
+            "value": "240 kg"
+          },
+          {
+            "label": "Velocidade horizontal máxima",
+            "value": "90 km/h"
+          },
+          {
+            "label": "Altitude máxima de voo",
+            "value": "6000 m"
+          },
+          {
+            "label": "Resistência ao vento (Beaufort)",
+            "value": "6"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/hero.png",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.showcase",
+        "title": "Fundação tecnológica de cinco camadas",
+        "media": {
+          "url": "/images/c500-delivery-drone/tech-alt.jpg",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        },
+        "caption": "Trazendo inteligência incorporada ao heavy lift: do cérebro de decisão, cérebro de percepção, cerebelo de controle de voo, estrutura integrada e sistema de operações — uma base tecnológica de cinco camadas para um verdadeiro robô voador de carga pesada"
+      },
+      {
+        "__component": "sections.abilities",
+        "title": "Capacidades principais",
+        "items": [
+          {
+            "title": "Carga útil máxima 240 kg",
+            "detail": ""
+          },
+          {
+            "title": "Velocidade máxima de voo",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilitySpeed-ac560183.webp",
+              "alternativeText": "Velocidade máxima de voo"
+            }
+          },
+          {
+            "title": "Estruturalmente estável",
+            "detail": "Viga transversal fundida integrada dianteira-traseira"
+          },
+          {
+            "title": "Percepção de todo o domínio de ponta a ponta",
+            "detail": ""
+          },
+          {
+            "title": "Paradigma de rede neural de ponta a ponta",
+            "detail": "Redefinindo a logística aérea"
+          },
+          {
+            "title": "Operação com bateria dupla / quádrupla",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityBattery-94ae6ccf.webp",
+              "alternativeText": "Operação com bateria dupla / quádrupla"
+            }
+          },
+          {
+            "title": "Multi-aircraft collaboration",
+            "detail": "Carga útil de até 720 kg",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityCluster-f2280ccd.webp",
+              "alternativeText": "Multi-aircraft collaboration"
+            }
+          },
+          {
+            "title": "More applications, more possibilities",
+            "detail": "",
+            "image": {
+              "url": "/images/c500-delivery-drone/abilityApplications-915072b7.webp",
+              "alternativeText": "More applications, more possibilities"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.power-metrics",
+        "title": "Desempenho",
+        "items": [
+          {
+            "label": "Carga útil máxima por aeronave",
+            "value": "240",
+            "unit": "kg"
+          },
+          {
+            "label": "Velocidade horizontal máxima",
+            "value": "90",
+            "unit": "km/h"
+          },
+          {
+            "label": "Altitude máxima de voo",
+            "value": "6000",
+            "unit": "m"
+          },
+          {
+            "label": "Resistência ao vento",
+            "value": "12",
+            "unit": "m/s"
+          }
+        ]
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "Inovação de Potência, Estrutura Estável",
+        "items": [
+          {
+            "title": "Quatro eixos, oito hélices, redundância dupla",
+            "detail": "Hélices dobráveis de fibra de carbono de 73 polegadas | Motores de fio chato totalmente novos | Empuxo total de 720 kg em quatro eixos"
+          },
+          {
+            "title": "Amortecimento de vibração definitivo, estruturalmente estável",
+            "detail": "Viga transversal fundida integrada e travas de segurança de hélice | 300% maior rigidez da estrutura, 70% menor transmissão de vibração"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/powerFront-a7623fd9.webp",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "A Energia Define a Fronteira da Carga Útil",
+        "items": [
+          {
+            "title": "Energia poderosa, carregamento rápido eficiente",
+            "detail": "Bateria CTB ultra-rápida de 50Ah: operação com bateria dupla e quádrupla; carregamento rápido 5.5C: carga completa em até 7 minutos"
+          },
+          {
+            "title": "Longa autonomia, operação sem esforço",
+            "detail": "Distância máxima de voo 35 km"
+          },
+          {
+            "title": "Operação em alta altitude",
+            "detail": "Carga útil máxima 240 kg a 3.000 m; 200 kg a 4.500 m; a 6.000 m (altitude operacional máxima), carga útil máxima 160 kg"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/energy-altitude.png",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "Percepção Sem Limites, Precisão até o Milímetro",
+        "items": [
+          {
+            "title": "Visão de nove olhos",
+            "detail": "Sistema surround de quatro olhos 2× + FPV 4K = imagens surround de nove olhos 360° em tempo real, transmitidas diretamente sem latência"
+          },
+          {
+            "title": "Multi-radar perception system",
+            "detail": "LiDAR de nuvem de pontos de 920.000 montado na frente com densidade de nuvem de pontos 3,5× maior que a média da indústria. Radares milimétricos duplos acima e abaixo permitem percepção mais precisa com alcance de detecção de até 150 m"
+          },
+          {
+            "title": "Sistema de percepção de todo o domínio de grande modelo de ponta a ponta",
+            "detail": "Fusão profunda da visão de nove olhos e radar multi-fonte constrói um escudo de percepção de todo o domínio"
+          },
+          {
+            "title": "Evitamento de obstáculos de carga, eliminação automática de balanço",
+            "detail": "Observação em tempo real do entorno da aeronave, status de energia e carga reduz riscos potenciais à medida que surgem"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/functionsBackground-a061d209.webp",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "Sistema de Elevação em Cluster, Além dos Limites de Heavy Lift",
+        "items": [
+          {
+            "title": "Multi-aircraft collaboration, all-domain coverage",
+            "detail": ""
+          },
+          {
+            "title": "Colaboração de duas aeronaves, carga útil de até 400 kg",
+            "detail": ""
+          },
+          {
+            "title": "Colaboração de quatro aeronaves, carga útil de até 720 kg",
+            "detail": ""
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/cluster-quad.png",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.gallery",
+        "title": "More Configurations, More Capabilities",
+        "items": [
+          {
+            "title": "Transmissão de vídeo",
+            "detail": "Up to 30 km 4G+ video transmission | Dual control per aircraft\nRelay station endurance 8 hours"
+          },
+          {
+            "title": "Controle por voz inteligente",
+            "detail": "Ativação por voz e controle por comando de voz"
+          },
+          {
+            "title": "Solução inteligente de transporte cíclico",
+            "detail": "Design centrado nas pessoas com separação humano-aeronave para voos mais seguros e operações sem preocupações"
+          },
+          {
+            "title": "Opção de paraquedas",
+            "detail": "Suaviza o impacto do pouso e reduz risco e perda"
+          },
+          {
+            "title": "Sistema smart air-lift",
+            "detail": "Guincho elétrico com livre enrolamento"
+          }
+        ],
+        "image": {
+          "url": "/images/c500-delivery-drone/functionsBackground-a061d209.webp",
+          "alternativeText": "Robô voador de carga pesada EAVision C500"
+        }
+      },
+      {
+        "__component": "sections.decisions",
+        "title": "Decisões autônomas de ponta a ponta",
+        "items": [
+          {
+            "title": "De ponta a ponta: ela vê, decide e voa sozinha",
+            "description": "Imitação de trajetória de especialista e aprendizado de agentes | Flow Matching, modelos mundiais e pré-treinamento de reconstrução, com trilhões de operações no dispositivo por segundo"
+          },
+          {
+            "title": "Rotas inteligentes",
+            "description": "Mais rápido a cada voo, otimizando continuamente sua rota"
+          },
+          {
+            "title": "Reprodução de trajetória",
+            "description": "Lembre rotas eficientes com um toque para reduzir a carga de trabalho"
+          }
+        ]
+      },
+      {
+        "__component": "sections.applications",
+        "title": "Aplicações além disso, capacidades além da vista",
+        "items": [
+          {
+            "title": "Transporte de painéis solares",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-solar.png",
+              "alternativeText": "Transporte de painéis solares"
+            }
+          },
+          {
+            "title": "Transporte de madeira",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-timber.png",
+              "alternativeText": "Transporte de madeira"
+            }
+          },
+          {
+            "title": "Transporte de aço",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-steel.png",
+              "alternativeText": "Transporte de aço"
+            }
+          },
+          {
+            "title": "Transporte de suprimentos de emergência",
+            "image": {
+              "url": "/images/c500-delivery-drone/app-emergency.png",
+              "alternativeText": "Transporte de suprimentos de emergência"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.packages",
+        "title": "EAVision C-500",
+        "description": "Quatro configurações de fábrica, cada uma construída em torno de uma carga útil e configuração de carregamento diferentes.",
+        "items": [
+          {
+            "name": "Pacote de Elevação Padrão",
+            "variant": "Versão carregador",
+            "summary": "Sistema de elevação EAVision C500, 4× baterias inteligentes CTB, controle remoto de carga, 2× dissipadores de calor de carregamento.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageStandardCharger-38e1135a.webp",
+              "alternativeText": "Pacote de Elevação Padrão"
+            }
+          },
+          {
+            "name": "Pacote de Elevação Padrão",
+            "variant": "Versão estação de carregamento",
+            "summary": "Sistema de elevação EAVision C500, 4× baterias inteligentes CTB, controle remoto de carga, 2× dissipadores de calor de carregamento, 2× geradores.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageStandardStation-7282282d.webp",
+              "alternativeText": "Pacote de Elevação Padrão"
+            }
+          },
+          {
+            "name": "Pacote Smart Air-Lift",
+            "variant": "Versão carregador",
+            "summary": "Sistema smart air-lift EAVision C500, 4× baterias inteligentes CTB, controle remoto de carga, 2× dissipadores de calor de carregamento.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageAirliftCharger-10c5b247.webp",
+              "alternativeText": "Pacote Smart Air-Lift"
+            }
+          },
+          {
+            "name": "Pacote Smart Air-Lift",
+            "variant": "Versão estação de carregamento",
+            "summary": "Sistema smart air-lift EAVision C500, 4× baterias inteligentes CTB, controle remoto de carga, 2× dissipadores de calor de carregamento, 2× geradores.",
+            "image": {
+              "url": "/images/c500-delivery-drone/packageAirliftStation-fb5d6668.webp",
+              "alternativeText": "Pacote Smart Air-Lift"
+            }
+          }
+        ]
+      },
+      {
+        "__component": "sections.specifications",
+        "title": "Especificações do Robô Voador de Carga Pesada",
+        "rows": [
+          {
+            "label": "Carga útil máxima",
+            "value": "240 kg"
+          },
+          {
+            "label": "Peso vazio (excluindo baterias)",
+            "value": "145 kg"
+          },
+          {
+            "label": "Configuração de potência",
+            "value": "Quatro eixos, oito hélices, redundância dupla de segurança de energia"
+          },
+          {
+            "label": "Hélices",
+            "value": "Hélices dobráveis de fibra de carbono de 73 polegadas"
+          },
+          {
+            "label": "Empuxo total (quatro eixos)",
+            "value": "720 kg"
+          },
+          {
+            "label": "Velocidade máxima de voo",
+            "value": "90 km/h"
+          },
+          {
+            "label": "Resistência ao vento",
+            "value": "12 m/s"
+          },
+          {
+            "label": "Proteção contra entrada",
+            "value": "IP55"
+          },
+          {
+            "label": "Temperatura operacional",
+            "value": "-20°C a 50°C"
+          },
+          {
+            "label": "Configuração da bateria",
+            "value": "Bateria CTB ultra-rápida de 50Ah, operação com bateria dupla e quádrupla"
+          },
+          {
+            "label": "Carregamento",
+            "value": "Carregamento rápido 5.5C, carga completa em até 7 minutos"
+          },
+          {
+            "label": "Alcance",
+            "value": "Distância máxima de voo 35 km"
+          },
+          {
+            "label": "Sistema de percepção",
+            "value": "Visão de nove olhos (2× sistema surround de quatro olhos + FPV 4K), LiDAR de nuvem de pontos de 920.000, radar milimétrico acima e abaixo"
+          },
+          {
+            "label": "Alcance de detecção",
+            "value": "150 m"
+          },
+          {
+            "label": "Transmissão de vídeo",
+            "value": "Transmissão de vídeo 4G+ de até 30 km"
+          },
+          {
+            "label": "Elevação em cluster",
+            "value": "Até 400 kg com duas aeronaves, até 720 kg com quatro"
+          }
+        ]
+      },
+      {
+        "__component": "sections.notes",
+        "title": "Notas de uso do produto e condições de dados",
+        "intro": [
+          "* Verifique, confirme e cumpra estritamente as leis e regulamentos locais antes de voar.",
+          "** All videos and images on this page were captured in strict compliance with applicable local laws and regulations. Please familiarize yourself with local laws and regulations and ensure the aircraft has the required certifications before flying.",
+          "*** A aparência do produto está sujeita à unidade real enviada.",
+          "**** Os valores de carga útil são medidos ao nível do mar. O aplicativo avalia inteligentemente a segurança da carga com base no status da aeronave, status da bateria e condições ambientais. Carregue de acordo com o status de peso mostrado no aplicativo; caso contrário, a segurança do voo pode ser afetada."
+        ],
+        "items": [
+          "1. Medido com o C500 em configuração de quatro baterias, sem carga, equipado com sistema de elevação, voando para frente a 20 m/s a uma altitude equivalente ao nível do mar, temperatura ambiente de 25°C, em condições sem vento, até que a bateria fosse esgotada e um pouso forçado ocorresse. Os dados são apenas para referência; os resultados podem variar sob diferentes ambientes externos, métodos de uso e versões de firmware. Preste atenção aos avisos do aplicativo durante voos reais.",
+          "2. The 30 km transmission distance is achieved only under the FCC standard. In mainland China, where the SRRC standard applies, the maximum video transmission distance is 20 km. The above data was measured outdoors in open, interference-free conditions and represents the maximum one-way, no-return communication distance under each standard. Please pay attention to return-to-home prompts in the app during actual flights.",
+          "3. Derivado de comparações com drones de carga convencionais; conclusões podem variar sob diferentes condições de teste.",
+          "4. A velocidade máxima de voo depende do número de baterias e do peso da carga. voe com segurança em estrita conformidade com os avisos e alertas do aplicativo.",
+          "5. A capacidade de carga útil diminui à medida que a altitude de decolagem aumenta. 6.000 m é a altitude máxima de voo segura para a aeronave (com decolagem a 4.500 m).",
+          "6. Requer compra opcional adicional.",
+          "7. Este recurso será suportado por meio de uma atualização de firmware futura. Fique atento às notas relevantes de atualização de firmware no controle remoto e no site oficial.",
+          "8. O alcance efetivo de percepção e as capacidades de evasão e bypass de obstáculos variam com a luz ambiente, chuva e nevoeiro, e o material, posição e forma dos objetos-alvo. A percepção descendente auxilia na manutenção de altitude ao seguir o terreno, enquanto a percepção em outras direções é usada para evasão de obstáculos. Exceto em cenários com obstáculos lineares, se a evasão de obstáculos falhar a velocidades de 13,8 m/s ou abaixo e danificar a aeronave, a responsabilidade pode ser determinada por meio da análise de registros, e os reparos são gratuitos se a causa não for erro humano. Em cenários com obstáculos lineares, a velocidade correspondente é de 10 m/s ou abaixo. Para segurança operacional, recomenda-se marcar linhas de energia, cabos de guy e perigos semelhantes como obstáculos.",
+          "9. O segundo controle remoto é opcional e requer compra adicional.",
+          "10. Medido a uma altitude equivalente ao nível do mar, temperatura ambiente de 15–40°C, com carregamento sequencial de bateria única, de 30% a 95% de carga. O carregamento rápido é suportado quando a temperatura da célula da bateria está entre 15°C e 70°C. O tempo de carregamento varia com a potência de entrada, altitude, nível inicial de carga e outros fatores."
+        ]
+      },
+      {
+        "__component": "sections.faq",
+        "title": "Drone de carga pesada C500 — perguntas frequentes",
+        "items": [
+          {
+            "question": "Quantas cargas úteis o C500 pode carregar?",
+            "answer": "Um único C500 carrega até 240 kg. A colaboração de duas aeronaves levanta até 400 kg, e a elevação em cluster de quatro aeronaves alcança 720 kg. A carga útil é medida ao nível do mar e diminui com a altitude de decolagem."
+          },
+          {
+            "question": "Quanto custa o C500?",
+            "answer": "O preço do C500 depende da configuração (elevação padrão ou smart air-lift, versão carregador ou estação de carregamento), sua região e escala de implantação. Não há preço público — solicite um orçamento e a Partdro enviará uma oferta personalizada."
+          },
+          {
+            "question": "O C500 pode ser usado para entrega de pacotes e carga?",
+            "answer": "Sim. O C500 é construído para carga pesada e logística aérea: painéis solares, madeira, aço e suprimentos de emergência, com distância máxima de voo de 35 km e transmissão de vídeo 4G+ de 30 km para operações além da linha de visão visual."
+          },
+          {
+            "question": "Quão rápido a bateria carrega e quanto tempo ela voa?",
+            "answer": "A bateria CTB de 50Ah suporta carregamento rápido 5.5C — carga completa em até 7 minutos — com configurações de bateria dupla e quádrupla. Distância máxima de voo é 35 km, e velocidade máxima de voo é 90 km/h."
+          },
+          {
+            "question": "A Partdro fornece certificação e suporte pós-venda?",
+            "answer": "A Partdro fornece o C500 em todo o mundo com consultoria de configuração, suporte de certificação e planejamento pós-venda. A EAVision é a fabricante; a Partdro é uma fornecedora independente global."
+          }
+        ]
+      },
+      {
+        "__component": "sections.quote-cta",
+        "title": "Solicitar orçamento",
+        "description": "O preço do C500 depende da sua configuração, região e escala de implantação. Conte o que você precisa e nossa equipe retornará com uma oferta personalizada."
+      }
+    ],
+    "subtitle": "",
+    "createdAt": "2026-11-26T18:04:00.000Z",
+    "heroImage": {
+      "id": 115,
+      "url": "/images/c500-delivery-drone/hero.png",
+      "mime": "image/png",
+      "name": "hero.png",
+      "width": 1920,
+      "height": 1081,
+      "documentId": null,
+      "alternativeText": "EAVision C500 heavy-lift flying robot"
+    },
+    "updatedAt": "2026-12-05T10:45:46.939Z",
+    "documentId": "c500-delivery-drone",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "__locale": "pt",
+    "canonicalURL": "https://www.droneworld.tech/pt/products/c500-delivery-drone"
+  },
+  {
     "id": 9002,
     "seo": {
       "id": 9002,
