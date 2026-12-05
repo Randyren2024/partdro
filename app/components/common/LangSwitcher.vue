@@ -11,6 +11,8 @@
     <a-select-option value="es">ES</a-select-option>
     <a-select-option value="de">DE</a-select-option>
     <a-select-option value="fr">FR</a-select-option>
+    <a-select-option value="ar">AR</a-select-option>
+    <a-select-option value="pt">PT</a-select-option>
   </a-select>
 </template>
 

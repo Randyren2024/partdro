@@ -104,6 +104,28 @@ export const SOLUTION_UI: Record<Lang, SolutionUi> = {
     productsCrumb: 'Produits',
     solutionsCrumb: 'Solutions',
   },
+  ar: {
+    browseSolutions: 'استعراض حسب التطبيق',
+    products: 'المنتجات الموصى بها',
+    applications: 'التطبيقات الشائعة',
+    faq: 'الأسئلة الشائعة',
+    quote: 'طلب عرض سعر',
+    viewProduct: 'عرض المنتج',
+    home: 'الرئيسية',
+    productsCrumb: 'المنتجات',
+    solutionsCrumb: 'الحلول',
+  },
+  pt: {
+    browseSolutions: 'Navegar por aplicação',
+    products: 'Produtos recomendados',
+    applications: 'Aplicações típicas',
+    faq: 'Perguntas frequentes',
+    quote: 'Solicitar orçamento',
+    viewProduct: 'Ver produto',
+    home: 'Início',
+    productsCrumb: 'Produtos',
+    solutionsCrumb: 'Soluções',
+  },
 }
 
 export const SOLUTIONS: Record<SolutionSlug, Record<Lang, SolutionCopy>> = {

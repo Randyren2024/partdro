@@ -38,7 +38,7 @@
 import { computed, provide, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
-import { buildBreadcrumbLd, buildProductLd, injectJsonLd } from '~/utils/structuredData'
+import { buildBreadcrumbLd, buildProductLd } from '~/utils/structuredData'
 import { productSeo } from '~/utils/productMeta'
 import {
   imgOverridesByLang,
@@ -248,6 +248,7 @@ function imgEdit(name: string, key?: string): string {
 // SEO: 按产品命名空间更新 title / description / og 标签
 // 依赖 t() 的返回值作为 watch 源：landing_content 异步合并后标题会随之更新
 const SITE_URL = 'https://www.droneworld.tech'
+const LOCALES = ['en', 'de', 'es', 'fr', 'ar', 'pt'] as const
 // 产品名：slug → 标题文案（型号段 y160/sl80/yp800/d15r 全大写）
 const productLabel = computed(() =>
   ns.value
@@ -280,14 +281,26 @@ watch([ns, locale, () => t(`${ns.value}.hero.title1`), () => t(`${ns.value}.hero
     ? (row.heroImage.url.startsWith('http') ? row.heroImage.url : SITE_URL + row.heroImage.url)
     : SITE_URL + imgEdit('page001_img001.png', `${ns.value}.hero.mainImg`)
   const url = `${SITE_URL}${route.path}`
-  const canonicalHref = url
 
   // useHead (not document.title) so the tags are baked into the prerendered HTML.
   const headDescription = row?.seo?.metaDescription || trimmed
+  const faqSection = productRow.value?.sections?.find((s: any) => s?.__component === 'sections.faq')
+  const segs = route.path.split('/').filter(Boolean)
+  const prefix = locale.value ? `/${locale.value}` : ''
+  const alternates = [
+    { rel: 'alternate', hreflang: 'x-default', href: `${SITE_URL}${route.path}` },
+    ...LOCALES.map((l) => ({
+      rel: 'alternate',
+      hreflang: l,
+      href: `${SITE_URL}${l === 'en' ? '' : `/${l}`}${route.path}`,
+    })),
+  ]
   useHead({
     title: headTitle,
+    htmlAttrs: { dir: locale.value === 'ar' ? 'rtl' : 'ltr' },
     meta: [
       { name: 'description', content: headDescription },
+      { name: 'robots', content: row?.seo?.metaRobots ?? 'index, follow, max-image-preview:large' },
       { property: 'og:title', content: headTitle },
       { property: 'og:description', content: headDescription },
       { property: 'og:url', content: url },
@@ -296,26 +309,45 @@ watch([ns, locale, () => t(`${ns.value}.hero.title1`), () => t(`${ns.value}.hero
       { name: 'twitter:description', content: headDescription },
       { name: 'twitter:image', content: heroImg },
     ],
-    link: [{ rel: 'canonical', href: canonicalHref }],
+    link: [
+      { rel: 'canonical', href: `${SITE_URL}${route.path}` },
+      ...alternates,
+    ],
+    script: [
+      {
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify(buildProductLd({
+          // schema 的 name 用完整产品名（型号 + 用途），比裸型号更利于实体识别
+          name: headTitle.replace(/\s*\|\s*Partdro$/u, ''),
+          description: headDescription,
+          images: [heroImg],
+          url: `${SITE_URL}${route.path}`,
+          sku: name.split(' ')[0],
+          category: 'Drone',
+        })),
+      },
+      {
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify(buildBreadcrumbLd([
+          { name: 'Home', url: `${SITE_URL}${prefix || '/'}` },
+          { name: 'Products', url: `${SITE_URL}${prefix}/products` },
+          { name, url: `${SITE_URL}${route.path}` },
+        ])),
+      },
+      ...(faqSection ? [{
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqSection.items.map((item: any) => ({
+            '@type': 'Question',
+            name: item.question,
+            acceptedAnswer: { '@type': 'Answer', text: item.answer },
+          })),
+        }),
+      }] : []),
+    ],
   })
-
-  // 结构化数据：Product + BreadcrumbList（内联 ld+json 会被预渲染固化进静态 HTML）
-  const segs = route.path.split('/').filter(Boolean)
-  const prefix = ['es', 'de', 'fr'].includes(segs[0]) ? `/${segs[0]}` : ''
-  injectJsonLd('ld-product', buildProductLd({
-    // schema 的 name 用完整产品名（型号 + 用途），比裸型号更利于实体识别
-    name: headTitle.replace(/\s*\|\s*Partdro$/u, ''),
-    description: headDescription,
-    images: [heroImg],
-    url,
-    sku: name.split(' ')[0],
-    category: 'Drone',
-  }))
-  injectJsonLd('ld-breadcrumb', buildBreadcrumbLd([
-    { name: 'Home', url: `${SITE_URL}${prefix || '/'}` },
-    { name: 'Products', url: `${SITE_URL}${prefix}/products` },
-    { name, url },
-  ]))
 }, { immediate: true })
 
 // ====== 视频模块 ======

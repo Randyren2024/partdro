@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 export const SITE_URL = 'https://www.droneworld.tech'
 export const BASE_PATH = '/products/c500-partdro-eavision'
 export const ASSET_BASE = `${BASE_PATH}/`
-export const LOCALES = ['en', 'es', 'de', 'fr']
+export const LOCALES = ['en', 'es', 'de', 'fr', 'ar', 'pt']
 export const HERO_VIDEO_HOST = 'https://eavision-front-prod.oss-cn-hangzhou.aliyuncs.com'
 
 const here = fileURLToPath(new URL('.', import.meta.url))

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 export const SITE_URL = 'https://www.droneworld.tech'
 export const BASE_PATH = '/products/u15-multi-mission-drone'
 export const ASSET_BASE = `${BASE_PATH}/`
-export const LOCALES = ['en', 'es', 'de', 'fr']
+export const LOCALES = ['en', 'es', 'de', 'fr', 'ar', 'pt']
 
 const here = fileURLToPath(new URL('.', import.meta.url))
 const CONTENT_DIR = `${here}../src/data/content/`

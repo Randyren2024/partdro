@@ -313,3 +313,49 @@ select:focus-visible {
   .container { width: calc(100% - 28px); }
   .page-section { padding-block: 40px; }
 }
+
+
+/* ------------------------------------------------------------------
+   RTL adjustments for Arabic (html[dir="rtl"] is set by useLocaleHead).
+   Only physical left/right declarations are flipped; logical properties
+   (margin-inline / padding-inline / justify-self: start) already mirror.
+   ------------------------------------------------------------------ */
+[dir="rtl"] body {
+  text-align: right;
+}
+
+[dir="rtl"] .page-header,
+[dir="rtl"] .section-title,
+[dir="rtl"] .page-section h1,
+[dir="rtl"] .page-section h2,
+[dir="rtl"] .page-section h3 {
+  text-align: right;
+}
+
+[dir="rtl"] .page-header::after {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .product-card__category {
+  left: auto;
+  right: 14px;
+}
+
+[dir="rtl"] .ant-input,
+[dir="rtl"] .ant-input-affix-wrapper input,
+[dir="rtl"] .ant-select-selection-search-input,
+[dir="rtl"] .ant-picker-input input,
+[dir="rtl"] .ant-input-number-input,
+[dir="rtl"] textarea.ant-input {
+  text-align: right;
+}
+
+[dir="rtl"] .ant-input-affix-wrapper .ant-input-prefix {
+  margin-left: 8px;
+  margin-right: 0;
+}
+
+[dir="rtl"] .ant-input-affix-wrapper .ant-input-suffix {
+  margin-right: 8px;
+  margin-left: 0;
+}

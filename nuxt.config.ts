@@ -3,7 +3,7 @@
 
 import { readFileSync } from 'node:fs'
 
-const ALL_LOCALES = ['', '/de', '/es', '/fr']
+const ALL_LOCALES = ['', '/de', '/es', '/fr', '/ar', '/pt']
 
 /**
  * 构建期兜底值（Supabase 项目 URL + publishable key）。
@@ -197,13 +197,19 @@ export default defineNuxtConfig({
         '/de', '/de/products', '/de/products/vf50p-long-endurance-vtol-uav', '/de/products/u15-multi-mission-drone', '/de/products/vertex-c80-facade-cleaning-drone', '/de/cases', '/de/news', '/de/documents', '/de/about', '/de/contact',
         // es
         '/es', '/es/products', '/es/products/vf50p-long-endurance-vtol-uav', '/es/products/u15-multi-mission-drone', '/es/products/vertex-c80-facade-cleaning-drone', '/es/cases', '/es/news', '/es/documents', '/es/about', '/es/contact',
-        // fr
-        '/fr', '/fr/products', '/fr/products/vf50p-long-endurance-vtol-uav', '/fr/products/u15-multi-mission-drone', '/fr/products/vertex-c80-facade-cleaning-drone', '/fr/cases', '/fr/news', '/fr/documents', '/fr/about', '/fr/contact',
+// fr
+'/fr', '/fr/products', '/fr/products/vf50p-long-endurance-vtol-uav', '/fr/products/u15-multi-mission-drone', '/fr/products/vertex-c80-facade-cleaning-drone', '/fr/cases', '/fr/news', '/fr/documents', '/fr/about', '/fr/contact',
+// ar
+'/ar', '/ar/products', '/ar/products/vf50p-long-endurance-vtol-uav', '/ar/products/u15-multi-mission-drone', '/ar/products/vertex-c80-facade-cleaning-drone', '/ar/cases', '/ar/news', '/ar/documents', '/ar/about', '/ar/contact',
+// pt
+'/pt', '/pt/products', '/pt/products/vf50p-long-endurance-vtol-uav', '/pt/products/u15-multi-mission-drone', '/pt/products/vertex-c80-facade-cleaning-drone', '/pt/cases', '/pt/news', '/pt/documents', '/pt/about', '/pt/contact',
         // 3 个 solutions 预设路径（每种语言 × 3）
         '/solutions/facade-cleaning', '/solutions/solar-panel-cleaning', '/solutions/heavy-lift-logistics',
         '/de/solutions/facade-cleaning', '/de/solutions/solar-panel-cleaning', '/de/solutions/heavy-lift-logistics',
         '/es/solutions/facade-cleaning', '/es/solutions/solar-panel-cleaning', '/es/solutions/heavy-lift-logistics',
         '/fr/solutions/facade-cleaning', '/fr/solutions/solar-panel-cleaning', '/fr/solutions/heavy-lift-logistics',
+        '/ar/solutions/facade-cleaning', '/ar/solutions/solar-panel-cleaning', '/ar/solutions/heavy-lift-logistics',
+        '/pt/solutions/facade-cleaning', '/pt/solutions/solar-panel-cleaning', '/pt/solutions/heavy-lift-logistics',
       ],
     },
   },
@@ -219,6 +225,8 @@ export default defineNuxtConfig({
       { code: 'de', language: 'de-DE', name: 'Deutsch' },
       { code: 'es', language: 'es-ES', name: 'Español' },
       { code: 'fr', language: 'fr-FR', name: 'Français' },
+      { code: 'ar', language: 'ar-SA', name: 'العربية', dir: 'rtl' },
+      { code: 'pt', language: 'pt-BR', name: 'Português' },
     ],
     // Load all four message bundles from one explicit config module. This
     // avoids relying on generated langDir paths in the Nuxt 4 app directory.
