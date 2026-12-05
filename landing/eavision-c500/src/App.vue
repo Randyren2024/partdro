@@ -575,6 +575,36 @@ onBeforeUnmount(() => {
       </div>
     </section>
 
+    <section
+      v-if="content.faq"
+      id="c500-faq"
+      aria-labelledby="c500-faq-title"
+      class="faq section-inner"
+    >
+      <h2 id="c500-faq-title" class="gradient-text reveal">{{ content.faq.heading }}</h2>
+      <div class="faq__list">
+        <details
+          v-for="item in content.faq.items"
+          :key="item.question"
+          class="faq__item reveal"
+        >
+          <summary>{{ item.question }}</summary>
+          <p>{{ item.answer }}</p>
+        </details>
+      </div>
+    </section>
+
+    <section
+      v-if="content.related"
+      class="related section-inner"
+      :aria-label="content.related.label"
+    >
+      <p class="related__label">{{ content.related.label }}</p>
+      <a class="related__link reveal" :href="content.related.url">
+        {{ content.related.title }}
+      </a>
+    </section>
+
     <section :aria-label="content.notes.aria" class="notes">
       <div class="notes__inner">
         <p v-for="line in content.notes.intro" :key="line">{{ line }}</p>

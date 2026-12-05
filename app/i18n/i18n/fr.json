@@ -65,7 +65,7 @@
     "all": "Tous",
     "category": {
       "agricultural": "Drone Agricole",
-      "cargo": "Drone de Livraison",
+      "delivery": "Drone de Livraison",
       "cleaning": "Drone de Nettoyage",
       "EVTOL": "EVTOL",
       "multi-mission": "Drone Multi-Missions",
@@ -137,7 +137,15 @@
       "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
       "messageRequired": "Veuillez saisir un message.",
       "messageMin": "Veuillez saisir au moins 5 caractères."
-    }
+    },
+    "region": "Pays / Région",
+    "configuration": "Forfait / Configuration",
+    "configurationPlaceholder": "p. ex. Forfait standard",
+    "messagePlaceholder": "Comment pouvons-nous vous aider ?",
+    "privacy": "Nous utilisons vos coordonnées uniquement pour répondre à votre demande.",
+    "honeypot": "Site web",
+    "submitting": "Envoi…",
+    "fallbackLink": "envoyez-nous un e-mail"
   },
   "about": {
     "hero": {

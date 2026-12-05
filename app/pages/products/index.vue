@@ -79,9 +79,6 @@
               <a v-if="product.slug === VF50P_SLUG" :href="lp(VF50P_LANDING_PATH)" class="product-card__link">
                 {{ t('products.viewDetails') }} <RightOutlined />
               </a>
-              <a v-else-if="product.slug === C500_SLUG" :href="lp(C500_LANDING_PATH)" class="product-card__link">
-                {{ t('products.viewDetails') }} <RightOutlined />
-              </a>
               <router-link v-else :to="lp('/products/' + product.slug)" class="product-card__link">
                 {{ t('products.viewDetails') }} <RightOutlined />
               </router-link>
@@ -142,7 +139,7 @@ import type { ProductCategory, Lang } from '~/types'
 
 const CATEGORIES: ProductCategory[] = [
   'agricultural',
-  'cargo',
+  'delivery',
   'cleaning',
   'EVTOL',
   'multi-mission',
@@ -150,11 +147,9 @@ const CATEGORIES: ProductCategory[] = [
   'other',
 ]
 
-const C500_SLUG = 'c500-delivery-drone'
-const C500_LANDING_PATH = '/products/c500-partdro-eavision'
 const U15_LANDING_PATH = '/products/u15-multi-mission-drone'
 const U15_IMAGE = `${U15_LANDING_PATH}/images/hero.webp`
-const U15_VISIBLE_IN: ProductCategory[] = ['cargo']
+const U15_VISIBLE_IN: ProductCategory[] = ['delivery']
 const C80_LANDING_PATH = '/products/vertex-c80-facade-cleaning-drone'
 const C80_IMAGE = '/images/c80/hero.jpg'
 const C80_VISIBLE_IN: ProductCategory[] = ['cleaning']

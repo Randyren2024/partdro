@@ -70,7 +70,7 @@ function mediaUrl(media: MediaLike): string {
 /** Content category enum -> storefront catalogue category. */
 const CATEGORY_MAP: Record<string, ProductCategory> = {
   agriculture: 'agricultural',
-  'delivery-logistics': 'cargo',
+  'delivery-logistics': 'delivery',
   cleaning: 'cleaning',
   evtol: 'EVTOL',
   'multi-mission': 'multi-mission',
