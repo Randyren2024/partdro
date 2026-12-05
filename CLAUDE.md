@@ -59,8 +59,6 @@ The following describes an older production/rollback topology only. Current prod
 - The former function server routed `/api/*`, `/sitemap.xml` and `/reply` through its legacy handlers;
 - static routing: path with an extension → exact OSS object; extensionless path → `<path>/index.html`; otherwise a clean 404. **There is no SPA fallback**, so a legacy/new alias needs an explicit redirect in `fc/index.ts`.
 
-Netlify deployment configuration, CLI tooling and preview integration have been retired from this repository. Current routing and deployment are handled by Cloudflare Pages and Nitro.
-
 `scripts/prerender.mjs` prerenders routes to `dist/<path>/index.html`; `scripts/inject-seo-links.mjs` injects product links into `dist/index.html`; the sitemap exists both as a build artifact and as the dynamic FC handler.
 
 ## Frontend architecture

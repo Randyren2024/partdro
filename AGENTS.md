@@ -7,7 +7,7 @@ Partdro / droneworld.tech — Nuxt 4 storefront + Nitro server. Content is **bui
 - Nuxt 4 app: `srcDir: 'app/'` (`nuxt.config.ts:29`). Nitro server: `server/` (`server/api/`, `server/utils/`).
 - Pages read `content/{products,news,landing-pages}.json` via static import in `app/composables/useContentJson.ts` at build time.
 - `app/composables/useSupabase.ts` reads Supabase client-side (after hydration) only for `cases` and `documents` — Strapi has no Case/Document content type by design.
-- `server/api/` = `inquiry-webhook.post.ts`, `inquiry.post.ts`, `sitemap/`, `supabase-config.ts`. `server/utils/` = `supabase.ts`, `directmail.ts`, `feishu.ts`, `index.ts`, `netlifyApi.ts`, `productMeta.ts`, `structuredData.ts`. No `dataSource.ts`/`snapshot.ts` exist; don't reference them.
+- `server/api/` = `inquiry-webhook.post.ts`, `inquiry.post.ts`, `sitemap/`, `supabase-config.ts`. `server/utils/` = `supabase.ts`, `directmail.ts`, `feishu.ts`, `index.ts`, `productMeta.ts`, `structuredData.ts`. No `dataSource.ts`/`snapshot.ts` exist; don't reference them.
 - Production = Cloudflare Pages project `partdro-nuxt`, branch `main`, domain `www.droneworld.tech`. `wrangler.toml` → `pages_build_output_dir = "dist"`.
 - `kilo.json` → skills in `./.kilo/skills` (composio-seo, partdro-content-deploy, partdro-ingest, partdro-seo, supabase-postgres-best-practices, supabase).
 - `cms/`, `legacy-vite/`, `fc/`, `scripts/generate-sitemap.mjs`, `scripts/prerender.mjs`, `scripts/test-nuxt-premium-landings.mjs`, `scripts/refresh-snapshot.mjs` **do not exist**. Do not add features to or reference them.

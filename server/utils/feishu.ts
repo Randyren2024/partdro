@@ -1,6 +1,5 @@
 /**
  * 飞书私聊卡片通知。
- * 迁移自 partdro/netlify/functions/inquiry-webhook.ts。
  */
 import { createHmac } from 'node:crypto'
 
